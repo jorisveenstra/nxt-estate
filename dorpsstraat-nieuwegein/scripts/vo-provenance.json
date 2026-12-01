@@ -1,0 +1,146 @@
+{
+ "b1body": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "20oc7oJiVWyYPGIXQBSE",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 810
+ },
+ "b1h1": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "neuehHtL0FPoHzM3jDle",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 93
+ },
+ "b1h2": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "5KnAPQJsngovZctApQID",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 73
+ },
+ "b1h3": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "gNZixdwYdDcdXklVj41h",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 62
+ },
+ "b1h4": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "7OK4icIMXDl5x1OXpStI",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 93
+ },
+ "b1h5": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "yqZl2wgzFEaQ8ZrBs395",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 94
+ },
+ "b2body": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "49z22jKsu2VNs3mdYuK6",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 861
+ },
+ "b2h1": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "1TByxRE0MLgkIREd71PY",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 80
+ },
+ "b2h2": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "Xlo8fac8CRWj5PhJTtDd",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 98
+ },
+ "b2h3": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "IB4JNTFiWLv47RBa8fOk",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 99
+ },
+ "b2h4": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "fsZHi58BW6B8lOHR6xk8",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 78
+ },
+ "b2h5": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "I9rZdsKWSBc2saevxcyF",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 99
+ },
+ "b3body": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "iaVCKMBeIgQTI1YqRvbM",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 767
+ },
+ "b3h1": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "MEmCezCDKl3pQwaBgfR0",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 104
+ },
+ "b3h2": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "drPePWKcUbr0x0xuuOo4",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 80
+ },
+ "b3h3": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "fH3SQMvKsOcDEMWJiQCL",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 103
+ },
+ "b3h4": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "7JJDwOwwSWQk9eOk5lyo",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 112
+ },
+ "b3h5": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "xMfY9pdW08m0H47sZUWQ",
+  "history_item_id": null,
+  "character_cost": null,
+  "characters": 106
+ }
+}
