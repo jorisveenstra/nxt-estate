@@ -14,6 +14,10 @@ Productieregels: staand 1080x1920, beelden altijd beeldvullend, alleen harde kni
 grafisch niveau "a_lot" maar maximaal ~35% van het beeld, muziek aan (music_v1, onder de stem met ducking),
 geluidseffecten uit, voice-over uitsluitend eleven_v4 met stem YgjXqgzBJa9op0K278OW.
 
+Batch 2 (scriptversie 4, 2 bodies x 5 hooks: 'Genieters van uitzicht' en 'Twijfelaars'): kijkmoment
+zaterdag 19 december in het modelappartement op de 14e verdieping; eindkaart "Plan uw bezoek aan het kijkmoment".
+Nieuwe eleven_v4-voice-overs en een nieuw music_v1-bed; geen SFX.
+
 Clips: alle 11 bewegingsclips komen uit de Frame.io-bronnenbibliotheek (zie scripts/clips-herkomst.json).
 Er is voor deze batch geen nieuw beeld gegenereerd. Ophalen: download de assets op ID uit de bibliotheek,
 controleer de SHA256 en zet ze als public/clips/<naam>.mp4 neer.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rendert Pattistpark II: 3 body-renders + 15 hook-renders (stil, 1080x1920), plakt per variant
+# Rendert Pattistpark II: 2 body-renders + 10 hook-renders (stil, 1080x1920), plakt per variant
 # hook + body met ffmpeg -c copy en mixt daaronder voice-over (eleven_v4) + muziek (music_v1, met ducking).
 # Resultaat: out/final/Body<b>-Hook<h>.mp4 (faststart). Gebruik: bash scripts/render.sh
 set -euo pipefail
@@ -12,20 +12,20 @@ npx remotion bundle src/index.ts --out-dir build --log=error >/dev/null
 
 render() { # compositie -> out/parts/<id>.mp4
   [ -s "out/parts/$1.mp4" ] && return 0
-  npx remotion render build "$1" "out/parts/$1.tmp.mp4" ${CHROME:+--browser-executable="$CHROME"} --concurrency=3 \
+  npx remotion render build "$1" "out/parts/$1.tmp.mp4" ${CHROME:+--browser-executable="$CHROME"} --concurrency=2 --crf=24 \
     --offthreadvideo-cache-size-in-bytes=1500000000 --muted --log=error && mv "out/parts/$1.tmp.mp4" "out/parts/$1.mp4"
 }
 export -f render
 export CHROME
-ids=(Body1 Body2 Body3)
-for b in 1 2 3; do for h in 1 2 3 4 5; do ids+=("Body$b-Hook$h"); done; done
-# Eén render tegelijk met 3 threads (geheugen: 1080x1920-bronclips)
-printf '%s\n' "${ids[@]}" | xargs -P 1 -I{} bash -c 'render "$@"' _ {}
+ids=(Body1 Body2)
+for b in 1 2; do for h in 1 2 3 4 5; do ids+=("Body$b-Hook$h"); done; done
+# Twee renders tegelijk met elk 2 threads (4 cores)
+printf '%s\n' "${ids[@]}" | xargs -P 2 -I{} bash -c 'render "$@"' _ {}
 
 dur() { ffprobe -v error -show_entries format=duration -of csv=p=0 "$1" | tr -d ",\n "; }
 frames() { ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 "$1" | tr -d ",\n "; }
 
-for b in 1 2 3; do for h in 1 2 3 4 5; do
+for b in 1 2; do for h in 1 2 3 4 5; do
   id="Body$b-Hook$h"
   out="out/final/$id.mp4"
   [ -s "$out" ] && continue

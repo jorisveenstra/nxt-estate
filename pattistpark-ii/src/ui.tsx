@@ -167,11 +167,11 @@ export const AccentView: React.FC<{ accent: Accent; dur: number }> = ({ accent, 
     return (
       <AbsoluteFill style={{ top: 300, left: 64, opacity: out }}>
         <div style={{ display: "flex", alignItems: "center", gap: 26, transform: `translateY(${(1 - p) * 40}px)`, opacity: p, background: "rgba(27,34,31,0.55)", borderRadius: 26, padding: "22px 34px 22px 30px" }}>
-          <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 170, lineHeight: 0.9, color: colors.white, textShadow: "0 6px 30px rgba(0,0,0,0.45)" }}>
+          <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: accent.big.length > 3 ? 96 : 170, lineHeight: 0.9, whiteSpace: "nowrap", color: colors.white, textShadow: "0 6px 30px rgba(0,0,0,0.45)" }}>
             {accent.big}
           </div>
           <div style={{ width: 6, alignSelf: "stretch", background: colors.taupe, borderRadius: 3, transform: `scaleY(${p})` }} />
-          <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 46, lineHeight: 1.15, color: colors.white, maxWidth: 500, textShadow: "0 3px 16px rgba(0,0,0,0.6)" }}>
+          <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 46, lineHeight: 1.15, color: colors.white, maxWidth: accent.big.length > 3 ? 400 : 500, textShadow: "0 3px 16px rgba(0,0,0,0.6)" }}>
             {accent.label}
           </div>
         </div>
@@ -233,7 +233,7 @@ const CtaCard: React.FC = () => {
         <Logo scale={1.25} dark />
         <div style={{ width: 120, height: 4, background: colors.taupe, borderRadius: 2 }} />
         <div style={{ fontFamily: FONT, fontWeight: 500, fontSize: 36, color: colors.ink, textAlign: "center" }}>
-          Plan een afspraak met onze makelaar
+          Plan uw bezoek aan het kijkmoment<br/>op zaterdag 19 december
         </div>
         <div
           style={{

@@ -1,6 +1,6 @@
 """
 Eén opbeurende instrumentale muziekbed via ElevenLabs Music (model music_v1), hergebruikt voor alle
-15 varianten (per video ingekort met fade-out). Wordt nooit opnieuw gegenereerd als het bestand er al is.
+varianten (per video ingekort met fade-out). Wordt nooit opnieuw gegenereerd als het bestand er al is.
 
 Herkomst (instellingen, request-id, song-id, credits) staat in public/muziek/herkomst.json; geen sleutels.
 Gebruik: python3 scripts/maak_muziek.py <lengte_ms>

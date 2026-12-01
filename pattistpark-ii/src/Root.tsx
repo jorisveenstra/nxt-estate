@@ -7,7 +7,7 @@ import { BodyVideo, bodyFrames, HookVideo, hookFrames } from "./Video";
 // scripts/render.sh plakt ze aan elkaar en mixt voice-over + muziek.
 export const Root: React.FC = () => (
   <>
-    {[1, 2, 3].map((b) => (
+    {[1, 2].map((b) => (
       <React.Fragment key={b}>
         <Composition
           id={`Body${b}`}
