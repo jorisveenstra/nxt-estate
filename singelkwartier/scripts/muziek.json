@@ -1,0 +1,10 @@
+{
+ "prompt": "Warm, uplifting Christmas instrumental for a real-estate advert: gentle sleigh bells, glockenspiel and celesta sparkle over soft piano, light pizzicato strings and a relaxed, hopeful groove around 100 BPM. Festive, cosy and optimistic, like coming home for the holidays by the sea. Steady energy without big drops, leaves room for a spoken voice-over. Instrumental only, no vocals, no choir, no lyrics.",
+ "music_length_ms": 80000,
+ "model_id": "music_v1",
+ "force_instrumental": true,
+ "request_id": null,
+ "song_id": "CinvZUZM79r1Qzn5522a",
+ "character_cost": null,
+ "file": "public/muziek/kerst-uplifting.mp3"
+}

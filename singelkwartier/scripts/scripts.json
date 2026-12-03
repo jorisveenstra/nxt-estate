@@ -1,0 +1,75 @@
+{
+ "b1": {
+  "doelgroep": "Starters uit de regio",
+  "titel": "Starters uit de regio: je eerste eigen kerst aan zee",
+  "hooks": [
+   "Zet je deze kerst je boom nog neer bij je ouders of in een huurhuis, en droom je van volgend jaar in je eigen huis?",
+   "Wat als je volgend jaar kerst viert in je eigen koopappartement, met de zee en het centrum van Vlissingen op loopafstand?",
+   "Staat er dit jaar maar één ding op je verlanglijstje: volgend jaar kerst vieren in je eigen plek aan zee?",
+   "Denk je dat je eerste kerst in een eigen nieuwbouwappartement als starter onbereikbaar is?",
+   "Heb je al gezien wat er op het oude Prinsglas-terrein in Vlissingen gebouwd wordt? Stel je voor dat je daar je eerste eigen kerst viert."
+  ],
+  "zinnen": [
+   "Dit is Singelkwartier, aan de rand van het centrum van Vlissingen, met de zee op loopafstand.",
+   "Hier worden 73 duurzame koopappartementen gebouwd, en de eerste paal is al geslagen.",
+   "Er zijn twaalf verschillende typen, van circa 51 tot 141 vierkante meter.",
+   "Bij elk appartement horen een eigen parkeerplaats en een privéberging.",
+   "Winkels, supermarkten en het openbaar vervoer liggen om de hoek.",
+   "Twijfel je over je budget, dan kun je bij je inschrijving meteen een vrijblijvend hypotheekgesprek aanvragen.",
+   "Een groot deel is al verkocht, maar er zijn nog enkele appartementen beschikbaar, vanaf 340.000 euro vrij op naam.",
+   "Maak van je kerstwens voor volgend jaar een echt plan: je eerste eigen kerstboom, in je eigen appartement aan zee."
+  ],
+  "cta": "Maak van je kerstwens een plan: klik op de knop hieronder, bekijk welke appartementen nog beschikbaar zijn en schrijf je in, met een vrijblijvend hypotheekgesprek erbij."
+ },
+ "b2": {
+  "doelgroep": "Senioren en empty nesters uit de regio",
+  "titel": "Senioren en empty nesters: ruimte voor de hele familie met kerst",
+  "hooks": [
+   "Zijn de kinderen uit huis, en droomt u ervan om volgend jaar kerst te vieren in een comfortabel appartement in de buurt van de zee?",
+   "Wilt u volgend jaar de kerstdagen met de hele familie vieren, in een ruim appartement vlak bij zee?",
+   "Wilt u comfortabeler wonen, maar wel ruimte houden om uw familie met kerst te ontvangen?",
+   "Een ruim nieuwbouwappartement tot circa 141 vierkante meter, met de boulevard van Vlissingen op loopafstand. Ziet u daar volgend jaar uw kerstboom al staan?",
+   "Wordt dit de laatste kerst in uw te grote gezinswoning, en ruilt u die graag in voor het gemak van de stad en de rust van de zee?"
+  ],
+  "zinnen": [
+   "Dit is Singelkwartier, op de hoek van de Singel en de Van Dishoeckstraat, aan de rand van het centrum van Vlissingen.",
+   "Hier worden ruime drie- en vierkamerappartementen gebouwd, tot circa 141 vierkante meter.",
+   "Stel u voor: volgend jaar met kerst al uw kinderen en kleinkinderen rond de tafel, in uw nieuwe appartement.",
+   "Het is duurzame nieuwbouw, met een privéberging en een eigen parkeerplaats op de binnenplaats.",
+   "Winkels, supermarkten en het centrum liggen om de hoek, en de boulevard en de zee zijn op loopafstand.",
+   "Het mooiste?",
+   "Na het kerstdiner samen een frisse winterwandeling maken langs de Westerschelde.",
+   "De bouw is inmiddels gestart, en er zijn nog enkele appartementen beschikbaar vanaf 340.000 euro vrij op naam.",
+   "Maak van uw kerstwens voor volgend jaar nu een plan."
+  ],
+  "cta": "Ziet u uw familie hier volgend jaar met kerst al aan tafel zitten? Klik op de knop hieronder voor het actuele aanbod en plan een afspraak met de makelaar in Vlissingen."
+ },
+ "b3": {
+  "doelgroep": "Lokale doorstromers in Vlissingen",
+  "titel": "Lokale doorstromers: het Prinsglas-terrein wordt jouw nieuwe thuis",
+  "hooks": [
+   "Woon je al jaren in Vlissingen en droom je ervan om volgend jaar kerst te vieren in een comfortabel nieuw appartement, zonder je eigen stad te verlaten?",
+   "Weet jij nog wat er vroeger op het Prinsglas-terrein stond? Stel je voor dat je daar straks je eigen kerstboom neerzet.",
+   "Droom je van kerst in een duurzaam nieuwbouwappartement, maar wacht je liever niet op een plan dat nog op papier staat?",
+   "Op de hoek van de Singel en de Van Dishoeckstraat is de eerste paal geslagen. Vier jij hier straks kerst?",
+   "Vier je dit jaar nog kerst in je huidige huis, maar zie je jezelf volgend jaar al in een nieuw thuis in je eigen Vlissingen?"
+  ],
+  "zinnen": [
+   "Dit is Singelkwartier, op het voormalige Prinsglas-terrein in het Scheldekwartier.",
+   "Deze bekende plek in Vlissingen krijgt een nieuw leven, met 73 duurzame koopappartementen.",
+   "En dit is geen plan op papier: de eerste paal is geslagen en de bouw is officieel gestart.",
+   "Het gebouw telt twee-, drie- en vierkamerappartementen van circa 51 tot 141 vierkante meter, elk met een privéberging en een eigen parkeerplaats.",
+   "Zo blijf je met kerst gewoon in je eigen stad, met het centrum, de winkels en de boulevard op loopafstand.",
+   "Wil je weten wat de overstap voor je financiën betekent, vraag dan bij je inschrijving een vrijblijvend hypotheekgesprek aan.",
+   "Er zijn nog enkele appartementen beschikbaar, met prijzen vanaf 340.000 euro vrij op naam.",
+   "Stel je voor: volgend jaar kerst in je nieuwe appartement, op een plek die je al jaren kent."
+  ],
+  "cta": "Maak van je kerstwens voor volgend jaar nu een plan: klik op de knop hieronder, bekijk welke appartementen nog beschikbaar zijn en bespreek je mogelijkheden met Aerssens en Partners, de makelaar aan de Boulevard Bankert in Vlissingen."
+ },
+ "_uitspraak": {
+  "73": "drieënzeventig",
+  "51": "eenenvijftig",
+  "141": "honderdeenenveertig",
+  "340.000": "driehonderdveertigduizend"
+ }
+}

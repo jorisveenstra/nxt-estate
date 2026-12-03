@@ -1,0 +1,173 @@
+{
+ "gevel-avond": {
+  "duration": 8.0,
+  "libraryAssetId": "6b592f1e-ef55-49ac-b850-08326cee8df0",
+  "title": "Singelkwartier - Voorgevel met entree - rustige push-in - schemer met verlichte ramen - 9x16",
+  "sha256": "986aa1a5aaab5965b1a57b4c2d71f352e104c7d5debcbc375b3ad7c92461bf13",
+  "generationId": "TcJExXb4odVgFWBGocZL",
+  "sourceSha256": "1aeed868cd02c6c0b0846660e8a413c266f553fe6ad0c811c58eb52940b1ad3f",
+  "origin": "project-library (hergebruikt)"
+ },
+ "drone-boven": {
+  "duration": 8.0,
+  "libraryAssetId": "d0d16f14-4c41-4c18-a1e8-0ef6f97ce31a",
+  "title": "Singelkwartier - Bovenaanzicht complex en binnenterrein - rustige drone-beweging van boven - daglicht - 9x16",
+  "sha256": "30474a7f996d308e497a35510572209d4549d137a84240d33122ca80042f2ecb",
+  "generationId": "6ep4brc9lFmXKWXkT2x5",
+  "sourceSha256": "7a01c75333165b4f249db6f5eba9649716cbff40c20da8b9044821fa05dc9e2b",
+  "origin": "project-library (hergebruikt)"
+ },
+ "carport": {
+  "duration": 8.0,
+  "libraryAssetId": "bb15dd9f-92c3-4410-88b8-e4f733f7fa2d",
+  "title": "Singelkwartier - Binnenterrein carport - langzame zijwaartse beweging - daglicht - 9x16",
+  "sha256": "86933eab969475c0ca5318b048a3d5dc92c3a3dcf7563acad5950e840b769d57",
+  "generationId": "AFggkMnZsd4lWoCT4t5B",
+  "sourceSha256": "594164e73950605e34d0070ce14f356917c5802df2f6dc218ee82f6cb79a1f9a",
+  "origin": "project-library (hergebruikt)"
+ },
+ "gevel-dag": {
+  "duration": 8.0,
+  "libraryAssetId": "81de8420-230b-4c2e-8d01-626be2b14056",
+  "title": "Singelkwartier - Voorgevel met entree - rustige push-in - daglicht - 9x16",
+  "sha256": "e57d39497fcc4e995a5cf751ff3332cbdb1073d2a2310fb8f89e979e1e261dbc",
+  "generationId": "BLClCO1x0vOBvEfbDXZG",
+  "sourceSha256": "2b6ef8346dddffcdd9c32fc53a112908c86213e65d28ff1e0854178f957a12b3",
+  "origin": "project-library (hergebruikt)"
+ },
+ "hoek-kruispunt": {
+  "duration": 8.0,
+  "libraryAssetId": "b262e598-4cd3-4262-8187-e8f76e3b6d17",
+  "title": "Singelkwartier - Hoekgebouw kruispunt - langzame zijwaartse beweging - daglicht - 9x16",
+  "sha256": "91fdf90f757249ea5700ba36459f44639aa71cfe377a5c4d28f459df799c0ed9",
+  "generationId": "xzEDmAYsgKWq2xTmtFuP",
+  "sourceSha256": "ba085304d5d66831f847d3a8d290a7cf8c0a60e6e0cd9de77e73c198dc639f2d",
+  "origin": "project-library (hergebruikt)"
+ },
+ "hoek-straat": {
+  "duration": 8.0,
+  "libraryAssetId": "6eae0d40-1bfe-45cb-89bd-e96020918e0f",
+  "title": "Singelkwartier - Hoekgebouw straatzijde - rustige push-in - daglicht - 9x16",
+  "sha256": "57c591485778b9b8b3cce7aad44d6dd67f22afefc6ba011d47c0f8ceaad508e3",
+  "generationId": "wPQfn3YM11OdmTXcmNIZ",
+  "sourceSha256": "07e4bf4c793b4ce67b603ec328a96ac1ead4543b9fd420a9f77735f0132682db",
+  "origin": "project-library (hergebruikt)"
+ },
+ "vloeren": {
+  "duration": 4.0,
+  "libraryAssetId": "frame:e7540296-ccbf-40a5-80b7-82feb8fcc09f",
+  "title": "sk_2026-10-14_03_vloeren-close.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "ruwbouw-overzicht": {
+  "duration": 4.0,
+  "libraryAssetId": "frame:f3322382-05b3-4efc-8264-b6f288ac6da0",
+  "title": "sk_2026-10-14_01_ruwbouw-overzicht.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "ruwbouw-blok-straat": {
+  "duration": 3.0,
+  "libraryAssetId": "frame:5b6d1ec7-70ad-4adc-ac12-95f122866d60",
+  "title": "sk_2026-10-14_02_ruwbouw-blok-straat.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "kraan": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:a8fc81e0-8834-40a7-85d0-8175df287d7f",
+  "title": "sk_2026-10-14_05_kraan-bouwplaats.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "ruwbouw-binnenterrein": {
+  "duration": 3.5,
+  "libraryAssetId": "frame:baf44821-2c13-4eb9-953f-b1cd507f6985",
+  "title": "sk_2026-10-14_04_ruwbouw-binnenterrein.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "bouwrijp-overzicht": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:32d6bf81-00c7-4df5-858b-db223476fb1c",
+  "title": "sk_2026-06-17_01_bouwrijp-terrein-overzicht.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "bouwterrein-straat": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:1906258a-35ac-4ae0-b937-68fc64146336",
+  "title": "sk_2026-01-30_05_bouwterrein-straat.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "bouwterrein-wijk": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:ff742275-7977-459a-a269-01a8d9badb41",
+  "title": "sk_2026-01-30_04_bouwterrein-wijk.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "bouwput": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:d5e7a6dd-01e9-455f-8cb5-e613f80c165a",
+  "title": "sk_2026-01-30_01_bouwput-overzicht.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "graaf-laag": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:c5d346d8-6616-45f5-b27c-ee47994f3919",
+  "title": "sk_2026-06-17_06_graafmachine-laag.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "sleuf": {
+  "duration": 4.0,
+  "libraryAssetId": "frame:66da19f3-db93-4eb7-ac01-024181d08449",
+  "title": "sk_2026-06-17_07_graafmachines-sleuf.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "eindkaart": {
+  "duration": 3.0,
+  "libraryAssetId": "frame:2331ae2a-1ca6-43d8-8d16-d329614bbbdd",
+  "title": "sk_eindkaart-logo.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ },
+ "topdown-straat": {
+  "duration": 5.0,
+  "libraryAssetId": "frame:4d5c1165-ed0e-491f-a8d9-31148b3f6dae",
+  "title": "sk_2026-06-17_05_topdown-straat-terrein.mp4",
+  "sha256": "",
+  "generationId": "",
+  "sourceSha256": "",
+  "origin": "project-library (hergebruikt)"
+ }
+}
