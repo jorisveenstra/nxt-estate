@@ -43,7 +43,7 @@ def render(comp, bx):
         return comp
     tmp = SEG / f"{comp}.tmp.mp4"
     cmd = ["npx", "remotion", "render", "build", comp, str(tmp), "--muted", "--codec=h264", "--crf=24",
-           "--pixel-format=yuv420p", "--concurrency=2", "--x264-preset=medium", "--log=error"]
+           "--pixel-format=yuv420p", "--concurrency=2", "--x264-preset=medium", "--log=error", "--offthreadvideo-cache-size-in-bytes=800000000"]
     if bx:
         cmd.append(f"--browser-executable={bx}")
     run(cmd)
@@ -103,8 +103,10 @@ def main():
     if only:
         paren = [(b, h) for b, h in paren if f"{b}h{h}" in only]
     comps = sorted({f"Body-{b}" for b, _ in paren}) + [f"Hook-{b}h{h}" for b, h in paren]
+    for c in [c for c in comps if c.startswith("Body-")]:  # lange bodies één voor één (geheugen)
+        render(c, bx)
     with cf.ThreadPoolExecutor(2) as ex:
-        list(ex.map(lambda c: render(c, bx), comps))
+        list(ex.map(lambda c: render(c, bx), [c for c in comps if c.startswith("Hook-")]))
     with cf.ThreadPoolExecutor(3) as ex:
         list(ex.map(lambda p: maak(*p), paren))
 
