@@ -1,0 +1,89 @@
+{
+ "1": {
+  "titel": "Starters: van huur naar een instapklaar eigen appartement",
+  "doelgroep": "Starters",
+  "hooks": [
+   "Ben je op zoek naar je eerste koopwoning in Nieuwegein, zonder dat je eerst hoeft te klussen?",
+   null,
+   "Woon je nog thuis en droom je van je eerste eigen appartement?",
+   "Een keuken, een badkamer en een vloer die er al liggen: zo ziet jouw eerste koopwoning eruit.",
+   "Heb je al gezien welke drie appartementen er aan de Dorpsstraat in Nieuwegein worden verbouwd?"
+  ],
+  "zinnen": [
+   "Aan de Dorpsstraat in Nieuwegein worden drie appartementen verbouwd tot instapklare woningen.",
+   "De keuken, de badkamer met sanitair, de vloerafwerking en de afgewerkte wanden zitten er dus al in.",
+   "Na de sleuteloverdracht kun je er dus meteen wonen, zonder eerst te hoeven klussen.",
+   "Twee appartementen krijgen energielabel A+++ en één appartement energielabel A++.",
+   "Zo woon je in je eerste eigen huis meteen energiezuinig.",
+   "Het mooiste?",
+   "De gemeente Nieuwegein biedt een starterslening aan, en onze makelaar vertelt je graag of jij daarvoor in aanmerking komt.",
+   "Omdat de verbouwing nog loopt, kies je zolang het kan zelf de kleuren van je tegels, keuken en vloer."
+  ],
+  "cta": "Klik op de knop hieronder voor alle informatie en plan een afspraak met onze makelaar, dan bespreek je meteen jouw mogelijkheden."
+ },
+ "2": {
+  "titel": "Samenwonen: samen kiezen, niet samen klussen",
+  "doelgroep": "Stellen die gaan samenwonen",
+  "hooks": [
+   "Gaan jullie samenwonen en zoeken jullie een plek die echt van jullie allebei is?",
+   "Samen de kleuren van je keuken, tegels en vloer kiezen, zonder ooit een klusweekend in te plannen?",
+   null,
+   "Zoeken jullie samen een eerste koopwoning in Nieuwegein, zonder verbouwstress?",
+   "Drie appartementen aan de Dorpsstraat in Nieuwegein, en jullie bepalen nu nog mee hoe ze eruitzien."
+  ],
+  "zinnen": [
+   "Aan de Dorpsstraat in Nieuwegein worden op dit moment drie appartementen gerenoveerd.",
+   "Omdat de renovatie nog loopt, kiezen jullie zelf de kleuren van de tegels, de keuken en de vloer.",
+   "Hoe verder de renovatie vordert, hoe minder keuzes er nog mogelijk zijn.",
+   "Daarna hoeven jullie niet te klussen, want de appartementen worden instapklaar opgeleverd.",
+   "De keuken, de badkamer met sanitair, de vloerafwerking en de afgewerkte wanden zijn namelijk al inbegrepen.",
+   "Met energielabel A++ of A+++ beginnen jullie bovendien meteen energiezuinig aan jullie nieuwe leven samen.",
+   "Kopen jullie samen je eerste huis?",
+   "Vraag dan na of de starterslening van de gemeente Nieuwegein iets voor jullie kan betekenen."
+  ],
+  "cta": "Klik op de knop hieronder voor alle informatie en plan samen een afspraak met onze makelaar, zodat jullie nog op tijd jullie eigen keuzes kunnen maken."
+ },
+ "3": {
+  "titel": "Kopen op eigen kracht: jouw eigen plek, instapklaar en energiezuinig",
+  "doelgroep": "Alleenstaanden en jonge werkenden",
+  "hooks": [
+   "Wil je op eigen kracht een woning kopen in Nieuwegein, zonder eerst te investeren in een keuken of badkamer?",
+   "Betaal je elke maand huur, terwijl je liever op eigen kracht jouw eigen plek koopt?",
+   "Koop je in je eentje een huis en wil je niet nog eens apart betalen voor een keuken, badkamer en vloer?",
+   null,
+   "Geen groot appartementencomplex, maar een van slechts drie appartementen aan de Dorpsstraat in Nieuwegein."
+  ],
+  "zinnen": [
+   "Aan de Dorpsstraat in Nieuwegein worden slechts drie appartementen verbouwd.",
+   "Koop je op eigen kracht, dan wil je precies weten waar je aan toe bent.",
+   "Deze appartementen worden instapklaar opgeleverd, met keuken, badkamer met sanitair, vloerafwerking en afgewerkte wanden.",
+   "Zo stap je meteen in jouw eigen plek, zonder eerst te hoeven klussen.",
+   "Twee appartementen krijgen energielabel A+++ en één appartement energielabel A++.",
+   "Zo woon je energiezuinig in een huis dat al helemaal af is.",
+   "Twijfel je of kopen op één inkomen haalbaar is?",
+   "Vraag dan na of je gebruik kunt maken van de starterslening van de gemeente Nieuwegein."
+  ],
+  "cta": "Klik op de knop hieronder voor alle informatie en plan een afspraak met onze makelaar om jouw mogelijkheden rustig door te nemen."
+ },
+ "_revisie": {
+  "versie": 2,
+  "vervallen": [
+   "Body 1 Hook 2",
+   "Body 2 Hook 3",
+   "Body 3 Hook 4"
+  ],
+  "toelichting": "Klantfeedback: spaar-zin in body 1 en 3 vervangen; 'verbouw' in body 2 vervangen door 'renovatie/gerenoveerd' (uitspraak); body 3 omgezet naar 'kopen op eigen kracht' + 'jouw eigen plek'; afgekeurde hooks (X) vervallen, B3H1 herschreven, B3H2 (matig) aangescherpt."
+ },
+ "_vo_vast": {
+  "b1h1": "8157f8ddb05f35f4",
+  "b1h3": "7806612e79bd93ae",
+  "b1h4": "8403f7db3dcb4f98",
+  "b1h5": "750309aa714f244d",
+  "b2h1": "41d303a5eee13b1f",
+  "b2h2": "e9665a5f7abddf12",
+  "b2h4": "1f0bf4cc7167318d",
+  "b2h5": "0af375e13f40195e",
+  "b3h3": "3446d06c034de678",
+  "b3h5": "0cd4c8813abb85a1"
+ }
+}

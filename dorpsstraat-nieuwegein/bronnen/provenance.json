@@ -1,0 +1,295 @@
+{
+ "project": "Dorpsstraat 12, 12A, 12B - Nieuwegein (portal project 52)",
+ "jobId": "d5085d93-e4d9-440e-b4de-5bc2550558c5",
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "transitions": "none (hard cuts only)",
+  "graphics": "a_lot, <=35% overlay"
+ },
+ "branding": {
+  "requested": "https://www.funda.nl/zoeken/koop?selected_area=nieuwegein/straat-dorpsstraat",
+  "status": "www.funda.nl gaf een captcha/botverificatie; niet inspecteerbaar. Huisstijl afgeleid van de verkoopplattegronden in de projectbibliotheek (espresso/karamel/zand, serif-koppen).",
+  "fonts": "lokaal: Caladea Bold (koppen), Inter (tekst)"
+ },
+ "voiceover": {
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "segments": {
+   "b1body": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "lXD3ay70XjkBR4VCc2W6",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 804
+   },
+   "b1h1": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "neuehHtL0FPoHzM3jDle",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 93
+   },
+   "b1h3": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "gNZixdwYdDcdXklVj41h",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 62
+   },
+   "b1h4": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "7OK4icIMXDl5x1OXpStI",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 93
+   },
+   "b1h5": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "yqZl2wgzFEaQ8ZrBs395",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 94
+   },
+   "b2body": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "m7o1wXZBiVsL113Ix1FN",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 862
+   },
+   "b2h1": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "1TByxRE0MLgkIREd71PY",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 80
+   },
+   "b2h2": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "Xlo8fac8CRWj5PhJTtDd",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 98
+   },
+   "b2h4": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "fsZHi58BW6B8lOHR6xk8",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 78
+   },
+   "b2h5": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "I9rZdsKWSBc2saevxcyF",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 99
+   },
+   "b3body": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "aSKkcIGtxpbo52t18nLG",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 768
+   },
+   "b3h1": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "RuJ3zftglyWa3oqGF3Iv",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 108
+   },
+   "b3h2": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "GKI1HfAssvsJL3LUHmpr",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 83
+   },
+   "b3h3": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "fH3SQMvKsOcDEMWJiQCL",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 103
+   },
+   "b3h5": {
+    "model_id": "eleven_v4",
+    "voice_id": "YgjXqgzBJa9op0K278OW",
+    "request_id": "xMfY9pdW08m0H47sZUWQ",
+    "history_item_id": null,
+    "character_cost": null,
+    "characters": 106
+   }
+  }
+ },
+ "music": {
+  "provider": "elevenlabs",
+  "model_id": "music_v1",
+  "song_id": "nkqFFNkyZnG3x6MNkQ7T",
+  "music_length_ms": 57000,
+  "force_instrumental": true,
+  "prompt": "Uplifting, warm and positive instrumental background music for a Dutch real-estate ad about bright, move-in-ready starter apartments. Light acoustic guitar, soft piano, gentle claps and a subtle modern beat, optimistic and hopeful, steady energy, no vocals, no lyrics, clean ending.",
+  "file": "public/music/muziek-uplifting.mp3",
+  "reuse": "één stem voor alle 15 varianten"
+ },
+ "soundEffects": "uitgeschakeld (geen SFX)",
+ "clips": {
+  "gevel-hoek": {
+   "file": "public/clips/gevel-hoek.mp4",
+   "provider": "elevenlabs",
+   "model_id": "veo-3.1-generate-001",
+   "generation_id": "l8EJXd7eQGQPnwkvLG45",
+   "elevenlabs_start_frame_asset_id": "KHx9g7u1YDHQ42CFUNK4",
+   "prompt": "Photorealistic slow, steady cinematic push-in towards the corner of this existing Dutch brick-and-white plastered townhouse at golden hour. Keep the building, windows, dormers, roof, materials, proportions and street layout exactly as in the image; do not add, remove or change any architecture. Gentle natural light, subtle movement of tree branches only. One continuous shot, no cuts, no transitions, no morphing.",
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "source_title": "Dorpsstraat-12-fotorealistische-inpassing avondzon --drive-c99d1c393b493747ded3.png",
+   "source_sha256": "8cac0e193e226f6393d3c2c0b8f317c8be9ce89f26ac511b34f54cf4a7157606",
+   "portrait_start_frame": "bronnen/portret/gevel-hoek.jpg",
+   "portrait_sha256": "83b24a4baa4a466703f4b983aec7ea78c91f09c4cde2d026f5ddd3d6b239a785",
+   "clip_sha256": "817c5c60ab352a0958e2073510eb6799747aaff81cde8007b365e27db07083aa",
+   "library_portrait_asset": "bc8e26f1-73bc-4cb4-bdf2-23fa7fdc89fc",
+   "library_clip_asset": "88bbf766-6d5d-4fe2-9c35-44cbbff3775f",
+   "verified": "ffprobe 1080x1920 h264 24fps 8s, geen rotatie; frames gecontroleerd (volledig beeld, geen randen)"
+  },
+  "gevel-straat": {
+   "file": "public/clips/gevel-straat.mp4",
+   "provider": "elevenlabs",
+   "model_id": "veo-3.1-generate-001",
+   "generation_id": "b7ASzFQa41ZSML4J4keT",
+   "elevenlabs_start_frame_asset_id": "wfghUDTS5pcdA225fcwa",
+   "prompt": "Slow, steady cinematic sideways dolly along this existing Dutch village street towards the brick-and-white townhouse at golden hour, parked cars stay still. Keep every wall, door, window, fixture, material, proportion and layout exactly as in the image; do not add, remove or change any architecture or furniture. Photorealistic, natural light. One continuous shot, no cuts, no transitions, no morphing.",
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "source_title": "Dorpsstraat-12-fotorealistische-inpassing avondzon --drive-c99d1c393b493747ded3.png",
+   "source_sha256": "8cac0e193e226f6393d3c2c0b8f317c8be9ce89f26ac511b34f54cf4a7157606",
+   "portrait_start_frame": "bronnen/portret/gevel-straat.jpg",
+   "portrait_sha256": "246e750b7ebc6827349fdf11fbb76f7e84e6dce292277131b10d843c6707daa1",
+   "clip_sha256": "c5c4e499e8d57a4f26c72d68cbf6b2578c9f799fa50e9a25d049263af422f113",
+   "library_portrait_asset": "7e90ef24-c913-4703-b56b-c61282202047",
+   "library_clip_asset": "fb625ce1-5869-4d89-b589-51306c2d69fa",
+   "verified": "ffprobe 1080x1920 h264 24fps 8s, geen rotatie; frames gecontroleerd (volledig beeld, geen randen)"
+  },
+  "woonkamer-ramen": {
+   "file": "public/clips/woonkamer-ramen.mp4",
+   "provider": "elevenlabs",
+   "model_id": "veo-3.1-generate-001",
+   "generation_id": "nW91Jrs0UZYzIQcBzLfg",
+   "elevenlabs_start_frame_asset_id": "f1V7XUA5NlvTk8aVFD0w",
+   "prompt": "Slow, gentle cinematic push-in into this bright living room towards the large windows, soft daylight, curtains barely moving. Keep every wall, door, window, fixture, material, proportion and layout exactly as in the image; do not add, remove or change any architecture or furniture. Photorealistic, natural light. One continuous shot, no cuts, no transitions, no morphing.",
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "source_title": "Woonkamer met twee deuren naast elkaar--drive-0a8a0f61f62beb579253.png",
+   "source_sha256": "d6d59aca253aedabea6453f2059c1ad83e692f562fa85a93ed37b0f1ef132225",
+   "portrait_start_frame": "bronnen/portret/woonkamer-ramen.jpg",
+   "portrait_sha256": "61d87b9f974dd876cf12f96cd67e68a59c4b496dcc3f5dfb300d5ce7a12b00c0",
+   "clip_sha256": "199fff42204ddeac004a49b6270a8050f3d0603fd407f7c3b4ceae5fe0e749be",
+   "library_portrait_asset": "123c1a45-c97b-411b-bbe4-ccfd9cb1d393",
+   "library_clip_asset": "77df8a17-aace-474c-868a-817bb8ce88f6",
+   "verified": "ffprobe 1080x1920 h264 24fps 8s, geen rotatie; frames gecontroleerd (volledig beeld, geen randen)"
+  },
+  "woonkamer-keuken": {
+   "file": "public/clips/woonkamer-keuken.mp4",
+   "provider": "elevenlabs",
+   "model_id": "veo-3.1-generate-001",
+   "generation_id": "szPPeTJHNrerKB8WKjsu",
+   "elevenlabs_start_frame_asset_id": "7g0G0pL88ffugAtzgHmV",
+   "prompt": "Slow, smooth cinematic dolly forward through this living room towards the light kitchen, warm evening light, candle flame flickers softly. Keep every wall, door, window, fixture, material, proportion and layout exactly as in the image; do not add, remove or change any architecture or furniture. Photorealistic, natural light. One continuous shot, no cuts, no transitions, no morphing.",
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "source_title": "Woonkamer met twee deuren naast elkaar--drive-0a8a0f61f62beb579253.png",
+   "source_sha256": "d6d59aca253aedabea6453f2059c1ad83e692f562fa85a93ed37b0f1ef132225",
+   "portrait_start_frame": "bronnen/portret/woonkamer-keuken.jpg",
+   "portrait_sha256": "0e8d1393f305696ab357863cded40b72d4e613fa45202c4585dfbfe66672c059",
+   "clip_sha256": "bdc9f75ca0c46ea8721e98efe844ef9fd862ebe27cd5ec148ad926acda8dc753",
+   "library_portrait_asset": "e229222c-9da3-4edf-b8cc-c72b2bf1c79f",
+   "library_clip_asset": "fe9552ec-eb0e-4a61-ba2f-b0c017febd7c",
+   "verified": "ffprobe 1080x1920 h264 24fps 8s, geen rotatie; frames gecontroleerd (volledig beeld, geen randen)"
+  },
+  "slaapkamer": {
+   "file": "public/clips/slaapkamer.mp4",
+   "provider": "elevenlabs",
+   "model_id": "veo-3.1-generate-001",
+   "generation_id": "heR0o3YMZTGzfTos1grc",
+   "elevenlabs_start_frame_asset_id": "WT527YB48lFNLYjaXQrs",
+   "prompt": "Slow, calm cinematic push-in on this cosy bedroom with the made bed, warm lamp light, candle flame flickers softly. Keep every wall, door, window, fixture, material, proportion and layout exactly as in the image; do not add, remove or change any architecture or furniture. Photorealistic, natural light. One continuous shot, no cuts, no transitions, no morphing.",
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "source_title": "Gegenereerd door AI 1 --drive-d314f8a0a2b4f909c5b3.png",
+   "source_sha256": "6dd3d390bd89e28920c4ed755f349df2730967b0dd182876b4000321d9a63e31",
+   "portrait_start_frame": "bronnen/portret/slaapkamer.jpg",
+   "portrait_sha256": "704e39e34bd68077a5b4dd882a336cb16c686ffb6bf1cf9937e9856772a31a8e",
+   "clip_sha256": "d70b94d94f65b7cd257d5a87f8390fe77118cfca097e8cf7318f32c61e61cf7a",
+   "library_portrait_asset": "0b6732f1-5868-4003-b5a3-3eced27b2d00",
+   "library_clip_asset": "70d6f0e5-7dcf-4df3-95ca-87982297673f",
+   "verified": "ffprobe 1080x1920 h264 24fps 8s, geen rotatie; frames gecontroleerd (volledig beeld, geen randen)"
+  },
+  "badkamer": {
+   "file": "public/clips/badkamer.mp4",
+   "provider": "elevenlabs",
+   "model_id": "veo-3.1-generate-001",
+   "generation_id": "RamUGSA54mbJ7R063GOz",
+   "elevenlabs_start_frame_asset_id": "wHdQDXo22FFgh6JWRX2G",
+   "prompt": "Slow, smooth cinematic sideways dolly through this modern bathroom past the round backlit mirror towards the walk-in shower, warm soft light. Keep every wall, door, window, fixture, material, proportion and layout exactly as in the image; do not add, remove or change any architecture or furniture. Photorealistic, natural light. One continuous shot, no cuts, no transitions, no morphing.",
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "source_title": "Warme badkamer met tadelaktwanden--drive-7798be08072db6c3f39b.png",
+   "source_sha256": "3fef723fbbb1be37a69cabac25cf879001ae13cc99b52cfa2ebf3bbac704f4b6",
+   "portrait_start_frame": "bronnen/portret/badkamer.jpg",
+   "portrait_sha256": "0d557ecc8916511134cafa771cea76bf45aee5600658abb59456c779a3a02830",
+   "clip_sha256": "aa33374d6039008591b5bdb61457695753289790506e00bac878acec4f7e5bde",
+   "library_portrait_asset": "66835194-a708-4930-b236-507de13a395b",
+   "library_clip_asset": "99ef9256-50dd-4772-92bf-f8445692b36a",
+   "verified": "ffprobe 1080x1920 h264 24fps 8s, geen rotatie; frames gecontroleerd (volledig beeld, geen randen)"
+  }
+ },
+ "portrait_method": "getrouwe architectuurbehoudende uitsnede (geen outpainting) van het origineel, lanczos naar 1080x1920",
+ "unused_library_sources": "verkoopplattegronden 12/12A/12B gebruikt als kleine grafische accenten (public/plattegronden)",
+ "revisies": [
+  {
+   "versie": 2,
+   "jobId": "9bd7fd58-e4ed-42a0-8f09-5677a86184b3",
+   "wijzigingen": {
+    "versie": 2,
+    "vervallen": [
+     "Body 1 Hook 2",
+     "Body 2 Hook 3",
+     "Body 3 Hook 4"
+    ],
+    "toelichting": "Klantfeedback: spaar-zin in body 1 en 3 vervangen; 'verbouw' in body 2 vervangen door 'renovatie/gerenoveerd' (uitspraak); body 3 omgezet naar 'kopen op eigen kracht' + 'jouw eigen plek'; afgekeurde hooks (X) vervallen, B3H1 herschreven, B3H2 (matig) aangescherpt."
+   },
+   "hergebruikt": "alle 6 Veo-clips (bibliotheek, sha256 geverifieerd), muziekstem music_v1 (song_id ongewijzigd; bij tijdlijn >57 s licht vertraagd met atempo), goedgekeurde hook-voice-overs uit tts-cache",
+   "nieuw": "eleven_v4 voice-overs voor body 1, 2, 3 en hooks b3h1, b3h2"
+  }
+ ]
+}
