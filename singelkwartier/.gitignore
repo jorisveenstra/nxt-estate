@@ -1,0 +1,11 @@
+out
+node_modules
+build/
+bronnen/
+public/clips/
+public/vo/
+public/muziek/
+scripts/provenance.jsonl
+scripts/*.pending
+scripts/tts-cache/
+__pycache__/

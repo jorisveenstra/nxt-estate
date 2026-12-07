@@ -13,6 +13,7 @@ per woord en renderbeelden/AI-renders als achtergrond.
 | `tampah-beach-villas/` | Tampah Beach Villas (Lombok) | 2 bodies × 5 hooks |
 | `huisunie/` | Huisunie | 3 bodies, 12 video's |
 | `nxt-estate/` | nxt.estate (eigen ads, kantoorunits) | V2–V4 × 3 hooks |
+| `singelkwartier/` | Singelkwartier (Vlissingen), kerst-ads via het portaal | 3 bodies × 5 hooks |
 
 ## Opzet
 
@@ -76,3 +77,9 @@ rclone config create gdrive drive scope=drive.file   # eenmalig: Google-account 
 ```
 
 `media.sh` kopieert alleen; er wordt nooit iets verwijderd aan de andere kant.
+
+## Portaal-bridge
+
+`tools/portal_bridge.py` is de client van het NXT-portaal voor video-jobs (claimen, voortgang, verbruik, uploads).
+Haal vóór elke job de actuele versie op bij het portaal en vervang deze kopie. Job-tokens, bonnen (`.nxt-*.json`)
+en ondertekende URL's horen nooit in git.

@@ -1,0 +1,12 @@
+{
+  "name": "singelkwartier-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kerst-advertentievideo's voor Singelkwartier Vlissingen (3 bodies x 5 hooks, staand 1080x1920)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "vo": "python3 scripts/maak_vo.py",
+    "timing": "python3 scripts/lijn_uit.py",
+    "render": "python3 scripts/render.py"
+  }
+}

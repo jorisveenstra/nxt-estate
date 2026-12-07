@@ -1,0 +1,23 @@
+{
+ "bouwput": 5.0,
+ "bouwrijp-overzicht": 5.0,
+ "bouwterrein-straat": 5.0,
+ "bouwterrein-wijk": 5.0,
+ "drone-boven": 8.0,
+ "eindkaart": 3.0,
+ "gevel-avond": 8.0,
+ "gevel-dag": 8.0,
+ "graaf-laag": 5.0,
+ "hoek-kruispunt": 8.0,
+ "hoek-straat": 8.0,
+ "int-a": 8.0,
+ "int-f": 8.0,
+ "int-h": 8.0,
+ "kraan": 5.0,
+ "ruwbouw-binnenterrein": 3.5,
+ "ruwbouw-blok-straat": 3.0,
+ "ruwbouw-overzicht": 4.0,
+ "sleuf": 4.0,
+ "topdown-straat": 5.0,
+ "vloeren": 4.0
+}

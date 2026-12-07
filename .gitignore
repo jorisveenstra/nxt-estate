@@ -28,3 +28,7 @@ out/
 .DS_Store
 .env
 *.log
+
+# Portal-bridge: lokale verbruiks-/uploadbonnen en job-gegevens horen nooit in git
+.nxt-usage-*.json
+.nxt-media-*.json
