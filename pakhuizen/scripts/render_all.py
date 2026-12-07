@@ -31,7 +31,7 @@ def render(comp):
         return out
     tmp = PARTS / f"{comp}.tmp.mp4"
     cmd = ["npx", "remotion", "render", comp, str(tmp), "--muted", "--codec=h264", f"--crf={CRF}",
-           "--concurrency=2", f"--browser-executable={BROWSER}", "--log=error"]
+           "--concurrency=3", "--offthreadvideo-cache-size-in-bytes=1500000000", f"--browser-executable={BROWSER}", "--log=error"]
     subprocess.run(cmd, cwd=ROOT, check=True)
     tmp.rename(out)
     print("gerenderd", comp, flush=True)
@@ -63,7 +63,7 @@ def assemble(b, h):
 
 def main():
     comps = [f"Body-b{b}" for b in (1, 2, 3)] + [f"Hook-b{b}-h{h}" for b in (1, 2, 3) for h in range(1, 6)]
-    with ThreadPoolExecutor(2) as ex:
+    with ThreadPoolExecutor(1) as ex:
         list(ex.map(render, comps))
     for b in (1, 2, 3):
         for h in range(1, 6):
