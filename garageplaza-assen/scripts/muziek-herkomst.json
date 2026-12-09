@@ -1,0 +1,32 @@
+{
+ "state": "done",
+ "request": {
+  "model_id": "music_v1",
+  "prompt": "Uplifting, positive instrumental background music for a modern real-estate ad about new business storage units. Light upbeat corporate pop: muted electric guitar plucks, warm piano chords, soft claps and a steady light drum groove, around 110 BPM, optimistic and confident, clean and unobtrusive so a voice-over stays clear. No vocals, no lyrics.",
+  "force_instrumental": true,
+  "music_length_ms": 76000
+ },
+ "request_id": null,
+ "song_id": "M7hdKm8dfMeSc4qEfh4i",
+ "character_cost": null,
+ "header_names": [
+  "access-control-allow-headers",
+  "access-control-allow-methods",
+  "access-control-allow-origin",
+  "access-control-max-age",
+  "alt-svc",
+  "connection",
+  "content-length",
+  "content-type",
+  "date",
+  "server",
+  "song-id",
+  "strict-transport-security",
+  "vary",
+  "via",
+  "x-region",
+  "x-trace-id"
+ ],
+ "sha256": "bd3765d05e2261248aa1e34ed0402a0623998578055c896a5c523df130f1a046",
+ "file": "public/muziek/muziek.mp3"
+}
