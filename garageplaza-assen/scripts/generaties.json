@@ -1,0 +1,561 @@
+{
+ "vakman-in-box": {
+  "bron": "2025_12_Assen-schilder-in-box-1.jpg",
+  "bron_sha256": "bc2f26aa575a2410eaa788814a2b62d10311f6085cdc2b0195d6b53d7954c9c7",
+  "uitsnede": {
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  "portret_sha256": "5c9ff8e82de271acb8ccd345ff2f5ad3eb663b549abf9ef2249c08271cb1b472",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "rEq3djTVFnu0nq4jRsIc",
+  "elevenlabs_asset_id": "WtFRbxWLOIw1i0rgx24W",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in toward the open garage unit. The tradesman in white overalls stands relaxed with arms crossed, smiles and shifts his weight slightly; soft natural daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/vakman-in-box.mp4",
+  "clip_sha256": "83b5564eabe9a3e9d9bf70493db982c458cf1e3c379cdf828ff0a7bba0bb3292",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Vakman in open garagebox begane grond - rustige push-in - daglicht - 9x16",
+   "portret_asset": "ec3067b8-ffc1-4ab2-aaf3-050722cb6000",
+   "clip_asset": "9da3a057-7f3f-478a-8e7e-aa22ffc7de28"
+  }
+ },
+ "webshop-box": {
+  "bron": "2025_12_Assen-webshop-dame.jpg",
+  "bron_sha256": "a3d4c2cae8d9c16edda0a4b22d11836525d0e31f7c49949115b26550083b082b",
+  "uitsnede": {
+   "cx": 0.6,
+   "cy": 0.5
+  },
+  "portret_sha256": "44b8ce509824e0073d725fd58f62a863c1440ad73f8f6950b680df52e4109e4a",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "twBP36sUXAPLvSkpQpGI",
+  "elevenlabs_asset_id": "dWJhpqrxst0MD9HmGrlC",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in toward the open storage unit filled with shelves of cardboard boxes. The woman beside the door smiles and moves naturally and minimally; soft daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/webshop-box.mp4",
+  "clip_sha256": "85d3af842a5341b53afd7a61be79184a16b5e3995ef53556809093bb591447f0",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Webshopvoorraad in open garagebox - rustige push-in - daglicht - 9x16",
+   "portret_asset": "1e261062-4190-47d2-9601-700c5a6b7eee",
+   "clip_asset": "758bfdb0-3c82-4498-a890-08a575943b5a"
+  }
+ },
+ "rij-boxen-bg": {
+  "bron": "2025_12_Assen-rij-boxen-met-Porsche.jpg",
+  "bron_sha256": "087ae58d892a3f22a51ac7b36f5af637f297f71d7d0680160a6a434025a06aef",
+  "uitsnede": {
+   "cx": 0.62,
+   "cy": 0.5
+  },
+  "portret_sha256": "7178a390eb8404ed536d0d4b1009ca80a2ced278d1a6768b66a81979dc835507",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "NlkHOV8pHiXbFColcseU",
+  "elevenlabs_asset_id": "ZKG8icvHr7MsS3P3YwyQ",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, smooth sideways tracking camera move along the row of dark garage doors at eye level, slight parallax over the paved ground; overcast daylight. Nothing else moves. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/rij-boxen-bg.mp4",
+  "clip_sha256": "2eedf031e171f29b11993233669730a1b6ad9330019bf26957c452b5f6f638a9",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Rij garageboxen begane grond met open box - langzame zijwaartse beweging - daglicht bewolkt - 9x16",
+   "portret_asset": "24935706-5677-407e-99a8-4ada1db9728c",
+   "clip_asset": "0d2e14d7-10df-4229-9bf6-a7d1a9dc0a84"
+  }
+ },
+ "galerij-verdieping": {
+  "bron": "2025_12_Assen-motor-1e-verdieping.jpg",
+  "bron_sha256": "bcded1a4b9befcbad5ea954b257b4e818309d2d56e15ed3e43e8249e824baa66",
+  "uitsnede": {
+   "cx": 0.24,
+   "cy": 0.5
+  },
+  "portret_sha256": "c934e231e99da9b9f11548d22643f270c32353f8288d0c1cfc4bf74b7c65953e",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "H8h8ML9SWEGehHIpOBnU",
+  "elevenlabs_asset_id": "pi7b2p2pzyHXReSvOCxA",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, steady dolly forward along the first-floor walkway beside the long row of dark garage doors; overcast daylight, subtle parallax. Nothing else moves. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/galerij-verdieping.mp4",
+  "clip_sha256": "dc918a9afaa5d42f152e9202b7065a90a62b4c9c689dffac97d81a05ab86aea2",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Galerij eerste verdieping met rij boxen - rustige dolly vooruit - daglicht bewolkt - 9x16",
+   "portret_asset": "e3804cbe-8fcc-479e-b446-d64ac1892b23",
+   "clip_asset": "d150f66f-4793-4323-8711-d0926c5b4f0b"
+  }
+ },
+ "drone-park": {
+  "bron": "2025_09_DJI_20250830140623_0232_D_DENNIS1.jpg",
+  "bron_sha256": "d8e27ceefab1ce5c8c62892e637b643d5660780241ece6ce75f65ad9f243fbbc",
+  "uitsnede": {
+   "cx": 0.42,
+   "cy": 0.5
+  },
+  "portret_sha256": "37671b0dfb6d338fc8564df46dc17741d88ab84be41fbaddc089d0b40b51cbdf",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "OTRJwn9lmWFXv08ca4Mo",
+  "elevenlabs_asset_id": "T6fVAAd9266FO8TOaNAP",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, smooth aerial drone flight gently forward over the rows of dark garage buildings, slight descent; clouds drift slowly, sunny daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/drone-park.mp4",
+  "clip_sha256": "49351e4faf72f02e7e4e2acf01595205d54d6ab1d3a32dd9836b0e5a640d21f5",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Dronebeeld opgeleverd park met rijen boxen - langzame drone-vlucht vooruit - zonnig met wolken - 9x16",
+   "portret_asset": "ec1187d3-4cbc-4ed9-96f0-3074dce6dafc",
+   "clip_asset": "0565cc1d-1ac8-456f-a887-2e7a6ed1c83c"
+  }
+ },
+ "drone-rotonde": {
+  "bron": "2025_12_Assen-2.jpg",
+  "bron_sha256": "4b5bcf586ccd1c867d4d4c49de92319662e1b5062ceb09beae0a06b4c69479f8",
+  "uitsnede": {
+   "cx": 0.42,
+   "cy": 0.5
+  },
+  "portret_sha256": "769e4492af1cb4d9ea09fd6526aae7230c7a22c2f31a6de9495fd531f8cd02db",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "QStiCDAnOUbSPfcdGP7y",
+  "elevenlabs_asset_id": "OlWYpIf52rgOzduuYTcY",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, smooth aerial drone move drifting sideways with a gentle orbit; a few cars drive calmly on the road and roundabout, trees sway slightly, sunny daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/drone-rotonde.mp4",
+  "clip_sha256": "a4116141e57e3ef2e48bdeeaa53d3dc3797f2d2be74455ab99a3c68934137daa",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Dronebeeld ligging aan Europa-ring Noord met rotonde - langzame drone-orbit - zonnig - 9x16",
+   "portret_asset": "eca3b433-661d-454e-925e-e084b269bfa4",
+   "clip_asset": "191075d1-c6ce-4143-bd65-f037676f42e9"
+  }
+ },
+ "camera": {
+  "bron": "2025_11_beveiliging_01-L.jpg",
+  "bron_sha256": "e44c53ac8561357e5b94e45e12f15074b2a0463a58e87776f38355bf97b9b0c0",
+  "uitsnede": {
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  "portret_sha256": "82a789c9cf4061247b22b3ca78b4a4af2c2ea3ae236a0f7a073b56372de69437",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "E0EhYy85WwdOvyQJQpvD",
+  "elevenlabs_asset_id": "VAPPCHEAKZN7aVlnHl81",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in toward the white dome security camera mounted on the dark facade; white clouds drift slowly across the blue sky. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/camera.mp4",
+  "clip_sha256": "666ec5447e87dd7e3eeac610b7f9426bc7b9092c6de322d7e0a7ddbf48f9706f",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Bewakingscamera aan gevel - subtiele push-in - zonnig blauwe lucht - 9x16",
+   "portret_asset": "7be51474-d705-45d6-959d-24fecd3300dc",
+   "clip_asset": "e517f5a0-4c3f-4f90-ada8-9067dd14af61"
+  }
+ },
+ "keytag": {
+  "bron": "2024_01_beveiliging.png",
+  "bron_sha256": "a518a4971843b6dc35a47e27cc83df6a5d4582ea1236d195ead26ab642a6e540",
+  "uitsnede": {
+   "cx": 0.47,
+   "cy": 0.5
+  },
+  "portret_sha256": "1c0faeef462f96539586fa2d9793f9e001090da90c4d1ec07733ce5ee7608bc5",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "CQCcgqa9G6o46RHMWTgy",
+  "elevenlabs_asset_id": "tqJCKieCjuFWnCOw53C1",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Close-up: the hand gently holds the key tag against the access reader and stays there, tiny natural hand movement, shallow depth of field, soft daylight; almost static camera with a very slight push-in. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/keytag.mp4",
+  "clip_sha256": "b81e1acb671cfcb13dbafb0e1799cdbdc6514a587cc88b905c5b3e5914546784",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Key-tag bij toegangspaal - subtiele beweging hand - daglicht - 9x16",
+   "portret_asset": "439213d1-f757-4ef7-9340-d4ae3d2542e1",
+   "clip_asset": "38893446-31a8-43e3-92c1-c4adcb3f9236"
+  }
+ },
+ "bus-laden": {
+  "bron": "2024_11_Visual-Garageplaza-Assen-sfeer_5.jpg",
+  "bron_sha256": "e57734cab0a9991ea60031102b900367d35b6fbd5f1ec7249c4d08dec9275db5",
+  "uitsnede": {
+   "cx": 0.52,
+   "cy": 0.5
+  },
+  "portret_sha256": "96aa7e4689df37a6c0635874589ff341bbfa16957c172f9cc1500b31fac80891",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "ohv3LtXi9VCyaoUkmXUI",
+  "elevenlabs_asset_id": "P4jfJgsjtJEIuJxuFPzQ",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, subtle push-in across the paved courtyard toward the van. The man by the van moves slightly and naturally, leaves on the trees sway gently; daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/bus-laden.mp4",
+  "clip_sha256": "4b429601b956b1d8e0fc79a00d9f0481512f70f3423d9e22c9f2b870d5b7f407",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Bestelbus laden op terrein met loopbrug (render) - rustige push-in - daglicht - 9x16",
+   "portret_asset": "d624dcd1-40dc-4266-9b5c-67a237f843c9",
+   "clip_asset": "37d1b5b6-0c53-45cc-9c6e-f25d022b982e"
+  }
+ },
+ "open-box-stelling": {
+  "bron": "2024_11_Visual-Garageplaza-Assen-sfeer_4.jpg",
+  "bron_sha256": "62cb898aa5f9985b684a7c18f30c73fffe46508997dc8af7bd38c1f666112e1b",
+  "uitsnede": {
+   "cx": 0.42,
+   "cy": 0.5
+  },
+  "portret_sha256": "3bc3864a8dcdefaf299d4523be19789fdd811fc29a476a432a3fc6d60810545d",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "nJDomVRuDg8zBswabt80",
+  "elevenlabs_asset_id": "TWtj01DUyjDa1gRTfniU",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in toward the open garage unit with the metal shelving; soft daylight and gentle moving shadows. Nothing else moves. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/open-box-stelling.mp4",
+  "clip_sha256": "945ae0ac1ddd298ce28c4628167df5ba3db3eabb3c647b6213bba19046f40285",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Open garagebox met stelling en dozen (render) - rustige push-in - daglicht - 9x16",
+   "portret_asset": "8152ad40-7107-43a5-a36c-27dbc1f2a64b",
+   "clip_asset": "84ccec11-540b-4a76-8bab-e1571ebf6af1"
+  }
+ },
+ "galerij-render": {
+  "bron": "2024_11_Visual-Garageplaza-Assen-sfeer_3.jpg",
+  "bron_sha256": "3868564acf21768372ab56d0d87a70f38bf726b5dd126447b1dc8245128fb397",
+  "uitsnede": {
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  "portret_sha256": "53168a5c0877781a61af26c3d0fc09ffab85f7b9a61031a2283312cccd155998",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "NNB4LAvFs98ZeqczaCIO",
+  "elevenlabs_asset_id": "6mfbNWyc8drGxPQjlDFp",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, subtle upward drifting camera move toward the first-floor gallery railing. The two people move slightly and naturally while talking; soft daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/galerij-render.mp4",
+  "clip_sha256": "2af8029edc7c3d2be407966b28b47def3dbab9a89ebbd8bcb0b82ba3698b49dd",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Galerij verdieping met ondernemers (render) - langzame beweging omhoog - daglicht - 9x16",
+   "portret_asset": "855561aa-45ee-4b40-b3dc-ceff63e2531b",
+   "clip_asset": "21b46812-6914-4746-9163-c2ed140a4397"
+  }
+ },
+ "straat-render": {
+  "bron": "2023_12_Garageplaza_Assen.jpg",
+  "bron_sha256": "331e50fe8f00412c539c8f818cb54aebc8e478ed42d9eeaa4e944462da591598",
+  "uitsnede": {
+   "cx": 0.62,
+   "cy": 0.5
+  },
+  "portret_sha256": "2c55b8d6a2dac373da38c06ce735f719fbf5f1f0fbdc3845b7ff20d478db58f9",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "8S4KHPlgdBBsMsbaMgRr",
+  "elevenlabs_asset_id": "ZFOOIoe7x9qU2U4gKe9W",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Slow, steady dolly forward down the paved lane between the garage buildings; people move slightly and naturally, leaves sway gently; daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/straat-render.mp4",
+  "clip_sha256": "da91ab2ca41fd25470123c8f21fb640a82f94bc69d717f7ccc7a2ba3fc6a3db5",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Binnenstraat tussen de boxen met loopbrug (render) - rustige dolly vooruit - daglicht - 9x16",
+   "portret_asset": "a99d0d3f-1f0f-4c0e-9a07-fc0333e83e73",
+   "clip_asset": "bbd05090-3e96-4ff4-8ae5-881277b4f030"
+  }
+ },
+ "makelaar-gesprek": {
+  "bron": "2025_11_Header-finance.jpg",
+  "bron_sha256": "9bdac29b643ee6b6d1a9d112ed6b9a7e4b0574e8a34104765083bec9e3ac0274",
+  "uitsnede": {
+   "cx": 0.58,
+   "cy": 0.5
+  },
+  "portret_sha256": "d93927007ddbb21d179786db1ce485397e018b6e0818b7ebf386da97fda805dd",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "1K1fotbcGGq09fGo4XMN",
+  "elevenlabs_asset_id": "jpEnqAzQjsbtCWX0tcqc",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in. The man in the suit with glasses smiles and nods naturally during a friendly business meeting at the table; soft indoor daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/makelaar-gesprek.mp4",
+  "clip_sha256": "0e3e4dae95614e80dc1206128998131202eced5c519d78027b48bcc529d522fc",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Gesprek met adviseur aan tafel - subtiele push-in - binnen daglicht - 9x16",
+   "portret_asset": "9619ccaf-24dd-452e-b9a9-429f8da3f470",
+   "clip_asset": "025dfbf7-7864-43c2-adbb-850a4d5f23c3"
+  }
+ },
+ "schuur-dozen": {
+  "bron": "2025_11_Opslag-header.jpg",
+  "bron_sha256": "b8d2dd28dcab310c4576e444dde58e42ed12f8b5dd16263b2d9d918187d6659a",
+  "uitsnede": {
+   "cx": 0.52,
+   "cy": 0.5
+  },
+  "portret_sha256": "9b3424715461a89bab9fb1988949dec37d6986ef9bfe3efcbe617a7aca425023",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "1bZadSACLJQ8BYsxnkcN",
+  "elevenlabs_asset_id": "IvzlrxWuH2MuevSMKZKM",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Subtle handheld feel, almost static. The man holding the cardboard boxes in the cluttered shed shifts his grip and looks toward the camera naturally; warm indoor light. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": "public/clips/schuur-dozen.mp4",
+  "clip_sha256": "c111d273388b944eb7fdbd571948d6d1ac2ec9c01a3c8b734ad03e98df196662",
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Man met dozen in volle schuur - subtiele handheld - binnen warm licht - 9x16",
+   "portret_asset": "5135a1c3-56db-413d-9416-82eb9bc001fd",
+   "clip_asset": "8d252e19-0190-4061-90ba-fb13eb015e9c"
+  }
+ },
+ "bus-dozen": {
+  "bron": "2025_11_Header-opslag-L.jpg",
+  "bron_sha256": "d194c4ad2afa8aa86b93f09c969e6ec1a6e8ed929acaa138f73ecd40126b8e22",
+  "uitsnede": {
+   "cx": 0.3,
+   "cy": 0.5
+  },
+  "portret_sha256": "232b3fa5c9b758b0043aed69cab8e43b07a38de8ee1340f67b5f14c2311c0c5e",
+  "status": "failed",
+  "reden": "moderated",
+  "model_id": "veo-3.1-generate-001",
+  "generation_id": "AkwoDIvfHLfYSy9m9wm8",
+  "elevenlabs_asset_id": "2csf0aP0t55Njf9aHpPL",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in. The smiling man in work clothes holds the cardboard box and shifts slightly and naturally beside the open van; soft daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "clip": null,
+  "clip_sha256": null,
+  "bibliotheek": {
+   "titel_clip": "Garageplaza Assen - Ondernemer met doos bij bestelbus - subtiele push-in - daglicht - 9x16",
+   "portret_asset": "981d3f10-0796-4223-bc4e-f18f223cf51d",
+   "clip_asset": null
+  }
+ },
+ "luchtvideo": {
+  "bron": "2025_06_GP-assen-juni-25-low.mp4",
+  "bron_sha256": "06f47fb8154ae8577c5ce35f6416fd702e6954e6e11a332b2845318a632310f1",
+  "status": "origineel beeld (1280x720), verticale uitsnede 406x720 opgeschaald naar 1080x1920; geen AI",
+  "clip": "public/clips/luchtvideo.mp4"
+ },
+ "motor-verdieping": {
+  "bron": "2025_12_Motor-2.jpg",
+  "bron_sha256": "a2b9dfe2a953302d12089ab7313f17caddff6ad11870d28c53ba4b54fcc0cb18",
+  "uitsnede": {
+   "cx": 0.45,
+   "cy": 0.5
+  },
+  "portret_sha256": "36b7d0e25b6f7e7f49479dfeec0f5d637bb0a34c7c4559faef3b1f667fe3fb31",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "elevenlabs_asset_id": "3JLuIK6oG5gs6RyCicxS",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in toward the open garage unit on the first floor where two motorcycles are parked; the warm interior lights glow, the evening sky darkens slowly. Nothing else moves. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "generation_id": "p55lNcrUK1YPMAN4ClfC",
+  "request_id": null,
+  "start_antwoord_headers": [
+   "access-control-allow-headers",
+   "access-control-allow-methods",
+   "access-control-allow-origin",
+   "access-control-max-age",
+   "alt-svc",
+   "connection",
+   "content-length",
+   "content-type",
+   "date",
+   "retry-after",
+   "server",
+   "strict-transport-security",
+   "vary",
+   "via",
+   "x-region",
+   "x-trace-id"
+  ],
+  "content_url_aanwezig": true,
+  "clip": "public/clips/motor-verdieping.mp4",
+  "clip_sha256": "85b8841740054c1becc322dce707bc6c01535586b875f7fab7aedc1947a14113",
+  "geometrie": {
+   "breedte": 1080,
+   "hoogte": 1920,
+   "sar": "1:1",
+   "duur": 8.0
+  },
+  "provider_status": {
+   "status": "completed"
+  },
+  "bibliotheek": {
+   "portret_asset": "ff18f559-ec02-4d18-9702-dba0de724fde",
+   "clip_asset": "3fd3c42c-5a94-4097-ba99-b423314abde9",
+   "titel_clip": "Garageplaza Assen - Twee motoren in open box eerste verdieping - rustige push-in - avond - 9x16",
+   "titel_portret": "Garageplaza Assen - Twee motoren in open box eerste verdieping - startbeeld - avond - 9x16"
+  }
+ },
+ "fietsen-hobby": {
+  "bron": "2025_12_Man-met-fietsen.jpg",
+  "bron_sha256": "e297b38ccd609632da6a1deeaa4f673c4675c297a823de7f1eb8dec7f3d24f86",
+  "uitsnede": {
+   "cx": 0.54,
+   "cy": 0.5
+  },
+  "portret_sha256": "2c73a0c0c565cfc112608da409e4dd394e71b7da9bfc7dee035447aeabcf26ce",
+  "status": "done",
+  "reden": null,
+  "model_id": "veo-3.1-generate-001",
+  "elevenlabs_asset_id": "rQxHmdraBv8HFQXmMKyg",
+  "instellingen": {
+   "model_id": "veo-3.1-generate-001",
+   "prompt": "Very slow, subtle push-in toward the open garage unit on the first floor with bicycles and a workbench. The man beside the door smiles and shifts his weight slightly and naturally; soft overcast daylight. One continuous shot, no cuts, no transitions, no morphing. Keep the buildings, doors, proportions, materials and layout exactly as in the image. No text, no new objects.",
+   "resolution": "1080p",
+   "duration_secs": 8,
+   "generate_audio": false,
+   "aspect_ratio": "9:16"
+  },
+  "generation_id": "vPZCjMdzexQlXqeSOlz2",
+  "request_id": null,
+  "start_antwoord_headers": [
+   "access-control-allow-headers",
+   "access-control-allow-methods",
+   "access-control-allow-origin",
+   "access-control-max-age",
+   "alt-svc",
+   "connection",
+   "content-length",
+   "content-type",
+   "date",
+   "retry-after",
+   "server",
+   "strict-transport-security",
+   "vary",
+   "via",
+   "x-region",
+   "x-trace-id"
+  ],
+  "content_url_aanwezig": true,
+  "clip": "public/clips/fietsen-hobby.mp4",
+  "clip_sha256": "bfa70a045888b5f1b1423f9b05145e6379fe947200419f6f7407fc429d9b3d67",
+  "geometrie": {
+   "breedte": 1080,
+   "hoogte": 1920,
+   "sar": "1:1",
+   "duur": 8.0
+  },
+  "provider_status": {
+   "status": "completed"
+  },
+  "bibliotheek": {
+   "portret_asset": "17b0dc52-803f-4788-8e8f-501f909d3a4e",
+   "clip_asset": "1667f564-1718-4264-bfc5-2be852a3df0e",
+   "titel_clip": "Garageplaza Assen - Man bij box met fietsen en werkbank eerste verdieping - rustige push-in - daglicht bewolkt - 9x16",
+   "titel_portret": "Garageplaza Assen - Man bij box met fietsen en werkbank eerste verdieping - startbeeld - daglicht bewolkt - 9x16"
+  }
+ }
+}

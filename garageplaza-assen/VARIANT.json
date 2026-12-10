@@ -1,0 +1,7 @@
+{
+ "titel": "Body 1 Hook 1",
+ "compositie": "Body1-Hook1",
+ "render": "python3 scripts/render.py b1h1",
+ "formaat": "1080x1920, 30 fps",
+ "voice_model": "eleven_v4"
+}

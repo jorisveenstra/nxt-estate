@@ -1,0 +1,153 @@
+{
+ "b1": {
+  "titel": "Je motor veilig gestald: met de goederenlift naar boven",
+  "doelgroep": "Motorliefhebbers en particulieren uit Assen en omgeving",
+  "hooks": [
+   "Staat je motor de hele winter onder een hoes in de schuur?",
+   "Zoek je in Assen een droge en beveiligde plek voor je motor?",
+   "Heb je thuis meer motoren dan ruimte in je garage?",
+   "Wil je je motor stallen in een eigen box, achter een afgesloten hek met camera's?",
+   "Bij Garageplaza Assen is de begane grond uitverkocht. Voor je motor is er boven nog plek."
+  ],
+  "zinnen": [
+   [
+    "s1",
+    "Alle boxen op de begane grond van Garageplaza Assen zijn verkocht, en ook boven is het merendeel al weg."
+   ],
+   [
+    "s2",
+    "Met de auto kun je dus niet meer naar binnen, maar je motor gaat gewoon mee naar boven."
+   ],
+   [
+    "s3",
+    "De ruime goederenlift draagt tot 2.000 kilo, dus je motor staat zo voor je eigen deur."
+   ],
+   [
+    "s4",
+    "Kies een box van 16,5, 18 of 21 vierkante meter, met stroom en licht."
+   ],
+   [
+    "s5",
+    "Het terrein gaat alleen open met je eigen key-tag en wordt 24/7 bewaakt met camera's."
+   ],
+   [
+    "s6",
+    "Elke box heeft inbraak- en brandbeveiliging, gekoppeld aan een meldkamer."
+   ],
+   [
+    "s7",
+    "Kopen kan vanaf 23.500 euro vrij op naam, exclusief btw, en je betaalt geen overdrachtsbelasting."
+   ],
+   [
+    "cta1",
+    "Wil je weten welke boxen er nog vrij zijn en wat in jouw situatie mag?"
+   ],
+   [
+    "cta2",
+    "Klik op de knop hieronder en plan een afspraak met de makelaar."
+   ]
+  ]
+ },
+ "b2": {
+  "titel": "Meer ruimte voor je spullen: een van de laatste boxen in Assen",
+  "doelgroep": "Particulieren uit Assen en omgeving met ruimtegebrek thuis",
+  "hooks": [
+   "Puilt je schuur, zolder of garage uit van de spullen?",
+   "Zoek je in Assen extra ruimte voor je fietsen, je hobby of je spullen?",
+   "Staan je fietsen, kampeerspullen en tuinmeubels thuis altijd in de weg?",
+   "Wil je liever een eigen box kopen dan elke maand opslag huren?",
+   "Dit zijn de laatste garageboxen in Assen: beneden is alles verkocht, en boven gaat het hard."
+  ],
+  "zinnen": [
+   [
+    "s1",
+    "Bij Garageplaza Assen koop je een eigen, nieuwe box, als extra ruimte naast je huis."
+   ],
+   [
+    "s2",
+    "De begane grond is al helemaal verkocht, en ook boven is het merendeel al weg."
+   ],
+   [
+    "s3",
+    "De laatste boxen liggen op de eerste verdieping, bereikbaar met de trap en een ruime goederenlift."
+   ],
+   [
+    "s4",
+    "Fietsen, dozen en zelfs je motor gaan zo mee naar boven, zonder sjouwen."
+   ],
+   [
+    "s5",
+    "Je kiest een box van 16,5 tot 21 vierkante meter, met stroom en licht."
+   ],
+   [
+    "s6",
+    "Het terrein gaat alleen open met je eigen key-tag, met camera's en een alarm dat gekoppeld is aan een meldkamer."
+   ],
+   [
+    "s7",
+    "Omdat alles nieuw is, betaal je geen overdrachtsbelasting, en kopen kan vanaf 23.500 euro vrij op naam, exclusief btw."
+   ],
+   [
+    "cta1",
+    "Benieuwd welke boxen er nog vrij zijn en wat in jouw situatie mag?"
+   ],
+   [
+    "cta2",
+    "Klik op de knop hieronder en ontvang de verkoopdocumentatie."
+   ]
+  ]
+ },
+ "b3": {
+  "titel": "Als particulier investeren in een nieuwe garagebox",
+  "doelgroep": "Particuliere kopers die een box willen kopen en zakelijk verhuren",
+  "hooks": [
+   "Wil je als particulier investeren in iets tastbaars, zoals een nieuwe garagebox?",
+   "Zoek je een overzichtelijke investering in Assen, met een instap vanaf 23.500 euro?",
+   "Wil je een garagebox kopen en vooraf precies weten wat wel en niet mag bij de verhuur?",
+   "Heb je spaargeld dat je liever in een eigen stukje vastgoed steekt?",
+   "Bij Garageplaza Assen is de begane grond uitverkocht. Op de verdieping kun je nog instappen."
+  ],
+  "zinnen": [
+   [
+    "s1",
+    "Bij Garageplaza Assen koop je als particulier een nieuwe garagebox, al vanaf 23.500 euro vrij op naam, exclusief btw."
+   ],
+   [
+    "s2",
+    "Alle boxen op de begane grond zijn al verkocht, en ook op de verdieping is het merendeel weg."
+   ],
+   [
+    "s3",
+    "Je kiest uit de laatste boxen van 16,5 tot 21 vierkante meter, bereikbaar met een goederenlift tot 2.000 kilo."
+   ],
+   [
+    "s4",
+    "Het terrein gaat alleen open met een persoonlijke key-tag en wordt 24/7 bewaakt met camera's."
+   ],
+   [
+    "s5",
+    "Elke box heeft inbraak- en brandbeveiliging, gekoppeld aan een meldkamer."
+   ],
+   [
+    "s6",
+    "Omdat alles nieuw is, betaal je geen overdrachtsbelasting, en de VvE-bijdrage is 25 euro per maand."
+   ],
+   [
+    "s7",
+    "Koop je als particulier, dan verhuur je de box zakelijk, bijvoorbeeld aan een ondernemer."
+   ],
+   [
+    "s8",
+    "Wat bij jouw situatie past, bespreek je vooraf met de makelaar."
+   ],
+   [
+    "cta1",
+    "Wil je weten welke boxen er nog vrij zijn?"
+   ],
+   [
+    "cta2",
+    "Klik op de knop hieronder en plan een afspraak met de makelaar."
+   ]
+  ]
+ }
+}
