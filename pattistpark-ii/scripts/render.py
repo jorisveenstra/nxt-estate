@@ -43,7 +43,8 @@ def render(comp):
         return uit
     tmp = SEG / f"{comp}.tmp.mp4"
     cmd = ["npx", "remotion", "render", comp, str(tmp), "--muted", "--codec=h264", "--crf=24",
-           "--concurrency=2", "--log=error"]
+           "--concurrency=2", "--log=error",
+           "--offthreadvideo-cache-size-in-bytes=700000000", "--offthreadvideo-video-threads=1"]
     if BROWSER:
         cmd += ["--browser-executable", BROWSER]
     run(cmd)
