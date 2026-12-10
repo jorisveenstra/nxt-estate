@@ -9,21 +9,18 @@ cd "$(dirname "$0")/.."
 OUT=out; PARTS=out/parts; mkdir -p "$PARTS"
 BROWSER=()
 [ -n "${CHROME:-}" ] && BROWSER=(--browser-executable="$CHROME")
-R() { npx remotion render "$1" "$2" --codec=h264 --crf=24 --muted --concurrency=2 "${BROWSER[@]}" --log=error; }
+R() { npx remotion render "$1" "$2" --codec=h264 --crf=24 --muted --concurrency=3 --offthreadvideo-cache-size-in-bytes=800000000 "${BROWSER[@]}" --log=error; }
 
 jobs=()
 for b in 1 2 3; do jobs+=("Body-b$b $PARTS/body-b$b.mp4"); done
 for b in 1 2 3; do for h in 1 2 3 4 5; do jobs+=("Hook-b$b-h$h $PARTS/hook-b$b-h$h.mp4"); done; done
-pids=()
+# Eén render tegelijk met 3 workers en begrensde videocache (geheugen; 2 tegelijk liep tegen de OOM-killer)
 for j in "${jobs[@]}"; do
   set -- $j
   [ -s "$2" ] && continue
-  R "$1" "$2.tmp.mp4" && mv "$2.tmp.mp4" "$2" &
-  pids+=($!)
-  # maximaal twee renders tegelijk (4 cores)
-  while [ "$(jobs -rp | wc -l)" -ge 2 ]; do wait -n; done
+  R "$1" "$2.tmp.mp4"
+  mv "$2.tmp.mp4" "$2"
 done
-wait
 
 # Muziekbed één keer normaliseren
 [ -s "$PARTS/kerst-norm.wav" ] || ffmpeg -v error -y -i public/muziek/kerst.mp3 -af loudnorm=I=-27:TP=-3:LRA=11 -ar 48000 "$PARTS/kerst-norm.wav"
