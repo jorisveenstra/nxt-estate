@@ -1,0 +1,67 @@
+{
+  "b1": {
+    "doelgroep": "Starters (25-35 jaar)",
+    "hooks": [
+      "Wil jij de kerst van 2027 vieren in je eigen huis, in plaats van in een huurwoning?",
+      "Ben je klaar met huren en zoek je een nieuwbouwwoning vanaf 289.000 euro?",
+      "Je eerste koophuis: nieuwbouw, energielabel A+++ en geen voorfinanciering nodig.",
+      "Heb je al gezien wat er in het hart van Sluiskil gebouwd wordt?",
+      "Zoek je een betaalbare eerste koopwoning? Bij De Ark in Sluiskil is er nog keus."
+    ],
+    "zinnen": [
+      ["intro", "Dit is De Ark, in het hart van Sluiskil."],
+      ["kerk", "Op de plek van het voormalige kerkgebouw worden twaalf nieuwbouwwoningen gebouwd, waaronder drie appartementen."],
+      ["prijs", "De prijzen beginnen bij 289.000 euro."],
+      ["financiering", "Je hebt geen voorfinanciering nodig, want je betaalt bij oplevering."],
+      ["keuken", "Het sanitair zit er al in, en de keuken richt je naar je eigen smaak in, klaar voor je eerste eigen kerstdiner."],
+      ["energie", "Met zonnepanelen, goede isolatie, geen aardgas en energielabel A+++ woon je energiezuinig, ook als het buiten koud is."],
+      ["dorp", "De supermarkt, de huisarts en de kapper vind je gewoon in het dorp, en Terneuzen ligt op een kwartier rijden."],
+      ["oplevering", "De oplevering wordt verwacht in het eerste kwartaal van 2027."],
+      ["kerstboom", "Dan zet je in december je eerste eigen kerstboom neer."],
+      ["kerst", "Dus de kerst van 2027 vier je niet meer in een huurhuis, maar in je eigen huis."],
+      ["cta", "Zie je jezelf hier al onder de kerstboom zitten? Klik op de knop hieronder voor alle informatie en plan een afspraak met onze makelaar."]
+    ]
+  },
+  "b2": {
+    "doelgroep": "Jonge gezinnen (doorstromers, 3-4 personen)",
+    "hooks": [
+      "Wil je de kerst van 2027 met je gezin vieren in een gloednieuw, energiezuinig huis?",
+      "Komt jullie gezin ruimte tekort in je huidige woning?",
+      "Een nieuwbouwwoning met keuze uit zes types, en de basisschool gewoon in het dorp.",
+      "Weet jij al welke woning in De Ark bij jullie gezin past?",
+      "Wil je doorstromen naar nieuwbouw, zonder dat je voorfinanciering nodig hebt?"
+    ],
+    "zinnen": [
+      ["intro", "Dit is De Ark, in het hart van Sluiskil."],
+      ["types", "Hier worden twaalf nieuwbouwwoningen gebouwd, in zes verschillende types."],
+      ["indeling", "Zo kies je de indeling die bij jullie gezin past, met afhankelijk van het type opties zoals een dakkapel, een extra slaapkamer of een verlengde woonkamer met meer ruimte voor de kersttafel."],
+      ["energie", "De woningen zijn gasloos, goed geïsoleerd en krijgen zonnepanelen en energielabel A+++, dus ook in de winter woon je comfortabel."],
+      ["dorp", "De basisschool, de huisarts en de supermarkt voor de kerstboodschappen vind je gewoon in het dorp."],
+      ["financiering", "En je hebt geen voorfinanciering nodig tot de oplevering."],
+      ["oplevering", "De oplevering wordt verwacht in het eerste kwartaal van 2027, en er is nog keus."],
+      ["kerst", "Zo staat de kerstboom van 2027 in jullie nieuwe woonkamer, en vieren jullie de feestdagen samen in een gloednieuw huis."],
+      ["cta", "Zie je jullie gezin hier al aan de kersttafel zitten? Klik op de knop hieronder voor alle informatie en plan een afspraak met onze makelaar."]
+    ]
+  },
+  "b3": {
+    "doelgroep": "Rust- en ruimtezoekers van buiten de regio",
+    "hooks": [
+      "Wil je de kerst van 2027 vieren in een nieuw huis, in een rustig Zeeuws dorp?",
+      "Zoek je een hechte dorpsgemeenschap, met Gent, Middelburg en Goes op ongeveer een half uur rijden?",
+      "Een nieuwbouwwoning vanaf 289.000 euro, in een Zeeuws dorp met de dagelijkse voorzieningen dichtbij.",
+      "Ken jij Sluiskil al? Dan is het tijd om kennis te maken.",
+      "Ben je toe aan een nieuwe start in een klein dorp, in een energiezuinige nieuwbouwwoning?"
+    ],
+    "zinnen": [
+      ["kerk", "Op de plek van het voormalige kerkgebouw De Ark, midden in Sluiskil, worden twaalf nieuwbouwwoningen gebouwd."],
+      ["dorp", "Sluiskil is een klein dorp met een hechte en trotse gemeenschap, een fijne plek om de feestdagen in alle rust door te brengen."],
+      ["voorzieningen", "Toch heb je de dagelijkse voorzieningen dichtbij: een supermarkt voor je kerstboodschappen, dorpswinkels, een huisarts en een apotheek."],
+      ["bereikbaar", "Met de auto ben je binnen een kwartier in Terneuzen, en in ongeveer een half uur in Gent, Middelburg of Goes."],
+      ["energie", "De woningen zijn gasloos, krijgen zonnepanelen en hebben energielabel A+++, dus ook in de koude wintermaanden woon je comfortabel."],
+      ["prijs", "De prijzen beginnen bij 289.000 euro."],
+      ["oplevering", "De oplevering wordt verwacht in het eerste kwartaal van 2027, en er is nog keus."],
+      ["kerst", "Zo begin je aan een nieuw hoofdstuk, en steek je in december 2027 de kerstverlichting aan in je nieuwe huis in Zeeland."],
+      ["cta", "Kom kennismaken met Sluiskil en De Ark. Klik op de knop hieronder voor alle informatie en plan een afspraak met onze makelaar."]
+    ]
+  }
+}

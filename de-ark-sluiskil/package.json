@@ -1,0 +1,13 @@
+{
+  "name": "de-ark-sluiskil-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kerstadvertenties voor De Ark, Sluiskil (3 bodies x 5 hooks, 9:16 1080x1920)",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "muziek": "python3 scripts/maak_muziek.py",
+    "timing": "python3 scripts/lijn_uit.py",
+    "render": "bash scripts/render.sh"
+  }
+}

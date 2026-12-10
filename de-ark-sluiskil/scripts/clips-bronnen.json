@@ -1,0 +1,119 @@
+{
+ "bibliotheek": {
+  "gevel-gouden-uur": {
+   "frameio_library_asset_id": "8a4f8b5c-b734-4c9c-b0f2-091ce4ee4ba6",
+   "title": "De Ark Sluiskil - Voorgevel topgevelwoning met verlichte ramen - rustige camerabeweging - gouden uur - 9x16",
+   "sha256": "2fd5cfb0363fc5e3f5394504107f379bd3d845df9d967385e03ee09aa5cab914",
+   "sourceSha256": "c85fbf40cb8646929bdd0f8e85dcb7a0203bd0ac38b9f88a1aa3e2a21c9fdb95",
+   "generationId": "0WVaKFudw4zCAZ1gbrbz",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "straat-avond": {
+   "frameio_library_asset_id": "011ab487-d86b-4393-982c-dbb5163ca621",
+   "title": "De Ark Sluiskil - Straatbeeld baksteenwoning met voortuin - rustige camerabeweging langs de gevel - avondlicht - 9x16",
+   "sha256": "4c42549e93357399c312e7e21f25b2d0c221b84cf246cd9ced3b23b1e4068d94",
+   "sourceSha256": "4cf0ac685426d048d9094fbb914076373f6d494e04743720c335d147f75971f8",
+   "generationId": "C7hY0JQETUwDlu6n190S",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "luchtbeeld-zonsondergang": {
+   "frameio_library_asset_id": "df2a8bbd-fcaa-4820-ae03-a589d475c276",
+   "title": "De Ark Sluiskil - Luchtbeeld bouwblok met hoekwoning - langzame drone-achtige beweging - zonsondergang - 9x16",
+   "sha256": "c1c2a563c64a4c3e8e5e12737e45751b7c97208318777544bec97e34c8b08c9e",
+   "sourceSha256": "35b96bea4fff66981a39e8c086da9e8cf4b046943946eb16acf860067787d6fe",
+   "generationId": "tocq9WgEMPEjuRYL7kpD",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "voorgevel-dag": {
+   "frameio_library_asset_id": "3d4d87a5-8450-4a1a-a419-1aa035165aa0",
+   "title": "De Ark Sluiskil - Voorgevel hoekwoningen met topgevel - langzame zijwaartse camerabeweging - daglicht - 9x16",
+   "sha256": "2c9b8d1c33cdb1510796f53ce9e5ef69f7722c2ca8444976000539dab5c2c36b",
+   "sourceSha256": "e42d3266377017e178ef2d12402059cad2576d47fc83108f21b046a3186aae72",
+   "generationId": "jkPZ6WiHugkcwNRLavuw",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "achtergevel-zonnepanelen": {
+   "frameio_library_asset_id": "161ddce2-1976-4008-ba88-071851755fa4",
+   "title": "De Ark Sluiskil - Achtergevel met zonnepanelen en tuin - rustige camerabeweging - daglicht - 9x16",
+   "sha256": "5e213669ea1052bd027211089215b08f2ee1b5a67004193deab0f4d4f448b0dc",
+   "sourceSha256": "148c313f08ad32cd2aa6c91f9b7dd2a6df97fa01f290952d50d1b86a07a0e370",
+   "generationId": "F72EuaGwRoocoeGiNcsH",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "achtertuin-fiets": {
+   "frameio_library_asset_id": "50dd5910-ce36-4a20-9a02-89cb80e1a300",
+   "title": "De Ark Sluiskil - Achtertuin met terras en kinderfiets - langzame inzoom - daglicht - 9x16",
+   "sha256": "6110a62c2c51b7035a77e24c6e2473c56a4e117be0d1a5e29ced71f9e790ecbf",
+   "sourceSha256": "db97c4cb4ba8a3e565d22e7b3a71f4bb56e61b8a4e2a5cbd57d3aa54885a19c3",
+   "generationId": "KB89ei0lGYHNNLYYQQaP",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "woonkamer": {
+   "frameio_library_asset_id": "315fa414-459e-4bc7-bb6d-d5d13c778048",
+   "title": "De Ark Sluiskil - Woonkamer met open keuken - rustige camerabeweging naar binnen - daglicht - 9x16",
+   "sha256": "dc691c9c90372873c12937cb9cacb7f15678a4a818e5e37f6796d95c0a88d748",
+   "sourceSha256": "234fa0848dcccf6c4a692a8d38ad9c901c1da58d338190a7d4f6c4c33524df0a",
+   "generationId": "28wAElHKnoFvkvWRapWR",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "eetkamer-keuken": {
+   "frameio_library_asset_id": "0f0e93e8-cb4e-475e-9cfe-7d60df3376b6",
+   "title": "De Ark Sluiskil - Eetkamer en keuken - rustige camerabeweging langs de eettafel - daglicht - 9x16",
+   "sha256": "fb554058824e93d24dfd5448680834c15e171a6149c8f173353bfa7f34b2d51a",
+   "sourceSha256": "14016196992fb48b415b1f1b4ed5808e64232206b57ce2ce74efc388bf79f8bc",
+   "generationId": "LPnZlkLV2gmj1O5qtbAL",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  },
+  "keuken-eiland": {
+   "frameio_library_asset_id": "5d422819-5cea-44d2-aef6-3f249117c224",
+   "title": "De Ark Sluiskil - Keuken met kookeiland en barkrukken - langzame inzoom - daglicht - 9x16",
+   "sha256": "a0d4ce8b422fba79bd8870a84b7a85954204411183da4a61e3242adfc74a8d6a",
+   "sourceSha256": "da765c23c8bddf0b2a504d64deee114f58d7dff77f7230f97d9af4bbe56fb509",
+   "generationId": "nRIrmWAxHg9jlZCmZI9B",
+   "model": "veo-3.1-generate-001 via ElevenLabs (eerdere batch)",
+   "opmerking": "hergebruikt, niet opnieuw gegenereerd"
+  }
+ },
+ "eigen_uitsneden": {
+  "dorp-luchtbeeld": {
+   "bron_frameio_asset_id": "frame:24b1119d-132d-45cd-bf8f-a2a4717bca46",
+   "bron_bestand": "Video3deArk.mp4",
+   "bron_sha256": "2906ef4555fb159340c80bf66b00111961daba71400256b777391be4488aab98",
+   "sha256": "6436f4bb37bfc1d1456f8e8ed1e2a24f519d98c4d50ad5cf1263d3b4fb05d6e6",
+   "ffmpeg": "ffmpeg -ss 21.1 -t 3.8 -i \"Video3deArk.mp4\" -an -vf \"crop=1350:2400:405:280,scale=1080:1920:flags=lanczos,setsar=1\" -r 30 -c:v libx264 -crf 16 -pix_fmt yuv420p clips/dorp-luchtbeeld.mp4",
+   "opmerking": "echte projectbeelden (geen AI), staand bijgesneden boven de ingebrande ondertitels van de bronvideo"
+  },
+  "dorp-supermarkt": {
+   "bron_frameio_asset_id": "frame:24b1119d-132d-45cd-bf8f-a2a4717bca46",
+   "bron_bestand": "Video3deArk.mp4",
+   "bron_sha256": "2906ef4555fb159340c80bf66b00111961daba71400256b777391be4488aab98",
+   "sha256": "7b459355781d1be51447ddb1608d77867b0514e7d11332c0c32a68a6623a1e6b",
+   "ffmpeg": "ffmpeg -ss 25.0 -t 1.23 -i \"Video3deArk.mp4\" -an -vf \"crop=1350:2400:405:280,scale=1080:1920:flags=lanczos,setsar=1\" -r 30 -c:v libx264 -crf 16 -pix_fmt yuv420p clips/dorp-supermarkt.mp4",
+   "opmerking": "echte projectbeelden (geen AI), staand bijgesneden boven de ingebrande ondertitels van de bronvideo"
+  },
+  "dorp-basisschool": {
+   "bron_frameio_asset_id": "frame:24b1119d-132d-45cd-bf8f-a2a4717bca46",
+   "bron_bestand": "Video3deArk.mp4",
+   "bron_sha256": "2906ef4555fb159340c80bf66b00111961daba71400256b777391be4488aab98",
+   "sha256": "6a59ee407ca6d0c31084bc8eb5c4897680a48885e621aeffe00c3563dc48582f",
+   "ffmpeg": "ffmpeg -ss 26.36 -t 1.4 -i \"Video3deArk.mp4\" -an -vf \"crop=1350:2400:405:280,scale=1080:1920:flags=lanczos,setsar=1\" -r 30 -c:v libx264 -crf 16 -pix_fmt yuv420p clips/dorp-basisschool.mp4",
+   "opmerking": "echte projectbeelden (geen AI), staand bijgesneden boven de ingebrande ondertitels van de bronvideo"
+  },
+  "bouw-luchtbeeld": {
+   "bron_frameio_asset_id": "frame:df2d31ac-06b5-4f5d-a87b-5893ef463f8f",
+   "bron_bestand": "De Ark 1.mp4",
+   "bron_sha256": "38f39814219abcda4ed3fc6d7afb74eed960a30f58c723b6463c8e15b63de607",
+   "sha256": "8b4e0b3d9f4ad327215a8220916d9b3838602b3883a1c410144714a64b18a6c9",
+   "ffmpeg": "ffmpeg -ss 6.17 -t 2.06 -i \"De Ark 1.mp4\" -an -vf \"crop=1350:2400:405:280,scale=1080:1920:flags=lanczos,setsar=1\" -r 30 -c:v libx264 -crf 16 -pix_fmt yuv420p clips/bouw-luchtbeeld.mp4",
+   "opmerking": "echte projectbeelden (geen AI), staand bijgesneden boven de ingebrande ondertitels van de bronvideo"
+  }
+ }
+}
