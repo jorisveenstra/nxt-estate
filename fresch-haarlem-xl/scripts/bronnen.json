@@ -1,0 +1,213 @@
+{
+ "_uitleg": "Hergebruikte bronnen uit de Frame.io-projectbibliotheek. Drone = echte beelden; overige = bestaande Veo 3.1 image-to-video clips (impressies, 1080x1920). Geen nieuwe beeldgeneratie in deze batch.",
+ "clips": {
+  "D1": {
+   "bestand": "clips/drone_3ac240e3.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:3ac240e3-70f9-452a-ae1c-0013cdae180e",
+    "titel": "DJI_20261204161817_0321_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "D2": {
+   "bestand": "clips/drone_5af05cc6.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:5af05cc6-62c3-4f8d-bef5-ec0693f4e614",
+    "titel": "DJI_20261204164726_0356_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "D3": {
+   "bestand": "clips/drone_72bfc398.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:72bfc398-5ffc-448a-b268-cf25b41db3ff",
+    "titel": "DJI_20261204160737_0301_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "D4": {
+   "bestand": "clips/drone_cb73e39a.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:cb73e39a-269e-4069-b7ab-5796a06786d0",
+    "titel": "DJI_20261204165826_0403_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "D5": {
+   "bestand": "clips/drone_cef83313.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:cef83313-2184-4a27-a1e0-e8971b9d0b5e",
+    "titel": "DJI_20261204160839_0304_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "D6": {
+   "bestand": "clips/drone_eccf4589.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:eccf4589-4478-4af6-b3e6-0293411497e6",
+    "titel": "DJI_20261204165321_0372_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "D7": {
+   "bestand": "clips/drone_f639215e.mp4",
+   "impressie": false,
+   "bron": {
+    "libraryAssetId": "frame:f639215e-8bd7-46ea-8826-d1ee9889ece9",
+    "titel": "DJI_20261204160542_0296_D.MP4",
+    "kind": "source_video",
+    "sha256": null,
+    "sourceSha256": null,
+    "generationId": null,
+    "beschrijving": "Echte staande dronebeelden (Bronnenbibliotheek/Staand), 4K HEVC, getranscodeerd naar 1080x1920 H.264 30 fps zonder geluid."
+   }
+  },
+  "gevel": {
+   "bestand": "clips/ai_11bb00ff.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "11bb00ff-b1e8-4dc0-8171-aef1dfdd2d69",
+    "titel": "Stock Haarlem XL - gevel met units en entrees - rustige zijwaartse beweging - daglicht",
+    "kind": "motion_clip",
+    "sha256": "739f6c8a9de7eb9d31083bea3c9297aa18f8dabbfb2117cecb282a5425d1f27d",
+    "sourceSha256": "aab644124fe28884f41608cfdac82acc276e7788daa71efb00efc4ebb994c23c",
+    "generationId": "Iw9EzZOBB8biJWkJACVg",
+    "beschrijving": "Gevelrij met unit-entrees en parkeerplek, impressie. Geschikt voor units/bereikbaarheid. Parkeercapaciteit niet bevestigd."
+   }
+  },
+  "terrein": {
+   "bestand": "clips/ai_2cf9c4af.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "2cf9c4af-6d8d-4ec0-8551-b8c7470b9722",
+    "titel": "Stock Haarlem XL - bedrijventerrein overzicht - langzame luchtopname vooruit - daglicht",
+    "kind": "motion_clip",
+    "sha256": "9bd5bf78265bb86c758b10ee567b7a04916e3eb6158ddd3af9e815f897f18434",
+    "sourceSha256": "00a3cb0ddddecb91ca7ec44e852700dab2f3811d24bcb880f66cb9b985db909f",
+    "generationId": "N39vmGfUd2qzlrv9blXt",
+    "beschrijving": "Luchtbeeld van het bedrijventerrein rond Stock Haarlem XL. Geschikt voor locatie/openingsbeeld. Geen detail van units zichtbaar."
+   }
+  },
+  "kantoor": {
+   "bestand": "clips/ai_36ee9a2a.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "36ee9a2a-2f29-4180-be71-0212edb411a5",
+    "titel": "Stock Nederland - kantoorunit met glaswand en ronde tafel - rustige push-in - daglicht",
+    "kind": "motion_clip",
+    "sha256": "5e5808a4324b6878b35306bf98a6221f1b30d62cec42ed12a9de656965d6f107",
+    "sourceSha256": "76b6fbfbc9fc1a6db51de9d9cec102e90786cca14ad7322a3bbf5a52317dad2e",
+    "generationId": "VbubWSLuMkVtZsN0xn7u",
+    "beschrijving": "Kantoorruimte met glazen scheidingswand, impressie. Geschikt voor werkplek/team. Niet bevestigd als Haarlem-unit."
+   }
+  },
+  "showroom": {
+   "bestand": "clips/ai_475d44ea.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "475d44ea-dd71-48ce-95d1-af7dc6e06ba2",
+    "titel": "Stock Nederland - showroom met bogen en stalen trap - langzame dolly vooruit - daglicht - 9x16",
+    "kind": "motion_clip",
+    "sha256": "0f80cced23a36387ab3e90e839d6cc8f2c58e3de45039fec343621979c999bfe",
+    "sourceSha256": "80bf973ce823d537c0f2eae53411e165ca006396afe5d69a1ed593b844e47126",
+    "generationId": "y3ndZNlOFLNUNhvKXBBi",
+    "beschrijving": "Lichte showroomruimte met witte bogen, zwarte stalen trap en glazen pui (STOCK Nederland Utrecht, impressie). Geschikt voor showroom, studio, klantontvangst. Niet bevestigd als Haarlem-unit; geen afmetingen. veo-3.1-generate-001, 8 s, 1080x1920, zonder geluid."
+   }
+  },
+  "trap": {
+   "bestand": "clips/ai_771a1037.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "771a1037-10ec-4131-91d3-0c369b8d87e6",
+    "titel": "Stock Haarlem XL - interieur met stalen trap - rustige camerabeweging - daglicht",
+    "kind": "motion_clip",
+    "sha256": "5537a7a60472b1cca9b0b32a06cc2ac0d992447cdf0fc5e4a7b0778601468200",
+    "sourceSha256": "e4765d08e13b0c46574af7fc0e7984677f3a87fa5570677706a4effa7cde07e8",
+    "generationId": "0sfOKfPwU6tF9XdEwi9B",
+    "beschrijving": "Lichte ruimte met stalen trap en betonplafond, impressie. Geschikt voor ruimte/groei. Afmetingen onbekend."
+   }
+  },
+  "studio": {
+   "bestand": "clips/ai_97a36d2e.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "97a36d2e-a5c1-45ae-a53f-76833c362b67",
+    "titel": "Stock Nederland - studio met grote raampartij en visgraatvloer - zijwaartse beweging - daglicht - 9x16",
+    "kind": "motion_clip",
+    "sha256": "0083b92a5e5dcae9633974f5a497cd506a85478dadb6f12ba93ba3247440c596",
+    "sourceSha256": "c8ff2f5cd685c1bdcd015565ad7e213a1efc3618d8064035ddac13bdbff16450",
+    "generationId": "neqFUjX5UwOi1ya2g6OE",
+    "beschrijving": "Lichte ontwerpstudio met betonplafond, grote zwarte raampartij en eiken visgraatvloer (STOCK Nederland Utrecht, impressie). Geschikt voor kantoor, studio, daglicht. Niet bevestigd als Haarlem-unit. veo-3.1-generate-001, 8 s, 1080x1920, zonder geluid."
+   }
+  },
+  "werkruimte": {
+   "bestand": "clips/ai_994e497a.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "994e497a-820c-45c3-8fbf-63cfe6651b07",
+    "titel": "Stock Nederland - open werkruimte met ronde tafel - rustige push-in - daglicht - 9x16",
+    "kind": "motion_clip",
+    "sha256": "a3b6f35c00b4c2e848b53ed77f87393ddb4214011896717cb739858e26ac9990",
+    "sourceSha256": "2463b0454c0d9ee6540a3cb4d4b55e7da26300630c65bde16b77b03faf8eb131",
+    "generationId": "Cf4PzGfbdgLh9fuuoKAv",
+    "beschrijving": "Open werkruimte met betonplafond, ronde stenen tafel met bloemen en ramen achterin (STOCK Nederland Utrecht, impressie). Geschikt voor teamwerk, klantgesprek, interieur. Niet bevestigd als Haarlem-unit. veo-3.1-generate-001, 8 s, 1080x1920, zonder geluid."
+   }
+  },
+  "hoek": {
+   "bestand": "clips/ai_d80e5362.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "d80e5362-c746-4beb-9745-aefdf2a2b287",
+    "titel": "Stock Haarlem XL - hoekgevel voorzijde met plint - rustige push-in - daglicht",
+    "kind": "motion_clip",
+    "sha256": "78938e954d2090e7f777b47e07f2dda553ceee0ce317f4f80fd629573aa5019d",
+    "sourceSha256": "45c9376038afa2e20c9933c7ca929dc15f6c8f8f7304c0712ac17c0d0a8fd5a9",
+    "generationId": "3OD3Btv0Xx3YTF8PnbG4",
+    "beschrijving": "Baksteen hoekgebouw met bedrijfsunits in de plint, impressie. Geschikt voor gebouwoverzicht en hook. Reclamezuilen zijn placeholder."
+   }
+  },
+  "flex": {
+   "bestand": "clips/ai_febdda66.mp4",
+   "impressie": true,
+   "bron": {
+    "libraryAssetId": "febdda66-3cf1-41fd-b86c-148dacb69678",
+    "titel": "Stock Nederland - flexibele ruimte met glaswand en trap - rustige beweging vooruit - daglicht",
+    "kind": "motion_clip",
+    "sha256": "8da0fdabddaa15638ad98eaa6830fe0bd4434da3e1ea13a0297e6d0c6bf6eebb",
+    "sourceSha256": "95d6cfd7a65f4cf7d0be0851f91fec01d86288f7e0662bf1a157710f75f786b1",
+    "generationId": "ltGIAma9BR7MDJvRlAHW",
+    "beschrijving": "Flexibele ruimte met glaswand en trap, impressie. Geschikt voor flexibel gebruik. Niet bevestigd als Haarlem-unit."
+   }
+  }
+ }
+}

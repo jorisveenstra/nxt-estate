@@ -1,0 +1,82 @@
+{
+ "D1": {
+  "src": "clips/drone_3ac240e3.mp4",
+  "dur": 12.5125,
+  "impressie": false
+ },
+ "D2": {
+  "src": "clips/drone_5af05cc6.mp4",
+  "dur": 18.251567,
+  "impressie": false
+ },
+ "D3": {
+  "src": "clips/drone_72bfc398.mp4",
+  "dur": 23.289933,
+  "impressie": false
+ },
+ "D4": {
+  "src": "clips/drone_cb73e39a.mp4",
+  "dur": 9.009,
+  "impressie": false
+ },
+ "D5": {
+  "src": "clips/drone_cef83313.mp4",
+  "dur": 15.2152,
+  "impressie": false
+ },
+ "D6": {
+  "src": "clips/drone_eccf4589.mp4",
+  "dur": 15.7157,
+  "impressie": false
+ },
+ "D7": {
+  "src": "clips/drone_f639215e.mp4",
+  "dur": 13.046367,
+  "impressie": false
+ },
+ "gevel": {
+  "src": "clips/ai_11bb00ff.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "terrein": {
+  "src": "clips/ai_2cf9c4af.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "kantoor": {
+  "src": "clips/ai_36ee9a2a.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "showroom": {
+  "src": "clips/ai_475d44ea.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "trap": {
+  "src": "clips/ai_771a1037.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "studio": {
+  "src": "clips/ai_97a36d2e.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "werkruimte": {
+  "src": "clips/ai_994e497a.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "hoek": {
+  "src": "clips/ai_d80e5362.mp4",
+  "dur": 8.0,
+  "impressie": true
+ },
+ "flex": {
+  "src": "clips/ai_febdda66.mp4",
+  "dur": 8.0,
+  "impressie": true
+ }
+}

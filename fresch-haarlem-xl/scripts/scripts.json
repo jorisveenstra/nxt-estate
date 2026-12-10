@@ -1,0 +1,101 @@
+{
+  "_uitleg": "Teksten zoals goedgekeurd in de portal (scriptversie 1). Per zin: shots (clip@startseconde, hard cuts) en een callout. Clips: zie scripts/bronnen.json.",
+  "uitspraak": {
+    "FRESCH | STOCK Haarlem XL": "Fresh Stock Haarlem X L",
+    "1.000 kilo": "duizend kilo",
+    "3,73 meter": "drie meter drieënzeventig",
+    "A200": "A tweehonderd",
+    "30 tot wel 65": "dertig tot wel vijfenzestig",
+    "30 tot 65": "dertig tot vijfenzestig",
+    "57 extra": "zevenenvijftig extra",
+    "buslijn 15": "buslijn vijftien"
+  },
+  "bodies": {
+    "1": {
+      "naam": "Algemeen: alle USP's",
+      "hooks": [
+        {"tekst": "Zoek je een unit om te huren in Haarlem en wil je eerst alle feiten op een rij?", "shot": "D1@2", "label": "NU TE HUUR · HAARLEM"},
+        {"tekst": "Negentien huurunits, één adres in Haarlem: dit moet je erover weten.", "shot": "D3@0", "label": "19 HUURUNITS"},
+        {"tekst": "Ken je de Jan van Krimpenweg in Haarlem?", "shot": "D6@3", "label": "JAN VAN KRIMPENWEG"},
+        {"tekst": "Wil je in een halve minuut weten wat je huurt bij FRESCH | STOCK Haarlem XL?", "shot": "hoek@0", "label": "STOCK HAARLEM XL"},
+        {"tekst": "Op zoek naar een vaste huurplek in Haarlem, maar wil je eerst weten waar je aan toe bent?", "shot": "D2@2", "label": "NU TE HUUR · HAARLEM"}
+      ],
+      "zinnen": [
+        {"t": "FRESCH | STOCK Haarlem XL ligt aan de Jan van Krimpenweg in Haarlem.", "shots": ["D5@0"], "callout": {"label": "LOCATIE", "items": ["Jan van Krimpenweg, Haarlem"], "icon": "pin"}},
+        {"t": "Hier huur je een van de negentien units, elk met drie lagen en per laag een eigen functie.", "shots": ["D3@4", "trap@0"], "callout": {"label": "NU TE HUUR", "items": ["19 units", "3 lagen per unit"], "icon": "building"}},
+        {"t": "Je kiest zelf: opslag, werkplaats, kantoor, atelier, studio of showroom, dus je huurt geen loods en kantoor meer apart.", "shots": ["showroom@0", "studio@0", "flex@1"], "callout": {"label": "JIJ KIEST DE FUNCTIE", "chips": ["Opslag", "Werkplaats", "Kantoor", "Atelier", "Studio", "Showroom"]}},
+        {"t": "De begane grond draagt 1.000 kilo per vierkante meter, en beneden en op de eerste verdieping heb je zo'n 3,73 meter vrije hoogte.", "shots": ["trap@2", "werkruimte@0"], "callout": {"label": "TECHNIEK", "stats": [["1.000 kg/m²", "vloerbelasting"], ["± 3,73 m", "vrije hoogte"]]}},
+        {"t": "Op de tweede verdieping heb je je eigen dakterras, van 30 tot wel 65 vierkante meter.", "shots": ["D4@0", "kantoor@0"], "callout": {"label": "EIGEN DAKTERRAS", "stats": [["30–65 m²", "op de tweede verdieping"]], "icon": "sun"}},
+        {"t": "Het gebouw is heel duurzaam, zonder gas, met een warmtepomp, vloerverwarming en ledverlichting, dus je energiekosten blijven laag.", "shots": ["D6@0", "flex@0"], "callout": {"label": "DUURZAAM", "chips": ["Gasloos", "Warmtepomp", "Vloerverwarming", "Ledverlichting"], "icon": "leaf"}},
+        {"t": "De units ogen als een robuuste havenloods, en dat geeft je merk een herkenbaar gezicht.", "shots": ["hoek@0", "D2@6"], "callout": {"label": "UITSTRALING", "items": ["Robuuste havenloods"]}},
+        {"t": "Twee parkeerplaatsen zitten in de huur, en daarnaast zijn er 57 extra plekken.", "shots": ["D7@3", "gevel@0"], "callout": {"label": "PARKEREN", "stats": [["2", "eigen plekken"], ["+57", "extra plekken"]], "icon": "car"}},
+        {"t": "De ligging is uniek, want de A200 ligt vlakbij, richting Amsterdam en de rest van het land.", "shots": ["D3@12", "D2@0"], "callout": {"label": "BEREIKBAAR", "items": ["A200 vlakbij", "Richting Amsterdam"], "icon": "car"}},
+        {"t": "Tegelijk brengt buslijn 15 je vanaf loopafstand naar Haarlem Centraal, en het centrum is dichtbij.", "shots": ["D1@0", "terrein@0"], "callout": {"label": "OPENBAAR VERVOER", "items": ["Bus 15 naar Haarlem Centraal", "Centrum dichtbij"], "icon": "bus"}},
+        {"t": "Zo heb je een vast adres dat je aan klanten en leveranciers kunt doorgeven.", "shots": ["D5@8"], "callout": {"label": "VAST ADRES", "items": ["Jan van Krimpenweg, Haarlem"], "icon": "pin"}},
+        {"t": "Wil je weten hoe groot de units zijn en wat de huurprijs is?", "shots": ["D6@9"], "callout": {"label": "BENIEUWD?", "items": ["Maatvoering", "Huurprijs"]}},
+        {"t": "Al die details vind je in de projectinformatie, zodat je precies ziet of het bij jouw plannen past.", "shots": ["studio@3"], "callout": {"label": "ALLE DETAILS", "items": ["In de projectinformatie"], "icon": "doc"}},
+        {"t": "Benieuwd of een huurunit bij FRESCH | STOCK Haarlem XL bij jouw plannen past?", "shots": ["D2@10"], "cta": true},
+        {"t": "Klik op de knop hieronder en bekijk alle projectinformatie.", "shots": ["D4@3"], "cta": true}
+      ],
+      "cta": {"titel": "Past een unit bij jouw plannen?", "knop": "Bekijk alle projectinformatie"}
+    },
+    "2": {
+      "naam": "Groeiend MKB en vakbedrijven",
+      "hooks": [
+        {"tekst": "Is je vakbedrijf je huidige pand ontgroeid en zoek je meer ruimte om te huren in Haarlem?", "shot": "D1@2", "label": "VAKBEDRIJVEN · HAARLEM"},
+        {"tekst": "Ligt je materiaal verspreid over je bus, je schuur en een gehuurde opslag?", "shot": "D3@0", "label": "ALLES OP ÉÉN PLEK?"},
+        {"tekst": "Zoek je voor je bouw-, installatie- of technisch bedrijf een nieuwe huurplek in Haarlem?", "shot": "D5@2", "label": "BOUW · INSTALLATIE · TECHNIEK"},
+        {"tekst": "Groeit je team, maar groeit je bedrijfsruimte niet mee?", "shot": "hoek@0", "label": "RUIMTE OM TE GROEIEN"},
+        {"tekst": "Wil je weten of jouw vakbedrijf past in een huurunit aan de Jan van Krimpenweg in Haarlem?", "shot": "D6@3", "label": "JAN VAN KRIMPENWEG"}
+      ],
+      "zinnen": [
+        {"t": "Bij FRESCH | STOCK Haarlem XL huur je een van de negentien units aan de Jan van Krimpenweg in Haarlem.", "shots": ["D7@0", "D2@4"], "callout": {"label": "NU TE HUUR", "items": ["19 units", "Jan van Krimpenweg, Haarlem"], "icon": "pin"}},
+        {"t": "Elke unit heeft drie lagen, en per laag kies je zelf een functie, zoals werkplaats, opslag of kantoor.", "shots": ["trap@0", "flex@0"], "callout": {"label": "3 LAGEN, JIJ KIEST", "chips": ["Werkplaats", "Opslag", "Kantoor"]}},
+        {"t": "Zo staan je materiaal, je gereedschap en je planning en administratie onder één dak, en huur je geen loods en kantoor meer apart.", "shots": ["werkruimte@0", "showroom@1"], "callout": {"label": "ONDER ÉÉN DAK", "chips": ["Materiaal", "Gereedschap", "Planning", "Administratie"]}},
+        {"t": "De begane grond draagt 1.000 kilo per vierkante meter en heeft zo'n 3,73 meter vrije hoogte, dus je richt hem gewoon in als werkplaats.", "shots": ["trap@3", "studio@0"], "callout": {"label": "BEGANE GROND", "stats": [["1.000 kg/m²", "vloerbelasting"], ["± 3,73 m", "vrije hoogte"]]}},
+        {"t": "Het bestemmingsplan is juist bedoeld voor bedrijven die maken, bewerken, installeren en opslaan.", "shots": ["D3@6"], "callout": {"label": "BESTEMMINGSPLAN", "chips": ["Maken", "Bewerken", "Installeren", "Opslaan"], "icon": "doc"}},
+        {"t": "Twee parkeerplaatsen zitten in de huur, en daarnaast zijn er 57 extra plekken voor je bussen en je team.", "shots": ["D4@0", "gevel@0"], "callout": {"label": "PARKEREN", "stats": [["2", "eigen plekken"], ["+57", "extra plekken"]], "icon": "car"}},
+        {"t": "Het gebouw is heel duurzaam, zonder gas, met een warmtepomp en vloerverwarming, dus je energiekosten blijven laag.", "shots": ["D6@0", "flex@3"], "callout": {"label": "DUURZAAM", "chips": ["Gasloos", "Warmtepomp", "Vloerverwarming"], "icon": "leaf"}},
+        {"t": "Op je eigen dakterras bespreek je de planning met je team in de buitenlucht.", "shots": ["kantoor@0"], "callout": {"label": "EIGEN DAKTERRAS", "items": ["Overleg in de buitenlucht"], "icon": "sun"}},
+        {"t": "Met de uitstraling van een robuuste havenloods zien je klanten meteen dat je vakwerk levert.", "shots": ["hoek@0", "D2@8"], "callout": {"label": "UITSTRALING", "items": ["Robuuste havenloods"]}},
+        {"t": "De A200 ligt vlakbij, richting Amsterdam en de rest van het land, en buslijn 15 naar Haarlem Centraal stopt op loopafstand.", "shots": ["D1@0", "terrein@0"], "callout": {"label": "BEREIKBAAR", "items": ["A200 vlakbij", "Bus 15 naar Haarlem Centraal"], "icon": "car"}},
+        {"t": "Voor een groeiend vakbedrijf telt daarbij één vraag: past jouw bedrijf erin?", "shots": ["D5@6"], "callout": {"label": "DE VRAAG", "items": ["Past jouw bedrijf erin?"]}},
+        {"t": "Vraag daarom naar de maat van de units en van de deur, zodat je zeker weet dat je materiaal en je bus erin passen.", "shots": ["gevel@3", "D7@6"], "callout": {"label": "VRAAG NAAR", "checks": ["Maat van de units", "Maat van de deur"]}},
+        {"t": "Vraag ook direct naar de huurprijs, zodat je weet of het binnen je begroting past.", "shots": ["studio@2"], "callout": {"label": "VRAAG NAAR", "checks": ["De huurprijs"]}},
+        {"t": "Benieuwd of jouw bedrijf hier z'n volgende stap zet?", "shots": ["D2@10"], "cta": true},
+        {"t": "Klik op de knop hieronder en vraag de specificaties en de huurprijs op.", "shots": ["D4@3"], "cta": true}
+      ],
+      "cta": {"titel": "Zet hier je volgende stap", "knop": "Vraag specificaties en huurprijs op"}
+    },
+    "3": {
+      "naam": "Groothandel, import en voorraad",
+      "hooks": [
+        {"tekst": "Ligt de voorraad van je groothandel inmiddels verspreid over meerdere adressen?", "shot": "D1@2", "label": "GROOTHANDEL · HAARLEM"},
+        {"tekst": "Moet je pallets steeds opnieuw verplaatsen omdat je magazijn vol staat?", "shot": "D7@0", "label": "MAGAZIJN VOL?"},
+        {"tekst": "Heb je een importbedrijf en kun je je volgende levering eigenlijk nergens meer kwijt?", "shot": "D5@2", "label": "IMPORT · VOORRAAD"},
+        {"tekst": "Zoek je in Haarlem een nieuwe ruimte om te huren voor je voorraad en je kantoor?", "shot": "hoek@0", "label": "VOORRAAD + KANTOOR"},
+        {"tekst": "Hoeveel tijd verlies je elke week omdat je huidige pand te klein is voor je voorraad?", "shot": "D6@3", "label": "PAND TE KLEIN?"}
+      ],
+      "zinnen": [
+        {"t": "FRESCH | STOCK Haarlem XL is een project met negentien huurunits aan de Jan van Krimpenweg in Haarlem.", "shots": ["D3@0", "D2@4"], "callout": {"label": "NU TE HUUR", "items": ["19 huurunits", "Jan van Krimpenweg, Haarlem"], "icon": "pin"}},
+        {"t": "Heb je een groothandel of importbedrijf, dan weet je wat een te krap pand je elke dag kost.", "shots": ["D7@0"], "callout": {"label": "GROOTHANDEL & IMPORT", "items": ["Te krap pand?"]}},
+        {"t": "Je verplaatst pallets twee keer en je voorraad ligt over meerdere adressen verspreid.", "shots": ["terrein@0"], "callout": {"label": "HERKENBAAR?", "items": ["Pallets twee keer verplaatsen", "Voorraad op meerdere adressen"]}},
+        {"t": "Hier huur je één unit met drie lagen, en elke laag krijgt de functie die jij kiest.", "shots": ["trap@0", "D6@3"], "callout": {"label": "1 UNIT", "items": ["3 lagen", "Jij kiest de functie"], "icon": "building"}},
+        {"t": "Beneden je voorraad en daarboven je kantoor of showroom, dus je huurt geen magazijn en kantoor meer apart.", "shots": ["werkruimte@0", "showroom@0"], "callout": {"label": "ALLES IN ÉÉN UNIT", "chips": ["Voorraad", "Kantoor", "Showroom"]}},
+        {"t": "De begane grond draagt 1.000 kilo per vierkante meter en heeft zo'n 3,73 meter vrije hoogte, dus je pallets kunnen gewoon op de vloer.", "shots": ["trap@3", "studio@0"], "callout": {"label": "BEGANE GROND", "stats": [["1.000 kg/m²", "vloerbelasting"], ["± 3,73 m", "vrije hoogte"]]}},
+        {"t": "Het bestemmingsplan is juist bedoeld voor bedrijven die opslaan en verhandelen.", "shots": ["D1@4"], "callout": {"label": "BESTEMMINGSPLAN", "chips": ["Opslaan", "Verhandelen"], "icon": "doc"}},
+        {"t": "Twee parkeerplaatsen zitten in de huur, en daarnaast zijn er 57 extra plekken.", "shots": ["D4@0", "gevel@0"], "callout": {"label": "PARKEREN", "stats": [["2", "eigen plekken"], ["+57", "extra plekken"]], "icon": "car"}},
+        {"t": "De A200 ligt vlakbij, dus met de auto zit je zo op weg naar Amsterdam en de rest van het land.", "shots": ["D3@12", "D2@0"], "callout": {"label": "BEREIKBAAR", "items": ["A200 vlakbij", "Richting Amsterdam"], "icon": "car"}},
+        {"t": "En buslijn 15 naar Haarlem Centraal stopt op loopafstand, met het centrum dichtbij.", "shots": ["D5@9"], "callout": {"label": "OPENBAAR VERVOER", "items": ["Bus 15 naar Haarlem Centraal"], "icon": "bus"}},
+        {"t": "Het gebouw is heel duurzaam, zonder gas, met een warmtepomp, vloerverwarming en ledverlichting, dus je energiekosten blijven laag.", "shots": ["D6@0", "flex@0"], "callout": {"label": "DUURZAAM", "chips": ["Gasloos", "Warmtepomp", "Vloerverwarming", "Ledverlichting"], "icon": "leaf"}},
+        {"t": "Op je eigen dakterras van 30 tot 65 vierkante meter neem je even pauze met je team.", "shots": ["kantoor@0"], "callout": {"label": "EIGEN DAKTERRAS", "stats": [["30–65 m²", "eigen dakterras"]], "icon": "sun"}},
+        {"t": "Met de uitstraling van een robuuste havenloods heeft je bedrijf meteen een herkenbaar adres.", "shots": ["hoek@0", "D2@8"], "callout": {"label": "UITSTRALING", "items": ["Robuuste havenloods"]}},
+        {"t": "Vraag gericht naar wat voor jouw voorraad telt: het laden en lossen, de maat van de units, de huurprijs en of je later kunt doorgroeien.", "shots": ["gevel@2", "D7@6"], "callout": {"label": "VRAAG NAAR", "checks": ["Laden en lossen", "Maat van de units", "Huurprijs", "Doorgroeien"]}},
+        {"t": "Dan weet je of je voorraad straks op één adres in Haarlem samen kan komen.", "shots": ["D5@0"], "callout": {"label": "ÉÉN ADRES", "items": ["Voorraad samen in Haarlem"], "icon": "pin"}},
+        {"t": "Wil je weten of jouw voorraad hier past?", "shots": ["D2@10"], "cta": true},
+        {"t": "Klik op de knop hieronder en vraag de maatvoering, de technische gegevens en de huurprijs op.", "shots": ["D4@3"], "cta": true}
+      ],
+      "cta": {"titel": "Past jouw voorraad hier?", "knop": "Vraag maatvoering en huurprijs op"}
+    }
+  }
+}

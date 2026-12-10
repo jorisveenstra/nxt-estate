@@ -1,0 +1,13 @@
+{
+  "name": "fresch-haarlem-xl-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FRESCH | STOCK Haarlem XL: 3 bodies x 5 hooks, staand 1080x1920",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "muziek": "python3 scripts/maak_muziek.py",
+    "timing": "python3 scripts/timing.py && python3 scripts/clips.py",
+    "render": "bash scripts/render.sh"
+  }
+}
