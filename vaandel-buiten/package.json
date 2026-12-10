@@ -1,0 +1,12 @@
+{
+  "name": "vaandel-buiten-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advertentievideo's voor Vaandel Buiten, Heerhugowaard (2 bodies x 5 hooks, 1080x1920)",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "muziek": "python3 scripts/maak_muziek.py",
+    "render": "node scripts/render.mjs"
+  }
+}

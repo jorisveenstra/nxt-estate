@@ -1,0 +1,43 @@
+{
+ "1": {
+  "hooks": [
+   [{"clip": "dark_house", "from": 0}],
+   [{"clip": "gables_flowers", "from": 0}],
+   [{"clip": "gables_flowers", "from": 0}, {"clip": "dark_house", "from": 0, "bij": "maar"}],
+   [{"clip": "dark_house", "from": 2}],
+   [{"clip": "gables_flowers", "from": 1.5}]
+  ],
+  "body": [
+   [{"clip": "aerial", "from": 0}],
+   [{"clip": "park_path", "from": 0}, {"clip": "row_path", "from": 0, "bij": "allebei"}],
+   [{"clip": "row_path", "from": 4.3}, {"clip": "pond_woman", "from": 0, "bij": "hobbykamer"}],
+   [{"clip": "wood_row", "from": 0}],
+   [{"clip": "park_path", "from": 4.1}, {"clip": "blossom_path", "from": 0, "bij": "vierkante"}],
+   [{"clip": "veg_garden", "from": 0}],
+   [{"clip": "cyclist_park", "from": 0}],
+   [{"clip": "bike_lane", "from": 0}],
+   [{"clip": "veg_garden", "from": 4.4}, {"clip": "blossom_path", "from": 4.6, "bij": "de"}],
+   [{"clip": "pond_woman", "from": 4.6}]
+  ]
+ },
+ "2": {
+  "hooks": [
+   [{"clip": "pond_woman", "from": 0}],
+   [{"clip": "pond_woman", "from": 1.5}],
+   [{"clip": "park_path", "from": 0}],
+   [{"clip": "park_path", "from": 0}, {"clip": "pond_woman", "from": 2, "bij": "Dan"}],
+   [{"clip": "pond_woman", "from": 0}]
+  ],
+  "body": [
+   [{"clip": "aerial", "from": 0}],
+   [{"clip": "gables_flowers", "from": 0}],
+   [{"clip": "dark_house", "from": 0}],
+   [{"clip": "blossom_path", "from": 0}, {"clip": "veg_garden", "from": 0, "bij": "kindvriendelijke"}],
+   [{"clip": "wood_row", "from": 0}],
+   [{"clip": "wood_row", "from": 3.0417}, {"clip": "aerial", "from": 5.3, "bij": "direct"}, {"clip": "bike_lane", "from": 0, "bij": "op"}],
+   [{"clip": "row_path", "from": 0}],
+   [{"clip": "cyclist_park", "from": 0}],
+   [{"clip": "blossom_path", "from": 4.2}]
+  ]
+ }
+}
