@@ -1,0 +1,50 @@
+{
+ "_versie": "v5: één universele body (gebaseerd op body 2) + universele CTA; hooks per doelgroep (b1 huislift, b2 generatiewonen/mantelzorg, b3 ondernemers).",
+ "body": [
+  "Dit is De Groote Visscherij, aan de Bik- en Arnoldkade in Oud-IJmuiden.",
+  "U woont hier aan de haven, met het echte visserskarakter van IJmuiden om de hoek.",
+  "Er komen slechts vier woningen van circa 152 tot 156 vierkante meter, inclusief serre.",
+  "Nog maar twee van de vier woningen zijn beschikbaar.",
+  "Op de flexibel indeelbare begane grond is een extra inpandig appartement mogelijk, of een praktijk- of bedrijfsruimte.",
+  "Voor uw ouders, een volwassen kind of een mantelzorger, of voor uw eigen kantoor of praktijk aan huis.",
+  "Zelf woont u erboven, met een eigen orangerie op het zuidwesten en uitzicht richting de haven.",
+  "Iedereen houdt zijn eigen ritme, en toch bent u er als het nodig is.",
+  "Met een optionele huislift blijven de woonlagen ook later beter bereikbaar.",
+  "Wat er in uw situatie mogelijk is en wat het kost, bespreekt u vooraf met de makelaar."
+ ],
+ "cta": [
+  "Ziet u zich hier al wonen, samen met uw familie of met uw praktijk aan huis? Klik op de knop hieronder voor alle informatie en plan een afspraak met de makelaar, ook voor uw vragen over de indeling, de regels en de financiering."
+ ],
+ "hooks": {
+  "b1": {
+   "title": "Nu ruim wonen, later niet weg: de woning met huisliftmogelijkheid",
+   "hooks": [
+    "Wilt u nu ruim wonen, in een huis waar u later niet meer weg hoeft?",
+    "Zoekt u een ruime woning, maar denkt u ook al aan de dag dat traplopen lastiger wordt?",
+    "Ruim wonen aan de haven van Oud-IJmuiden, met de mogelijkheid van een eigen huislift.",
+    "Waarom later opnieuw verhuizen, als uw huis aan de haven van IJmuiden met u mee kan groeien?",
+    "Heeft u al gezien welke vier bijzondere woningen er aan de Bik- en Arnoldkade komen, met ruimte voor een eigen huislift?"
+   ]
+  },
+  "b2": {
+   "title": "Generatiewonen en mantelzorg: samen onder één dak, ieder een eigen plek",
+   "hooks": [
+    "Wilt u uw ouders dichtbij hebben, zonder dat iemand zijn eigen plek hoeft op te geven?",
+    "Woont uw volwassen kind nog thuis en zoekt u meer ruimte en privacy voor iedereen?",
+    "Zorgen voor elkaar en toch ieder een eigen plek, in een woning aan de haven van IJmuiden?",
+    "Dicht bij elkaar wonen, zonder zelfstandigheid te verliezen: aan de haven van Oud-IJmuiden kan dat straks.",
+    "Zoekt u een bijzondere woning aan het water, waar mantelzorg en uw eigen leven goed samengaan?"
+   ]
+  },
+  "b3": {
+   "title": "Zelfstandigen en ondernemers: praktijk beneden, privéleven boven",
+   "hooks": [
+    "Werkt u zelfstandig en wilt u uw praktijk of kantoor gewoon onder uw eigen dak?",
+    "Uw praktijk beneden. Uw privéleven boven. Aan de haven van Oud-IJmuiden kan dat straks.",
+    "Zoekt u een professionele werkplek aan huis, waar werk en privé niet door elkaar lopen?",
+    "Wat als uw reistijd naar kantoor voortaan één trap is, in een woning aan de haven van IJmuiden?",
+    "Bent u consultant, therapeut of accountant en zoekt u een bijzondere woning met een eigen werkverdieping?"
+   ]
+  }
+ }
+}
