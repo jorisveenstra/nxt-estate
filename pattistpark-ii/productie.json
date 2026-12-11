@@ -1,0 +1,54 @@
+{
+ "titel": "Body 1 Hook 1",
+ "project": "Pattistpark II (Terneuzen)",
+ "compositions": [
+  "Hook1-1",
+  "Body1"
+ ],
+ "opbouw": "Hook<b>-<h> + Body<b>, harde cut, samengevoegd en gemixt door scripts/render.py",
+ "formaat": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "h264",
+  "crf": 24
+ },
+ "voiceover": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "hook": {
+   "woorden": null,
+   "duur": 5.642,
+   "cache": "d7c9816e9f6ebe06",
+   "model_id": "eleven_v4",
+   "voice_id": "YgjXqgzBJa9op0K278OW",
+   "request_id": "JXlDbZ30LJ8IsMtL7AMb"
+  },
+  "body": {
+   "woorden": null,
+   "duur": 50.051,
+   "cache": "b00afa23b6dd0232",
+   "model_id": "eleven_v4",
+   "voice_id": "YgjXqgzBJa9op0K278OW",
+   "request_id": "2tAdIOdQhkKdTbmIQJCY"
+  }
+ },
+ "muziek": {
+  "model_id": "music_v1",
+  "prompt": "Kerstvibes: warm, uplifting and festive instrumental Christmas background music for a real-estate invitation video. Gentle sleigh bells, celesta and glockenspiel, soft pizzicato strings, warm piano and light brushed percussion, cozy and joyful, steady medium tempo around 100 BPM, bright major key. Instrumental only, no vocals, no choir, no lyrics. Even, unobtrusive dynamics so a spoken voice-over stays clear on top, with a soft ending.",
+  "music_length_ms": 64000,
+  "force_instrumental": true,
+  "status": "ok",
+  "request_id": null,
+  "song_id": "O7LPPXwvcaSU0iTqYc09",
+  "character_cost": null,
+  "headers_bekend": [
+   "content-type",
+   "song-id"
+  ]
+ },
+ "geluidseffecten": "uitgeschakeld (productionPolicy.soundEffects.enabled = false)",
+ "grafiek": "a_lot (max 35% van het beeld): sneeuw, lichtsnoer, woordmerk, callouts, kerstbanner, CTA-kaart",
+ "huisstijl": "https://pattistpark-ii-modelwoning.afspraakbij.info — Poppins, #1b1714, #f3ece3, #AF9982",
+ "clips": "zie src/clips.json (Frame.io-Bronnenbibliotheek, niet in dit archief)"
+}

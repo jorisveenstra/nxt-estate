@@ -1,0 +1,11 @@
+{
+  "name": "pattistpark-ii-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kerstadvertenties Pattistpark II (Terneuzen): open dag modelwoning 9 januari — 3 bodies x 5 hooks, staand 1080x1920",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "render": "python3 scripts/render.py"
+  }
+}
