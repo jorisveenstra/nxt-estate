@@ -1,0 +1,33 @@
+{
+ "naam": "B2_bouwlocatie_pushin",
+ "startbeeld": "bouwlocatie_portrait.png",
+ "asset_status": "ok",
+ "asset_id": "ofTl289eUlhoPZjEojvG",
+ "gen_status": "ok",
+ "prompt": "Aerial drone photo of a residential tower under construction wrapped in blue scaffolding mesh, with a yellow tower crane, next to the Westerschelde tidal flats in Terneuzen. Very slow, smooth, straight forward drone push-in toward the blue scaffolded tower, which stays centred. No panning, no rotation, no orbit: the camera only moves gently forward, so no area outside the original image is revealed. Keep every building, the crane, the construction site, the dike and the water exactly as in the start image; do not add, remove or change any buildings. Gentle natural daylight, slight cloud drift. One continuous shot, no cuts, no transitions, no morphing.",
+ "instellingen": {
+  "model_id": "veo-3.1-generate-001",
+  "start_frame": {
+   "type": "asset",
+   "asset_id": "ofTl289eUlhoPZjEojvG"
+  },
+  "resolution": "1080p",
+  "duration_secs": 8,
+  "generate_audio": false,
+  "aspect_ratio": "9:16"
+ },
+ "generation_id": "ajdd3NO6uKINpvO9mQk7",
+ "request_id": null,
+ "character_cost": null,
+ "antwoord_velden": [
+  "id",
+  "status"
+ ],
+ "poll_velden": [
+  "content_mime_type",
+  "content_url",
+  "id",
+  "status"
+ ],
+ "bestand": "B2_bouwlocatie_pushin.mp4"
+}
