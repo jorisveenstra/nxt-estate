@@ -1,0 +1,7 @@
+Bewerkbaar bronarchief Garageplaza Assen (Remotion).
+
+public/clips/ bevat i.v.m. de limiet van 200 MB per archief compacte H.264-kopieen (CRF 25, 1080x1920,
+zelfde lengte en beeldjes) van de bewegende clips. De onbewerkte Veo 3.1-downloads staan in de Frame.io-
+Bronnenbibliotheek van het project; SHA256, generation-id en bibliotheek-asset-id per clip staan in
+scripts/generaties.json. De definitieve video's zijn gerenderd vanaf de originele clips.
+De gerenderde MP4's zitten niet in dit archief. Geen sleutels of tokens opgenomen.

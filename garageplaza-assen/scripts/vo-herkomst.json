@@ -1,0 +1,182 @@
+{
+ "b1-body": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "X5U5ySOAm1sogeoiUYwv",
+  "history_item_id": "sfd5UAiYXHYJyhjmfgDL",
+  "character_cost": "457",
+  "characters": 943,
+  "cache": "fe730bc799c2ff4f",
+  "tekst": "Bij Garageplaza Assen koop je een eigen, nieuwe box als extra opslag voor je gereedschap, materiaal of voorraad. De begane grond is al verkocht, dus de laatste boxen liggen op de eerste verdieping. Je parkeert op het terrein en brengt je spullen met een goederenlift tot tweeduizend kilo naar boven. Kies een box van zestien komma vijf, achttien of eenentwintig vierkante meter, met stroom, licht en een postadres met brievenbus. Het terrein gaat alleen open met je eigen key-tag en wordt vierentwintig zeven bewaakt met camera's. Elke box heeft inbraak- en brandbeveiliging, gekoppeld aan een meldkamer. Je zit direct aan de Europa-ring Noord, naast Praxis en Karwei, dus je bent zo weer onderweg. Kopen kan vanaf drieëntwintigduizend vijfhonderd euro vrij op naam, exclusief btw, en je betaalt geen overdrachtsbelasting. Wil je weten welke box er nog vrij is voor jouw bedrijf? Klik op de knop hieronder en plan een afspraak met de makelaar."
+ },
+ "b1h1-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "N4689FXOJQg45KpJIDD8",
+  "history_item_id": "sT5cS6z5JqZ5YCDm13D2",
+  "character_cost": "38",
+  "characters": 79,
+  "cache": "7ab4b7b45db2eba9",
+  "tekst": "Ligt je gereedschap, materiaal of voorraad nog thuis in de schuur of op zolder?"
+ },
+ "b1h2-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "gON9QNRFcxaRg8QYJAmz",
+  "history_item_id": "O2xqsQkKrQ47ruuFbzcI",
+  "character_cost": "30",
+  "characters": 61,
+  "cache": "3599b9129ceb1703",
+  "tekst": "Zoek je als zzp'er in Assen een veilige plek voor je spullen?"
+ },
+ "b1h3-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "ySTRW9nBICizHCmyeNtR",
+  "history_item_id": "lYfvGtM0CF3mfzer0Q0r",
+  "character_cost": "28",
+  "characters": 58,
+  "cache": "56d740c8fe07250c",
+  "tekst": "Groeit je bedrijf sneller dan de ruimte die je thuis hebt?"
+ },
+ "b1h4-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "YraEW6oBGyoUwlNN8sZT",
+  "history_item_id": "5IhjtwEzvfJ7EvkzfYUo",
+  "character_cost": "35",
+  "characters": 72,
+  "cache": "53384c653d9bd16f",
+  "tekst": "Wil je als ondernemer een eigen, beveiligde opslagruimte kopen in Assen?"
+ },
+ "b1h5-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "Ab7zhykautgtdTnDlXWr",
+  "history_item_id": "QeiTOsuI6vGxtfhPkXjE",
+  "character_cost": "45",
+  "characters": 93,
+  "cache": "39c2f5175fcdbda7",
+  "tekst": "Dit is extra opslag voor zzp'ers en kleine ondernemers in Assen, in een van de laatste boxen."
+ },
+ "b2-body": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "9PZkmrxUsCNeyhss6Wbz",
+  "history_item_id": "8GfAfbmxz2EwIpvqzXNv",
+  "character_cost": "396",
+  "characters": 816,
+  "cache": "b755f2b2e284e5ca",
+  "tekst": "Bij Garageplaza Assen koop je een eigen, nieuwe box, als extra ruimte naast je huis. De begane grond is al helemaal verkocht, en ook boven is het merendeel al weg. De laatste boxen liggen op de eerste verdieping, bereikbaar met de trap en een ruime goederenlift. Fietsen, dozen en zelfs je motor gaan zo mee naar boven, zonder sjouwen. Je kiest een box van zestien komma vijf tot eenentwintig vierkante meter, met stroom en licht. Het terrein gaat alleen open met je eigen key-tag, met camera's en een alarm dat gekoppeld is aan een meldkamer. Omdat alles nieuw is, betaal je geen overdrachtsbelasting, en kopen kan vanaf drieëntwintigduizend vijfhonderd euro vrij op naam, exclusief btw. Benieuwd welke boxen er nog vrij zijn en wat in jouw situatie mag? Klik op de knop hieronder en ontvang de verkoopdocumentatie."
+ },
+ "b2h1-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "HkxtVHjJfUMxhfDUqqgh",
+  "history_item_id": "8JtE4pF1TDjDTo7Piz2Q",
+  "character_cost": "26",
+  "characters": 53,
+  "cache": "9a9ec87652ed988b",
+  "tekst": "Puilt je schuur, zolder of garage uit van de spullen?"
+ },
+ "b2h2-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "j5accYQmTyBVJ8eIuAPR",
+  "history_item_id": "I1gCjb9nFokNA1PIAixO",
+  "character_cost": "34",
+  "characters": 70,
+  "cache": "3afdfc90573508fc",
+  "tekst": "Zoek je in Assen extra ruimte voor je fietsen, je hobby of je spullen?"
+ },
+ "b2h3-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "Unb6k2j4tv82iXKJQDQ9",
+  "history_item_id": "lUWGpF8NKZgnz7BMkokc",
+  "character_cost": "34",
+  "characters": 71,
+  "cache": "9b4cc03cd1ab8061",
+  "tekst": "Staan je fietsen, kampeerspullen en tuinmeubels thuis altijd in de weg?"
+ },
+ "b2h4-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "fPbcwz63L2pIz7agNJhQ",
+  "history_item_id": "leVRFCE30W1OwHeZIpx6",
+  "character_cost": "30",
+  "characters": 62,
+  "cache": "5f101a56afa0fd31",
+  "tekst": "Wil je liever een eigen box kopen dan elke maand opslag huren?"
+ },
+ "b2h5-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "8c0uhLNGiDS6yeSEbesL",
+  "history_item_id": "yB52RIWVAPnenTuj0lGO",
+  "character_cost": "45",
+  "characters": 92,
+  "cache": "bef8d66ceb0634d6",
+  "tekst": "Dit zijn de laatste garageboxen in Assen: beneden is alles verkocht, en boven gaat het hard."
+ },
+ "b3-body": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "k5NHaKZ1MBdaiwe1KEax",
+  "history_item_id": "2sUOH89P821UzpvlJCPP",
+  "character_cost": "452",
+  "characters": 933,
+  "cache": "b4f859ca59983040",
+  "tekst": "Bij Garageplaza Assen koop je als particulier een nieuwe garagebox, al vanaf drieëntwintigduizend vijfhonderd euro vrij op naam, exclusief btw. Alle boxen op de begane grond zijn al verkocht, en ook op de verdieping is het merendeel weg. Je kiest uit de laatste boxen van zestien komma vijf tot eenentwintig vierkante meter, bereikbaar met een goederenlift tot tweeduizend kilo. Het terrein gaat alleen open met een persoonlijke key-tag en wordt vierentwintig zeven bewaakt met camera's. Elke box heeft inbraak- en brandbeveiliging, gekoppeld aan een meldkamer. Omdat alles nieuw is, betaal je geen overdrachtsbelasting, en de VvE-bijdrage is vijfentwintig euro per maand. Koop je als particulier, dan verhuur je de box zakelijk, bijvoorbeeld aan een ondernemer. Wat bij jouw situatie past, bespreek je vooraf met de makelaar. Wil je weten welke boxen er nog vrij zijn? Klik op de knop hieronder en plan een afspraak met de makelaar."
+ },
+ "b3h1-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "0W2VVpAQITNP91gn9puW",
+  "history_item_id": "rP9jYKe8FavQYO88dM5Q",
+  "character_cost": "39",
+  "characters": 80,
+  "cache": "0e5fd8d9f07ee002",
+  "tekst": "Wil je als particulier investeren in iets tastbaars, zoals een nieuwe garagebox?"
+ },
+ "b3h2-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "VqjFScp4HP005f7BYuho",
+  "history_item_id": "TC0385dmO9dgK0N9f1DC",
+  "character_cost": "53",
+  "characters": 109,
+  "cache": "da8a36ab46a7d1ba",
+  "tekst": "Zoek je een overzichtelijke investering in Assen, met een instap vanaf drieëntwintigduizend vijfhonderd euro?"
+ },
+ "b3h3-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "uCj9DmcbppuOyAhQfpq0",
+  "history_item_id": "0bUIxixTMcOpDnO5Uk2x",
+  "character_cost": "42",
+  "characters": 86,
+  "cache": "24f47dd37888d10a",
+  "tekst": "Wil je een garagebox kopen en vooraf precies weten wat wel en niet mag bij de verhuur?"
+ },
+ "b3h4-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "SI4pczpnM5PL7U9sLTj9",
+  "history_item_id": "QBhCwpT7LxJSsXuH0yWX",
+  "character_cost": "32",
+  "characters": 67,
+  "cache": "0e397027c8a8cc4a",
+  "tekst": "Heb je spaargeld dat je liever in een eigen stukje vastgoed steekt?"
+ },
+ "b3h5-hook": {
+  "model_id": "eleven_v4",
+  "voice_id": "YgjXqgzBJa9op0K278OW",
+  "request_id": "pHpH9h2HysE1uJo4i3Zu",
+  "history_item_id": "QwWijh4I1Aj92gCwoL5I",
+  "character_cost": "45",
+  "characters": 92,
+  "cache": "92e73d016ea45a2b",
+  "tekst": "Bij Garageplaza Assen is de begane grond uitverkocht. Op de verdieping kun je nog instappen."
+ }
+}
