@@ -1,0 +1,12 @@
+{
+  "name": "cartesius-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voorbeeld-ads Cartesius Utrecht / Loma Linda (1 body x 3 hooks, 9:16)",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "timing": "python3 scripts/lijn_uit.py",
+    "render": "for h in 1 2 3; do remotion render Hook$h \"out/cartesius-loma-linda-hook$h.mp4\" || exit 1; done"
+  }
+}
