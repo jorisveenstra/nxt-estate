@@ -173,7 +173,7 @@ const Counter: React.FC<{ at: number; to: number; prefix?: string; suffix?: stri
   const frame = useCurrentFrame();
   const v = interpolate(frame, [at * FPS, at * FPS + 22], [0, to], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   return (
-    <span style={{ fontFamily: fonts.display, fontSize: size, lineHeight: 1, color: colors.white }}>
+    <span style={{ fontFamily: fonts.display, fontSize: size, lineHeight: 1, color: colors.white, opacity: interpolate(frame, [at * FPS - 2, at * FPS + 4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
       {prefix}{Math.round(v)}{suffix}
     </span>
   );
