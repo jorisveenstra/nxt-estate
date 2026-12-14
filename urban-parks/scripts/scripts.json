@@ -1,0 +1,21 @@
+{
+ "1": {
+  "doelgroep": "starters, jonge gezinnen en doorstromers die in een stedelijke omgeving willen wonen",
+  "hooks": [
+   "Wil jij wonen in het nieuwe Havenkwartier van Rijswijk, met Den Haag en Delft om de hoek?",
+   "Zoek je je eerste eigen plek in de stad, met een daktuin waar je de buren ontmoet?",
+   "Ben je op zoek naar een nieuwbouwappartement met alles dichtbij, en toch veel groen om je heen?"
+  ],
+  "zinnen": [
+   ["ligging", "Urban Parks komt aan de Burgemeester Elsenlaan, in het nieuwe Havenkwartier van Rijswijk."],
+   ["woningen", "Er komen 90 studio's, twee-, drie- en vierkamerappartementen, van circa 36 tot circa 107 vierkante meter."],
+   ["groen", "Het groen loopt dwars door het gebouw, met een daktuin op de eerste én op de vijfde verdieping."],
+   ["moestuin", "In de binnentuin kweek je samen met je buren groenten en kruiden in de moestuinbakken."],
+   ["voorzieningen", "Je boodschappen, een kop koffie en de apotheek vind je straks gewoon in Urban Parks."],
+   ["bereikbaar", "Met de fiets, het ov of de auto ben je snel in Den Haag, Delft en Leiden."],
+   ["gasloos", "De woningen worden volledig gasloos gebouwd."],
+   ["planning", "De pre-sale start eind 2026, en de oplevering staat gepland voor eind 2029."],
+   ["cta", "Wil jij als eerste weten wanneer de verkoop start? Klik op de knop hieronder en schrijf je in voor de nieuwsbrief."]
+  ]
+ }
+}
