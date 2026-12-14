@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    "Droom je van een nieuwbouwwoning in een Fries watersportdorp, met het water om de hoek?",
+    "Ben je starter en zoek je een nieuwbouwwoning vanaf 294.250 euro, in een waterrijke omgeving?",
+    "Grazende koeien, witte masttoppen boven de haven en jouw eigen nieuwbouwwoning: welkom in Warten."
+  ],
+  "body": [
+    "In Waterrijk Warten komen in fase 2 acht moderne rijwoningen in verkoop.",
+    "Je kiest uit een tussenwoning of een hoekwoning, met 76 tot 87 vierkante meter woonoppervlak.",
+    "Elke woning heeft twee slaapkamers, een slimme indeling en een kavel van 138 tot 234 vierkante meter.",
+    "De prijzen liggen tussen 294.250 en 339.000 euro.",
+    "Je woont hier in alle rust, midden in een waterrijke en groene omgeving.",
+    "Fietsen door de natuur, wandelen langs het water of een dagje varen op de Friese meren: het kan hier allemaal.",
+    "En binnen 26 minuten sta je in het centrum van Leeuwarden."
+  ],
+  "cta": "Klik op de knop hieronder voor alle informatie en schrijf je vrijblijvend in.",
+  "uitspraak": {
+    "294.250": "tweehonderdvierennegentigduizend tweehonderdvijftig",
+    "339.000": "driehonderdnegenendertigduizend",
+    "76": "zesenzeventig", "87": "zevenentachtig", "138": "honderdachtendertig",
+    "234": "tweehonderdvierendertig", "26": "zesentwintig", "2": "twee"
+  },
+  "bronnen": "Alle feiten van https://www.nieuwbouw-leeuwarden.nl/project/19257/waterrijk-warten-fase-2/ (gecontroleerd 14-12-2026): 8 rijwoningen (4 hoek, 4 tussen), EUR 294.250 - 339.000, woonopp. 76-87 m2, kavel 138-234 m2, 2 slaapkamers, 26 minuten naar centrum Leeuwarden, Friese meren, watersportdorp, haven, koeien."
+}

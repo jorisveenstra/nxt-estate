@@ -28,3 +28,7 @@ out/
 .DS_Store
 .env
 *.log
+
+# Portal usage/media-receipts (nooit in git)
+.nxt-usage-*.json
+.nxt-media-*.json

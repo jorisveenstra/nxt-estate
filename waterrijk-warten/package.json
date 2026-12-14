@@ -1,0 +1,11 @@
+{
+  "name": "waterrijk-warten-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voorbeeld-ads Waterrijk Warten Fase 2 (1 body x 3 hooks, 9:16)",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "render": "for h in 1 2 3; do remotion render Hook$h \"out/waterrijk-warten-fase2-hook$h.mp4\" || exit 1; done"
+  }
+}

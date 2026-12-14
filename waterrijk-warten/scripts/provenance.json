@@ -1,0 +1,107 @@
+{
+ "bronbeelden": {
+  "28c40ae9.jpg": {
+   "sha256": "90dbbff22d8873b157e70bb23fe18cf85d45c26f3960090220f83ef3526ab6f2",
+   "url": "https://static.nbo.nl/media/28/28c40ae979ed4ed492c75de089a9ff9b/2048/foto.jpg"
+  },
+  "6edcc7e4.jpg": {
+   "sha256": "edaa9018b725212dcf131ae2fca6c3e06456a30a724aa1faff6c572f1b675152",
+   "url": "https://static.nbo.nl/media/6e/6edcc7e474eebbd9657b2f3552dcd60a/2048/foto.jpg"
+  },
+  "7b3f94c1.jpg": {
+   "sha256": "a927df12381bef3f52d60b160062bfb34df0d910415bb3f7ecdec7075fbdd549",
+   "url": "https://static.nbo.nl/media/7b/7b3f94c18ce69583ea6a3461469ddedc/2048/foto.jpg"
+  },
+  "eab85b11.jpg": {
+   "sha256": "aec462d14d362d7e4995498a53a93cbbf3cec223f6ac44266d82768451c8e08b",
+   "url": "https://static.nbo.nl/media/ea/eab85b11d95fbe88c2d62e902a87d030/2048/foto.jpg"
+  }
+ },
+ "clips": {
+  "ext_hoek": {
+   "bron": "7b3f94c1.jpg",
+   "bronSha256": "a927df12381bef3f52d60b160062bfb34df0d910415bb3f7ecdec7075fbdd549",
+   "portraitStartFrame": "crop 864x1536 x=1184 -> 1080x1920 lanczos",
+   "portraitSha256": "bb9649ace0f17ba8baba2f5fe67d3b4a9efeba06e408fed7f93662034b1bdcc5",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "jfKv82S4eUdj7l05ORtB",
+   "generationId": "L7LFspkpIWiE2ImZgdhZ",
+   "prompt": "Photorealistic architectural shot of this exact brick terraced corner house with orange tiled roof. Very slow, smooth dolly-in toward the house; leaves and grass sway gently in a light breeze, clouds drift slowly, birds glide in the sky. Keep the building, windows, roof and materials exactly unchanged. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "f5b232dbd93ae7754a0272b975b783c001ba5f1b70813b7ae0873ae94c35572c",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  },
+  "ext_links": {
+   "bron": "7b3f94c1.jpg",
+   "bronSha256": "a927df12381bef3f52d60b160062bfb34df0d910415bb3f7ecdec7075fbdd549",
+   "portraitStartFrame": "crop 864x1536 x=0 -> 1080x1920 lanczos",
+   "portraitSha256": "245debdc73bd39d56b477c54d9a4c11a072a34d63b86cd0d612b5e116b80e87f",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "Kv2Ui2ddSj74GyPUeivK",
+   "generationId": "AsJu3FwJ2bD0xCYXgoMn",
+   "prompt": "Photorealistic shot of this exact street with brick terraced houses with orange tiled roofs, trees and white flowers in the foreground. Very slow, smooth forward dolly; tree leaves, flowers and grass sway gently in a light breeze, clouds drift slowly. Keep the houses, roofs and street exactly unchanged. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "855531065f019756f0834a05f0fac1ecfffb1c76e412f2427241c645a09893f5",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  },
+  "ext_rij": {
+   "bron": "7b3f94c1.jpg",
+   "bronSha256": "a927df12381bef3f52d60b160062bfb34df0d910415bb3f7ecdec7075fbdd549",
+   "portraitStartFrame": "crop 864x1536 x=500 -> 1080x1920 lanczos",
+   "portraitSha256": "bf42028eacfbecb5fdfa566bf5ab3043d57928ff6c99757ad988b0249904be30",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "Y0bRDMJk33QgfzuDOQJ0",
+   "generationId": "9WFifnibE2zLWrLGBGLp",
+   "prompt": "Photorealistic architectural shot of this exact row of brick terraced houses with long orange tiled roof. Very slow, smooth lateral camera glide to the right; the tree leaves and tall grass move gently in a light breeze, clouds drift slowly. Keep the houses, roof windows, facades and street exactly unchanged. No new objects in the foreground. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "5e1d80da5aba66ebdf9562c758543e3c40d31ea7ab6c953cec78286dc7026e60",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  },
+  "interieur": {
+   "bron": "28c40ae9.jpg",
+   "bronSha256": "90dbbff22d8873b157e70bb23fe18cf85d45c26f3960090220f83ef3526ab6f2",
+   "portraitStartFrame": "crop 706x1255 x=837 -> 1080x1920 lanczos",
+   "portraitSha256": "653157784f854ef3b005a54b457fef6167b12e9ea709ee611a04b4e6e3be98fb",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "BG9TQV6XYYsvvH4g3rVU",
+   "generationId": "iQT7Yk3UyvVBmCFiBDQC",
+   "prompt": "Photorealistic interior shot of this exact bright living room. Very slow, smooth dolly-in toward the large garden windows; soft daylight, curtains move very slightly. Keep furniture, walls, windows and layout exactly unchanged. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "924ac3a106103509a87fc01a807910b80b9b4d089b20ea4bc48336552c92127a",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  },
+  "lucht_haven": {
+   "bron": "eab85b11.jpg",
+   "bronSha256": "aec462d14d362d7e4995498a53a93cbbf3cec223f6ac44266d82768451c8e08b",
+   "portraitStartFrame": "crop 648x1152 x=1300 -> 1080x1920 lanczos",
+   "portraitSha256": "50fc16d0894d6c4cb34d398564f86759d8966233f8911fdb23c595d097891a0c",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "ZmZjGVemHvaNCRLLBZWH",
+   "generationId": "WZag4oqAwcGa22teNN6B",
+   "prompt": "Photorealistic aerial drone shot of this exact Frisian village harbour with moored boats, a canal and green meadows. Very slow, smooth forward drone glide; water ripples softly and sparkles in the sun. Keep all houses, boats, canals and fields exactly unchanged. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "fa02ebbec0f29796823c963c0fa760e7a9658759f2c83eaa487ca7db44c839df",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  },
+  "lucht_wijk": {
+   "bron": "eab85b11.jpg",
+   "bronSha256": "aec462d14d362d7e4995498a53a93cbbf3cec223f6ac44266d82768451c8e08b",
+   "portraitStartFrame": "crop 648x1152 x=826 -> 1080x1920 lanczos",
+   "portraitSha256": "c001f70022678c0f10d62e2cd40ccc9f5a045e5243e5f2b3885352e907979cca",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "8yAf0XaWsjJYtIZyxLE3",
+   "generationId": "c7hcf9hY7b0Jh4yqCIRk",
+   "prompt": "Photorealistic aerial drone shot of this exact village neighbourhood surrounded by canals and green meadows. Very slow, smooth forward drone glide with a slight descent; water sparkles softly in the sun. Keep all houses, streets, canals and fields exactly unchanged. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "ec028097b3ec9b19f0993e9ab44b185bccc18f449f424ca34e64d7324b39e26a",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  },
+  "voordeur": {
+   "bron": "6edcc7e4.jpg",
+   "bronSha256": "edaa9018b725212dcf131ae2fca6c3e06456a30a724aa1faff6c572f1b675152",
+   "portraitStartFrame": "crop 1152x2048 x=420 -> 1080x1920 lanczos",
+   "portraitSha256": "56caaaa84b53ae1c5f11b7820dd8195b7ead93b816886f7dc3187b3f4e4f4412",
+   "model": "veo-3.1-generate-001",
+   "elevenlabsAssetId": "PkJpXjV9eh3Nw7jp1kxL",
+   "generationId": "DnFyBG52REge11rUqhcG",
+   "prompt": "Photorealistic close shot of this exact dark front door in a red brick facade with black vertical timber cladding. Very slow, smooth push-in; hedge leaves and plumes sway gently in a light breeze, soft sunlight. Keep the door, brickwork, cladding, window and bicycle exactly unchanged. One continuous shot, no cuts, no transitions, no morphing.",
+   "clipSha256": "da1e05668e7a7912b66c550de3c102b85cae475cdf730432deac013171755b59",
+   "geometrie": "1080x1920, 24fps, 8s, SAR 1:1, geen rotatie (ffprobe)"
+  }
+ },
+ "branding": "Bron: project.url. Logo-SVG Nieuwbouw Leeuwarden: Roboto Slab 700, #071c2c + #40b4e5; app.css: Roboto/Roboto Slab, accent #15b0db, navy #062843, licht #f1f3fa. Geen apart projectlogo op de site; wordmark \"Waterrijk Warten / Fase 2\" in dezelfde stijl."
+}
