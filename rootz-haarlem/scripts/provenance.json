@@ -1,0 +1,175 @@
+{
+ "project": "Rootz Haarlem BREEZE",
+ "source": "https://rootzhaarlem.nl/ (renders/logo's via assets.nbosites.com)",
+ "branding": {
+  "logo": "rootz-logo-lichtgroen.png / donkergroen",
+  "colors": {
+   "donkergroen": "#034600",
+   "bosgroen": "#1F4D3A",
+   "diep": "#0A1F17",
+   "lichtgroen": "#8FF297",
+   "licht": "#E8F1EC",
+   "koraal (knoppen)": "#FF9068"
+  },
+  "fonts": "Red Hat Display (koppen), Open Sans (tekst)",
+  "vormtaal": "bladvormige afgeronde vlakken met één rechte hoek"
+ },
+ "source_images_sha256": {
+  "1502-2026_12_4-p1.jpg": "44bf4a25996cf5bf76e1916aaf851f27aced95dc1bd4217fc4fb4161a24a15ba",
+  "2327,2-dura-vermeer-rootz-seasons-haarlem-blok-breeze-woningkiezer-02-avond_72dpi-1796889170.jpg": "5ba352314004fe7f858cde728c7b7c27c071cf4ce7ef6155cfa0ce0fd88b2169",
+  "2327,2-dura-vermeer-rootz-seasons-haarlem-blok_breeze-balkon-003_300dpi.jpg": "1cbc6a89a587b4731cc9f378d11b7798e6aae3633808d58cf8aaf54cbd2e8fdf",
+  "2327-0-dura-vermeer-rootz-haarlem-blok-d_72dpi.jpg": "60f6731e3e9b9613060be3d50033f39c1ed307ebfa73969a864eb063b27611a1",
+  "2327-0-dura-vermeer-rootz-haarlem-blok-e_72dpi.jpg": "c27c02356888b587e3af68550fc25b4235897fddb91ac4bd0e8ab1c74283271b",
+  "2327-0-dura-vermeer-rootz-haarlem-blok-g_72dpi.jpg": "3e7fd60df6f4baed3cb7a7750c4acefc1fe281bec7d0366b6adf1aead8ba6f8f",
+  "2327-0-dura-vermeer-rootz-haarlem-smartdock_72dpi.jpg": "03aa556662bef37b51e268688df7c291ca9ea7d7ca49f511bd3e50c4ca9bfab5",
+  "2327-0-dura-vermeer-rootz-haarlem-vogelvlucht-zuid_72dpi.jpg": "3a1a2f60d84be0e8800c2d696d08c45446ddb6c172b5778e5bee298cf0145030",
+  "2327-1-dura-vermeer-rootz-haarlem-cam-bloke_bwnr115_72dpi.jpg": "76b7632c6021c957c36f85346d88d2da9ac07ed8b7beb1918d8463c865f86434",
+  "2327-1-dura-vermeer-rootz-haarlem-cam_bloke_bwnr66_72dpi.jpg": "0c7ebb7c424d44ddfd636878875972e73e0111233a078a5684f7e9f99f155bf8",
+  "grote-markt-haarlem.jpg": "d5f3018bca0d9b31419fa6dd3786c8ac84344adba38d493dd501484284e8c435",
+  "illustration_oxygen_green.png": "771824b8334115cb6c2232bceb1a53c92063c58b47b1172c0c9c3363281479a0",
+  "molenparkplas-3.jpg": "728a76d9646d3fe331c885b7f77d3ac0ee4e7a2c7b4c7b8d2e9949fca4c9b444",
+  "ontwerp-zonder-titel-36.png": "ba2007da3f23ad776d24e219c4dce0ff96e6155114cd96403607fa27c20c3230",
+  "rootz-logo-donkergroen.png": "3546a37e533fd79ffba5b9dea72d73443df98d0087e6ffc24a1f53f0f75eff2f",
+  "rootz-logo-lichtgroen.png": "0978490296cb209f7a18cdfb6714d315095dacc0e51ef375c4e814d7cb11ae58",
+  "rootz-overzicht.jpg": "f39ee22364043680a39c316e6a7d086f519a13e84261acbd7b0154f091e09738",
+  "rootz_img_1-4x.png": "94e83a7c8b1dcb3e1f1409f5ccdbe8dcc0ee9056ea8b4b73cbb005d6589091e7",
+  "rootz_img_5-4x.png": "a3575469d2329954c84a7996ef37f86e10c2b2339497fbe1d064759bb385ac7c"
+ },
+ "veo_generations": {
+  "p01_breeze_avond": {
+   "frame": "p01_breeze_avond.jpg",
+   "frame_sha256": "7879ff3511db3fef9ae568e0f7643806365bdb11008e8fef3518cfac1e36471c",
+   "asset_id": "y3HBGJMT9J0mbtVUvoXv",
+   "generation_id": "XynyL6cRXG7t5CjakFom",
+   "prompt": "Photorealistic architectural shot of this exact apartment building at dusk. Very slow, smooth forward dolly with a subtle upward tilt. Keep the building, facade, balconies, windows, proportions, materials and layout exactly as in the image. Gentle movement in trees, soft clouds drifting, warm window lights. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "669e5bee19716dd9482363090da2465b3a26cb336578c51cb57d988af048c369"
+  },
+  "p04_vogelvlucht": {
+   "frame": "p04_vogelvlucht.jpg",
+   "frame_sha256": "3000733fb4f8c88b3125c5b4fbb41cf5eb71975fad2b67c73226954a6a7b62ce",
+   "asset_id": "vJEuhNXdfrSlXwVdpWRd",
+   "generation_id": "OFH6S6vjAzTHlsiTotbu",
+   "prompt": "Slow steady aerial drone glide forward over this green neighbourhood, trees move gently, high altitude stays constant. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "58c43c117d1beba55f06909ceb35a7725fc45448ef4c11e25a49431d2455f61d"
+  },
+  "p02_breeze_balkon": {
+   "frame": "p02_breeze_balkon.jpg",
+   "frame_sha256": "c7e976a9703c13967a14656853414ef6f4cd8d007483c25b118811c5acdca311",
+   "asset_id": "cs5tVz8DRNMR8alVQpXO",
+   "generation_id": "HVxtwFbvYSEWIMesXGOp",
+   "prompt": "Very slow gentle push-in on this balcony at golden hour, plants sway softly in a light breeze, warm sunlight glows. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "2ebf46c71708353f2f6d8907479f2496d5c085d778afeea474509eb90a2c1e40"
+  },
+  "p03_interieur": {
+   "frame": "p03_interieur.jpg",
+   "frame_sha256": "c5f267e4bba4ba22f3c0b2e2b7691b08331de3d775d18063a970aaac9c1c2b61",
+   "asset_id": "C0jwbQjQYHS6imkQVZbA",
+   "generation_id": "L9k7i83scl8X5vD6cBb0",
+   "prompt": "Very slow smooth dolly forward through this bright apartment living room toward the windows, curtains move softly, daylight shifts subtly. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "697040f377f9579ce03f818add046e4a78825d62ad48f96eda92f60672a02410"
+  },
+  "p05_blok_e": {
+   "frame": "p05_blok_e.jpg",
+   "frame_sha256": "fc132843fe108076d0f58e9026e21ccdc010dae909a12ea593e1129ab6af12fa",
+   "asset_id": "KMQuC38JJnpxYOIOwBUv",
+   "generation_id": "e2VYutZUARCouNmDlNLX",
+   "prompt": "Slow smooth upward crane tilt along this apartment building, leaves rustle gently, clouds drift slowly. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "fbec7c2c946d8c5ddfa53ed8890f3d868b221599944666f8cdb12a00bc546311"
+  },
+  "p06_terras_avond": {
+   "frame": "p06_terras_avond.jpg",
+   "frame_sha256": "4d9f6e5a51507f0e8cfb7b90b4ce145ccc978de409bcc001da10c0f12cd8f7d5",
+   "asset_id": "YpJs7eRAQy22JFE93a4d",
+   "generation_id": "MxyERlLZtHt7Jsjsq31K",
+   "prompt": "Slow gentle lateral slide across this evening terrace, string lights twinkle softly, plants sway, people relax naturally with small movements. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "140cf135cd07f014a6137679d86ea66085ce821a3ec202da7a71b830d9cb3a79"
+  },
+  "p07_terras_mensen": {
+   "frame": "p07_terras_mensen.jpg",
+   "frame_sha256": "7f131ce75b485a61174524eae0736faabe14863adc3f024559c572bdce046662",
+   "asset_id": "EF7SWnGlWuFycrdnTOIr",
+   "generation_id": "WQdGrR0O1bXJVuaMckTO",
+   "prompt": "Slow gentle push-in on this terrace, the couple moves naturally and calmly, plants sway in a light breeze, sunny daylight. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "76c2dbd284cd01618eff9f58fcbc994113d4623b28848e374c96872d4cc3026c"
+  },
+  "p08_grote_markt": {
+   "frame": "p08_grote_markt.jpg",
+   "frame_sha256": "91e2643886f4eca2b3f013df29f37e4c733647c1a3f98d8c4d3fcfdf29d046b4",
+   "asset_id": "7IIgXysewYcz9Mwt37Jx",
+   "generation_id": "m5Fc5GrCtOaPnoBP91LN",
+   "prompt": "Slow steady aerial drone glide over this historic city square, small natural movement of people and cafe terraces below. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "3fc9c59ffb1a876cb94a17067d469e4608ffda4bd6bb0321718528d6a8b76db6"
+  },
+  "p09_blok_g": {
+   "frame": "p09_blok_g.jpg",
+   "frame_sha256": "9a2292d66ce0f5d33afcd9f2d6c968c3164f0b33adf873839be38032913e7d3d",
+   "asset_id": "fNcrqPYjg6Ysr0dy1t23",
+   "generation_id": "QjfzqEtnUIOZCr413Cjm",
+   "prompt": "Slow smooth upward tilt along this apartment building facade, leaves of the trees in front move gently, clouds drift slowly. Keep every building, facade, window, balcony, material, proportion and layout exactly as in the image; do not add new objects or foreground elements. Photorealistic. One continuous shot, no cuts, no transitions, no morphing.",
+   "width": 1080,
+   "height": 1920,
+   "duration": "8.000000",
+   "clip_sha256": "a8228550010b027d127ca06913d720b6804d2252900c532aa3091bedd940daf9"
+  }
+ },
+ "voiceover": {
+  "body": {
+   "model_id": "eleven_v4",
+   "voice_id": "YgjXqgzBJa9op0K278OW",
+   "request_id": "eDNhQuxHB705WbDIU4Zo",
+   "history_item_id": "9u8pczUn4Tnq8oBP8YAx",
+   "character_cost": "390",
+   "text": "Breeze is de nieuwe fase van ROOTZ, een groene stadswijk in Schalkwijk. Er komen 84 drie- en vierkamerappartementen van circa 74 tot 114 vierkante meter. Je appartement wordt compleet opgeleverd, inclusief keuken en badkamer. De wijk voelt als een park, met grote volwassen bomen en tachtig nieuw aangeplante bomen. De wijk wordt autoluw, want auto's staan uit het zicht in het centrale parkeergebouw. Je boodschappen doe je op loopafstand, en met de fiets ben je in tien minuten in hartje Haarlem. De prijzen beginnen vanaf 475.000 euro vrij op naam. De verkoop start naar verwachting in het eerste kwartaal van 2027. Klik op de knop hieronder, maak een account aan en hoor als eerste wanneer de verkoop van Breeze start."
+  },
+  "hook1": {
+   "model_id": "eleven_v4",
+   "voice_id": "YgjXqgzBJa9op0K278OW",
+   "request_id": "5tqsRtEbC0TTyzvULIwl",
+   "history_item_id": "XfdnFc0gsH4KjORAfO14",
+   "character_cost": "40",
+   "text": "Zoek je samen of met je gezin een ruim appartement in Haarlem, midden in het groen?"
+  },
+  "hook2": {
+   "model_id": "eleven_v4",
+   "voice_id": "YgjXqgzBJa9op0K278OW",
+   "request_id": "mS8qYth6sC9BXs8slrSN",
+   "history_item_id": "4tZPB7qPwVWgFHte0qLl",
+   "character_cost": "44",
+   "text": "Een nieuw appartement met drie of vier kamers, op tien minuten fietsen van de Grote Markt?"
+  },
+  "hook3": {
+   "model_id": "eleven_v4",
+   "voice_id": "YgjXqgzBJa9op0K278OW",
+   "request_id": "sPCniXQ2qvZeU81PzlNK",
+   "history_item_id": "r4tYsgfsfbHhGsVhKHcs",
+   "character_cost": "42",
+   "text": "Heb je al gehoord van Breeze, het nieuwe woongebouw in de groene Haarlemse wijk ROOTZ?"
+  }
+ },
+ "music": "uitgeschakeld",
+ "sound_effects": "uitgeschakeld"
+}
