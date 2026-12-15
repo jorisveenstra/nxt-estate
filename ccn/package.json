@@ -1,0 +1,13 @@
+{
+  "name": "ccn-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advertentievideo's Circulair Centrum Nederland (3 bodies x 5 hooks, 9:16)",
+  "scripts": {
+    "dev": "remotion studio",
+    "vo": "python3 scripts/maak_vo.py",
+    "muziek": "python3 scripts/maak_muziek.py",
+    "timing": "python3 scripts/tijdlijn.py",
+    "render": "bash scripts/render.sh"
+  }
+}

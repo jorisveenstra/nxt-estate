@@ -1,0 +1,12 @@
+{
+ "model_id": "music_v1",
+ "prompt": "Uplifting, energetic yet light instrumental background music for a start-up and scale-up office ad. Bright synth plucks, warm bass, soft claps and airy pads, optimistic and forward-moving, 110 bpm, modern and clean, no vocals, no lyrics, sits quietly under a voice-over.",
+ "music_length_ms": 70000,
+ "force_instrumental": true,
+ "status": "klaar",
+ "request_id": null,
+ "song_id": "zBKiV6g94m0sf93CMLDv",
+ "headers": {
+  "song-id": "zBKiV6g94m0sf93CMLDv"
+ }
+}

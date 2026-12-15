@@ -28,3 +28,8 @@ out/
 .DS_Store
 .env
 *.log
+
+# Lettertypen van klanten (licentie) en portal-bonnen niet in git
+**/public/fonts/
+.nxt-*.json
+__pycache__/

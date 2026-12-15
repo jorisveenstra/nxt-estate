@@ -1,0 +1,12 @@
+{
+ "model_id": "music_v1",
+ "prompt": "Uplifting, positive instrumental background music for a modern real-estate ad about a sustainable circular office building. Warm organic piano, soft plucked guitar and light percussion, confident and optimistic, steady 100 bpm, clean modern production, gentle build, no vocals, no lyrics, unobtrusive so a voice-over stays clear.",
+ "music_length_ms": 75000,
+ "force_instrumental": true,
+ "status": "klaar",
+ "request_id": null,
+ "song_id": "iaknQ0Rx7hBuKaFEoR1N",
+ "headers": {
+  "song-id": "iaknQ0Rx7hBuKaFEoR1N"
+ }
+}

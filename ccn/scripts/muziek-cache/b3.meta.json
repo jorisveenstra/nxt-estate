@@ -1,0 +1,12 @@
+{
+ "model_id": "music_v1",
+ "prompt": "Uplifting, calm and confident instrumental background music for an ad aimed at governments and civic organisations about a sustainable circular office building. Warm strings, soft piano and subtle percussion, hopeful and dignified, 95 bpm, no vocals, no lyrics, unobtrusive under a voice-over.",
+ "music_length_ms": 71000,
+ "force_instrumental": true,
+ "status": "klaar",
+ "request_id": null,
+ "song_id": "RW1IpxDpXbBE1CCrtoVe",
+ "headers": {
+  "song-id": "RW1IpxDpXbBE1CCrtoVe"
+ }
+}
