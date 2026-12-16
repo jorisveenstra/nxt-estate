@@ -161,7 +161,12 @@ const Chip: React.FC<{ text: string; at: number; end: number; slot: number }> = 
           whiteSpace: "nowrap",
         }}
       >
-        {text}
+        {text.split("²").map((part, i) => (
+          <React.Fragment key={i}>
+            {i > 0 ? <span style={{ fontFamily: fonts.body, fontWeight: 700, fontSize: 34, verticalAlign: "super" }}>2</span> : null}
+            {part}
+          </React.Fragment>
+        ))}
       </div>
     </div>
   );
