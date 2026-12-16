@@ -1,0 +1,2 @@
+Body 1 Hook 1: compositie Body1-Hook1 (segmenten Seg-b1-h1 + Seg-b1).
+npm install in de root; node_modules-symlink naar ../node_modules. Zie README.md.

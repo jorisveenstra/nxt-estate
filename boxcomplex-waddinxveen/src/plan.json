@@ -1,0 +1,621 @@
+{
+ "fps": 30,
+ "segments": {
+  "b1_h1": {
+   "type": "hook",
+   "vo": "b1_h1",
+   "frames": 178,
+   "tag": "VOOR VAKMENSEN",
+   "shots": [
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 0,
+     "start": 0,
+     "frames": 178
+    }
+   ]
+  },
+  "b1_h2": {
+   "type": "hook",
+   "vo": "b1_h2",
+   "frames": 195,
+   "tag": "VOOR VAKMENSEN",
+   "shots": [
+    {
+     "clip": "c1_oranje_unit",
+     "from": 0,
+     "start": 0,
+     "frames": 195
+    }
+   ]
+  },
+  "b1_h3": {
+   "type": "hook",
+   "vo": "b1_h3",
+   "frames": 174,
+   "tag": "VOOR VAKMENSEN",
+   "shots": [
+    {
+     "clip": "b3_hoekunit",
+     "from": 0,
+     "start": 0,
+     "frames": 174
+    }
+   ]
+  },
+  "b1_h4": {
+   "type": "hook",
+   "vo": "b1_h4",
+   "frames": 145,
+   "tag": "VOOR VAKMENSEN",
+   "shots": [
+    {
+     "clip": "a2_entrees",
+     "from": 0,
+     "start": 0,
+     "frames": 145
+    }
+   ]
+  },
+  "b1_h5": {
+   "type": "hook",
+   "vo": "b1_h5",
+   "frames": 183,
+   "tag": "VOOR VAKMENSEN",
+   "shots": [
+    {
+     "clip": "d1_doorsnede_trap",
+     "from": 0,
+     "start": 0,
+     "frames": 183
+    }
+   ]
+  },
+  "b1": {
+   "type": "body",
+   "vo": "b1_body",
+   "frames": 1562,
+   "shots": [
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 0.0,
+     "start": 0,
+     "frames": 156
+    },
+    {
+     "clip": "d1_doorsnede_trap",
+     "from": 0.0,
+     "start": 156,
+     "frames": 199
+    },
+    {
+     "clip": "b3_hoekunit",
+     "from": 0.0,
+     "start": 355,
+     "frames": 83
+    },
+    {
+     "clip": "c1_oranje_unit",
+     "from": 0.0,
+     "start": 438,
+     "frames": 83
+    },
+    {
+     "clip": "d1_doorsnede_opslag",
+     "from": 0.0,
+     "start": 521,
+     "frames": 89
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 0.0,
+     "start": 610,
+     "frames": 88
+    },
+    {
+     "clip": "c1_oranje_unit",
+     "from": 2.64,
+     "start": 698,
+     "frames": 161
+    },
+    {
+     "clip": "a2_entrees",
+     "from": 0.0,
+     "start": 859,
+     "frames": 91
+    },
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 4.96,
+     "start": 950,
+     "frames": 92
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 2.96,
+     "start": 1042,
+     "frames": 148
+    },
+    {
+     "clip": "b3_rij_water",
+     "from": 0.0,
+     "start": 1190,
+     "frames": 148
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 0.533,
+     "start": 1338,
+     "frames": 224
+    }
+   ],
+   "callouts": [
+    {
+     "start": 0,
+     "end": 156,
+     "title": "COENECOOP",
+     "sub": "eigen bedrijfsunit in Waddinxveen",
+     "icon": "pin"
+    },
+    {
+     "start": 158,
+     "end": 355,
+     "title": "104–108 M²",
+     "sub": "werkvloer beneden + verdieping",
+     "icon": "ruler"
+    },
+    {
+     "start": 358,
+     "end": 521,
+     "title": "3,60 M",
+     "sub": "vrije hoogte · overheaddeur",
+     "icon": "door"
+    },
+    {
+     "start": 523,
+     "end": 698,
+     "title": "1.000 KG/M²",
+     "sub": "betonvloer voor zwaar materiaal",
+     "icon": "weight"
+    },
+    {
+     "start": 701,
+     "end": 859,
+     "title": "CASCO",
+     "sub": "stellingen en werkbank naar wens",
+     "icon": "tools"
+    },
+    {
+     "start": 862,
+     "end": 1042,
+     "title": "1 OF 2 P-PLEKKEN",
+     "sub": "snel weg via A12 · A20",
+     "icon": "road"
+    },
+    {
+     "start": 1044,
+     "end": 1338,
+     "title": "VANAF €209.900",
+     "sub": "v.o.n. excl. btw · oplevering zomer 2027",
+     "icon": "euro"
+    }
+   ],
+   "ctaFrom": 1341,
+   "button": "DOWNLOAD DE BROCHURE",
+   "buttonFrom": 1341
+  },
+  "b2_h1": {
+   "type": "hook",
+   "vo": "b2_h1",
+   "frames": 159,
+   "tag": "EXTRA LOCATIE IN DE RANDSTAD",
+   "shots": [
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 0,
+     "start": 0,
+     "frames": 159
+    }
+   ]
+  },
+  "b2_h2": {
+   "type": "hook",
+   "vo": "b2_h2",
+   "frames": 154,
+   "tag": "EXTRA LOCATIE IN DE RANDSTAD",
+   "shots": [
+    {
+     "clip": "a2_entrees",
+     "from": 0,
+     "start": 0,
+     "frames": 154
+    }
+   ]
+  },
+  "b2_h3": {
+   "type": "hook",
+   "vo": "b2_h3",
+   "frames": 157,
+   "tag": "EXTRA LOCATIE IN DE RANDSTAD",
+   "shots": [
+    {
+     "clip": "d1_doorsnede_opslag",
+     "from": 0,
+     "start": 0,
+     "frames": 157
+    }
+   ]
+  },
+  "b2_h4": {
+   "type": "hook",
+   "vo": "b2_h4",
+   "frames": 176,
+   "tag": "EXTRA LOCATIE IN DE RANDSTAD",
+   "shots": [
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 0,
+     "start": 0,
+     "frames": 176
+    }
+   ]
+  },
+  "b2_h5": {
+   "type": "hook",
+   "vo": "b2_h5",
+   "frames": 174,
+   "tag": "EXTRA LOCATIE IN DE RANDSTAD",
+   "shots": [
+    {
+     "clip": "b3_rij_water",
+     "from": 0,
+     "start": 0,
+     "frames": 174
+    }
+   ]
+  },
+  "b2": {
+   "type": "body",
+   "vo": "b2_body",
+   "frames": 1646,
+   "shots": [
+    {
+     "clip": "b3_hoekunit",
+     "from": 0.0,
+     "start": 0,
+     "frames": 156
+    },
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 0.0,
+     "start": 156,
+     "frames": 126
+    },
+    {
+     "clip": "a2_entrees",
+     "from": 0.0,
+     "start": 282,
+     "frames": 126
+    },
+    {
+     "clip": "c1_oranje_unit",
+     "from": 0.0,
+     "start": 408,
+     "frames": 142
+    },
+    {
+     "clip": "d1_doorsnede_trap",
+     "from": 0.0,
+     "start": 550,
+     "frames": 116
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 0.0,
+     "start": 666,
+     "frames": 116
+    },
+    {
+     "clip": "a2_entrees",
+     "from": 3.44,
+     "start": 782,
+     "frames": 137
+    },
+    {
+     "clip": "b3_rij_water",
+     "from": 0.0,
+     "start": 919,
+     "frames": 168
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 1.92,
+     "start": 1087,
+     "frames": 183
+    },
+    {
+     "clip": "d1_doorsnede_opslag",
+     "from": 0.0,
+     "start": 1270,
+     "frames": 136
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 4.0,
+     "start": 1406,
+     "frames": 120
+    },
+    {
+     "clip": "d1_doorsnede_trap",
+     "from": 3.88,
+     "start": 1526,
+     "frames": 120
+    }
+   ],
+   "callouts": [
+    {
+     "start": 0,
+     "end": 156,
+     "title": "EXTRA BASIS",
+     "sub": "midden in de Randstad",
+     "icon": "pin"
+    },
+    {
+     "start": 158,
+     "end": 408,
+     "title": "A12 · A20",
+     "sub": "Gouda ±15 min · Zoetermeer ±20 min",
+     "icon": "road"
+    },
+    {
+     "start": 410,
+     "end": 550,
+     "title": "DICHTER BIJ KLANTEN",
+     "sub": "hoofdvestiging blijft waar hij is",
+     "icon": "target"
+    },
+    {
+     "start": 552,
+     "end": 782,
+     "title": "104–108 M²",
+     "sub": "opslag beneden · werkplek boven",
+     "icon": "ruler"
+    },
+    {
+     "start": 785,
+     "end": 919,
+     "title": "EIGEN HUISNUMMER",
+     "sub": "1 of 2 parkeerplaatsen op eigen terrein",
+     "icon": "door"
+    },
+    {
+     "start": 922,
+     "end": 1087,
+     "title": "VvE-BEHEER",
+     "sub": "voorzieningen & opstalverzekering",
+     "icon": "shield"
+    },
+    {
+     "start": 1090,
+     "end": 1270,
+     "title": "VANAF €209.900",
+     "sub": "v.o.n. excl. btw",
+     "icon": "euro"
+    },
+    {
+     "start": 1272,
+     "end": 1406,
+     "title": "LATER VERHUREN?",
+     "sub": "eventueel mogelijk",
+     "icon": "key"
+    }
+   ],
+   "ctaFrom": 1409,
+   "button": "PLAN EEN ADVIESGESPREK",
+   "buttonFrom": 1409
+  },
+  "b3_h1": {
+   "type": "hook",
+   "vo": "b3_h1",
+   "frames": 142,
+   "tag": "VOOR BELEGGERS",
+   "shots": [
+    {
+     "clip": "b3_rij_water",
+     "from": 0,
+     "start": 0,
+     "frames": 142
+    }
+   ]
+  },
+  "b3_h2": {
+   "type": "hook",
+   "vo": "b3_h2",
+   "frames": 169,
+   "tag": "VOOR BELEGGERS",
+   "shots": [
+    {
+     "clip": "c1_oranje_unit",
+     "from": 0,
+     "start": 0,
+     "frames": 169
+    }
+   ]
+  },
+  "b3_h3": {
+   "type": "hook",
+   "vo": "b3_h3",
+   "frames": 164,
+   "tag": "VOOR BELEGGERS",
+   "shots": [
+    {
+     "clip": "d1_doorsnede_trap",
+     "from": 0,
+     "start": 0,
+     "frames": 164
+    }
+   ]
+  },
+  "b3_h4": {
+   "type": "hook",
+   "vo": "b3_h4",
+   "frames": 166,
+   "tag": "VOOR BELEGGERS",
+   "shots": [
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 0,
+     "start": 0,
+     "frames": 166
+    }
+   ]
+  },
+  "b3_h5": {
+   "type": "hook",
+   "vo": "b3_h5",
+   "frames": 154,
+   "tag": "VOOR BELEGGERS",
+   "shots": [
+    {
+     "clip": "b3_hoekunit",
+     "from": 0,
+     "start": 0,
+     "frames": 154
+    }
+   ]
+  },
+  "b3": {
+   "type": "body",
+   "vo": "b3_body",
+   "frames": 1601,
+   "shots": [
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 0.0,
+     "start": 0,
+     "frames": 112
+    },
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 0.0,
+     "start": 112,
+     "frames": 111
+    },
+    {
+     "clip": "d1_doorsnede_trap",
+     "from": 0.0,
+     "start": 223,
+     "frames": 226
+    },
+    {
+     "clip": "c1_oranje_unit",
+     "from": 0.0,
+     "start": 449,
+     "frames": 170
+    },
+    {
+     "clip": "a2_entrees",
+     "from": 0.0,
+     "start": 619,
+     "frames": 70
+    },
+    {
+     "clip": "b3_hoekunit",
+     "from": 0.0,
+     "start": 689,
+     "frames": 69
+    },
+    {
+     "clip": "b3_rij_water",
+     "from": 0.0,
+     "start": 758,
+     "frames": 171
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 2.08,
+     "start": 929,
+     "frames": 177
+    },
+    {
+     "clip": "vv2_vogelvlucht",
+     "from": 3.72,
+     "start": 1106,
+     "frames": 110
+    },
+    {
+     "clip": "d1_doorsnede_opslag",
+     "from": 0.0,
+     "start": 1216,
+     "frames": 109
+    },
+    {
+     "clip": "a2_hoek_boxcomplex",
+     "from": 3.4,
+     "start": 1325,
+     "frames": 138
+    },
+    {
+     "clip": "a2_entrees",
+     "from": 2.32,
+     "start": 1463,
+     "frames": 138
+    }
+   ],
+   "callouts": [
+    {
+     "start": 0,
+     "end": 223,
+     "title": "BELEGGEN IN VASTGOED",
+     "sub": "Coenecoop · vlak bij A12 en A20",
+     "icon": "pin"
+    },
+    {
+     "start": 226,
+     "end": 449,
+     "title": "104–108 M²",
+     "sub": "opslag · werkruimte · kantoor",
+     "icon": "ruler"
+    },
+    {
+     "start": 451,
+     "end": 619,
+     "title": "JIJ BEPAALT",
+     "sub": "afbouw én huurprijs",
+     "icon": "tools"
+    },
+    {
+     "start": 622,
+     "end": 758,
+     "title": "VERHUURBEGELEIDING",
+     "sub": "Boxcomplex blijft betrokken",
+     "icon": "key"
+    },
+    {
+     "start": 761,
+     "end": 929,
+     "title": "VvE-BEHEER",
+     "sub": "voorzieningen & opstalverzekering",
+     "icon": "shield"
+    },
+    {
+     "start": 931,
+     "end": 1106,
+     "title": "VANAF €209.900",
+     "sub": "v.o.n. excl. btw",
+     "icon": "euro"
+    },
+    {
+     "start": 1109,
+     "end": 1325,
+     "title": "CA. 7,4% NETTO*",
+     "sub": "*indicatief, excl. financieringskosten",
+     "icon": "chart"
+    }
+   ],
+   "ctaFrom": 1327,
+   "button": "DOWNLOAD DE BELEGGINGSBROCHURE",
+   "buttonFrom": 1327
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "_uitleg": "Batch 16-12-2026, scriptversie 3 uit de portal-snapshot (job 90322264). {weergave|uitspraak}: links in de ondertitel, rechts wat de stem zegt. Teksten letterlijk uit de snapshot; alleen uitspraakhints toegevoegd. Revisie 16-12-2026 (Frame.io): Body 1 oplevering zomer 2027; btw-uitspraak als BTW (alle bodies); Body 3 slotzin eindigt na 'exclusief financieringskosten'.",
+ "bodies": {
+  "1": {
+   "naam": "Vakmensen: van schuur en garage naar een eigen werkbasis",
+   "hooks": [
+    "Ligt je gereedschap nog in de garage, je materiaal in een schuur en staat je bus ergens op straat?",
+    "Ben je installateur of aannemer en zoek je één vaste plek voor je materiaal, je gereedschap en je bus?",
+    "Ben je als schilder of aannemer klaar voor je eigen bedrijfsruimte in plaats van een gehuurde opslag?",
+    "Rijd je elke ochtend eerst langs twee adressen voordat je aan je klus kunt beginnen?",
+    "Zoek je tussen Gouda, Zoetermeer en Rotterdam een eigen werkplaats waar je zwaar materiaal kwijt kunt?"
+   ],
+   "body": [
+    "Bij Boxcomplex Waddinxveen koop je je eigen bedrijfsunit op Bedrijvenpark Coenecoop.",
+    "Je krijgt zo'n {104 tot 108 m²|honderdvier tot honderdacht vierkante meter}, verdeeld over een werkvloer beneden en een verdieping erboven.",
+    "Beneden laad je via de overheaddeur direct naar binnen, met zo'n {3,60 meter|drie meter zestig} vrije hoogte.",
+    "De betonvloer draagt tot {1.000 kilo|duizend kilo} per vierkante meter, dus zwaar materiaal staat gewoon beneden.",
+    "De unit wordt casco opgeleverd, zodat je stellingen en werkbank inricht zoals jij werkt.",
+    "Je hebt één of twee eigen parkeerplaatsen, en via de {A12|A twaalf} en {A20|A twintig} ben je snel bij je klus.",
+    "De prijzen beginnen bij {€209.900|tweehonderdnegenduizend negenhonderd euro} {v.o.n.|vrij op naam} exclusief {btw|BTW}, en de oplevering staat gepland in de zomer van {2027|tweeduizend zevenentwintig}."
+   ],
+   "cta": [
+    "Klik op de knop hieronder, download de brochure en ontdek of deze unit bij jouw bedrijf past."
+   ]
+  },
+  "2": {
+   "naam": "Extra locatie of opslaghub centraal in de Randstad",
+   "hooks": [
+    "Zit je hoofdvestiging eigenlijk te ver van je klanten in de regio Gouda en Zoetermeer?",
+    "Zoek je een extra opslagplek of servicepunt vlak bij de {A12|A twaalf} en {A20|A twintig}?",
+    "Puilt je huidige pand uit en wil je je voorraad of materiaal op een tweede plek kwijt?",
+    "Kijk je naar extra bedrijfsruimte in Zoetermeer of Den Haag, maar weegt de prijs zwaar mee?",
+    "Wil je een tweede vestiging midden in de Randstad, zonder meteen een groot bedrijfspand te kopen?"
+   ],
+   "body": [
+    "Boxcomplex Waddinxveen geeft je bedrijf een extra uitvalsbasis midden in de Randstad.",
+    "Op Bedrijvenpark Coenecoop zit je vlak bij de {A12|A twaalf} en {A20|A twintig}, met Gouda op zo'n {15|vijftien} minuten en Zoetermeer op zo'n {20|twintig} minuten rijden.",
+    "Zo kom je dichter bij je klanten en projecten, zonder je hoofdvestiging te verplaatsen.",
+    "Elke unit heeft zo'n {104 tot 108 m²|honderdvier tot honderdacht vierkante meter} over twee lagen, met ruimte voor opslag beneden en een werkplek boven.",
+    "Je krijgt een eigen huisnummer en één of twee parkeerplaatsen op eigen terrein.",
+    "Het onderhoud van de gemeenschappelijke voorzieningen en de opstalverzekering lopen via de {VvE.|vee vee ee.}",
+    "De prijzen beginnen bij {€209.900|tweehonderdnegenduizend negenhonderd euro} {v.o.n.|vrij op naam} exclusief {btw|BTW}.",
+    "Heb je de ruimte later niet meer nodig, dan kun je de unit eventueel verhuren."
+   ],
+   "cta": [
+    "Klik op de knop hieronder en plan een adviesgesprek om te ontdekken welke unit past als jouw extra locatie."
+   ]
+  },
+  "3": {
+   "naam": "Beleggers: tastbaar bedrijfsvastgoed met begeleiding bij verhuur",
+   "hooks": [
+    "Wil je beleggen in iets tastbaars, en niet alleen in cijfers op een scherm?",
+    "Denk je na over een bedrijfsunit als belegging, maar zie je op tegen het vinden van een huurder?",
+    "Overweeg je je eerste beleggingsobject en wil je daarbij niet alles zelf hoeven uitzoeken?",
+    "Wil je je vastgoedportefeuille uitbreiden met een compacte bedrijfsunit midden in de Randstad?",
+    "Zoek je een verhuurobject waarbij de ontwikkelaar na de oplevering gewoon betrokken blijft?"
+   ],
+   "body": [
+    "Met Boxcomplex Waddinxveen beleg je in een nieuwe bedrijfsunit op Bedrijvenpark Coenecoop, vlak bij de {A12|A twaalf} en {A20|A twintig}.",
+    "Elke unit heeft zo'n {104 tot 108 m²|honderdvier tot honderdacht vierkante meter} over twee lagen, geschikt voor opslag, werkruimte of kantoor.",
+    "De unit wordt casco opgeleverd, dus jij bepaalt de afbouw en de huurprijs waarmee je de markt op gaat.",
+    "Na de oplevering blijft Boxcomplex betrokken en begeleidt je bij het verhuurtraject.",
+    "Het onderhoud van de gemeenschappelijke voorzieningen en de opstalverzekering lopen via de {VvE.|vee vee ee.}",
+    "De prijzen beginnen bij {€209.900|tweehonderdnegenduizend negenhonderd euro} {v.o.n.|vrij op naam} exclusief {btw|BTW}.",
+    "In een indicatieve voorbeeldberekening komt het netto rendement uit op zo'n {7,4 procent|zeven komma vier procent}, exclusief financieringskosten."
+   ],
+   "cta": [
+    "Klik op de knop hieronder en download de beleggingsbrochure met de voorbeeldberekening en alle informatie over de begeleiding bij verhuur."
+   ]
+  }
+ }
+}
