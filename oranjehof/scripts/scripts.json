@@ -1,0 +1,135 @@
+{
+  "b1": {
+    "hooks": [
+      "Woon je nog in een huurhuis, maar wil je eindelijk een eigen plek met tuin?",
+      "Betaal je nu huur, terwijl je liever bouwt aan een eigen thuis?",
+      "Op zoek naar je eerste koopwoning, en dan meteen nieuwbouw met een voorlopig energielabel A++++?",
+      "Heb je al gehoord dat er in Mook vijf duurzame nieuwbouwwoningen komen?",
+      "Een eigen voordeur, een eigen tuin en een eigen berging: ben jij klaar om van huren naar kopen te gaan?"
+    ],
+    "zinnen": [
+      [
+        "s1",
+        "Oranjehof in Mook is een kleinschalig nieuwbouwplan met vijf duurzame woningen."
+      ],
+      [
+        "s2",
+        "De tussenwoningen hebben een lichte, open leefruimte, twee slaapkamers, een complete badkamer en een open zolder voor een werkplek, je hobby of extra opbergruimte."
+      ],
+      [
+        "s3",
+        "Buiten heb je een eigen voor- en achtertuin, met een privéberging achterin voor je fiets en tuinspullen."
+      ],
+      [
+        "s4",
+        "De woningen krijgen een voorlopig energielabel A++++ en zijn ontworpen voor een minimaal energieverbruik."
+      ],
+      [
+        "s5",
+        "Zo'n label kan in 2026 bij verschillende geldverstrekkers extra hypotheekruimte of rentekorting opleveren, afhankelijk van je eigen situatie."
+      ],
+      [
+        "s6",
+        "Tot de beoogde oplevering in februari 2028 heb je de tijd om alles goed te regelen en je keuken bij een leverancier naar keuze uit te zoeken."
+      ],
+      [
+        "s7",
+        "En het treinstation ligt op ongeveer tien minuten fietsen."
+      ],
+      [
+        "cta",
+        "Benieuwd wat er voor jou mogelijk is? Klik op de knop hieronder voor alle informatie en plan een afspraak met de makelaar."
+      ]
+    ]
+  },
+  "b2": {
+    "hooks": [
+      "Wordt jullie huurhuis te klein nu het gezin groeit?",
+      "Basisschool, kinderdagverblijf en supermarkt om de hoek: zoek je dat voor je gezin?",
+      "Wil je een eigen gezinswoning met een zolder die met jullie gezin kan meegroeien?",
+      "Wil je dat je kinderen opgroeien met een eigen tuin, en de Maas en de Mookerheide op loopafstand?",
+      "Klaar om met je gezin de stap te zetten van huren naar een eigen nieuwbouwwoning in Mook?"
+    ],
+    "zinnen": [
+      [
+        "s1",
+        "Oranjehof is een kleinschalig nieuwbouwplan van vijf woningen in het dorp Mook."
+      ],
+      [
+        "s2",
+        "De basisschool, het kinderdagverblijf en de supermarkt liggen om de hoek, dus de dagelijkse rondjes doe je dicht bij huis."
+      ],
+      [
+        "s3",
+        "De woningen hebben twee of drie slaapkamers, een complete badkamer en een open keuken met leefruimte."
+      ],
+      [
+        "s4",
+        "De open zolder bereik je via een vaste trap, met plek voor een werkplek, een hobbyruimte of extra opbergruimte."
+      ],
+      [
+        "s5",
+        "Wil je meer ruimte, dan zijn er opties zoals een zolderindeling, een dakkapel of dakvensters en een uitbouw aan de achterzijde."
+      ],
+      [
+        "s6",
+        "In je eigen achtertuin kunnen de kinderen buiten spelen, en de Maas en de Mookerheide liggen op loopafstand."
+      ],
+      [
+        "s7",
+        "De oplevering staat gepland voor februari 2028."
+      ],
+      [
+        "cta",
+        "Zien jullie je gezin hier al wonen? Klik op de knop hieronder voor alle informatie en plan een afspraak met de makelaar."
+      ]
+    ]
+  },
+  "b3": {
+    "hooks": [
+      "Woon je graag in Mook en wil je hier blijven, maar vind je bijna geen nieuwbouw in het dorp?",
+      "In Mook komen vijf nieuwe woningen. Heb je al gezien wat er gebouwd wordt?",
+      "Woon je in Molenhoek, Gennep of Boxmeer en zoek je een nieuwbouwwoning in het dorp Mook?",
+      "Wil je dicht bij je vereniging en je vertrouwde plekken in het dorp blijven wonen?",
+      "Geen groot bouwproject, maar vijf nieuwe woningen in je eigen dorp: is dat wat je zoekt?"
+    ],
+    "zinnen": [
+      [
+        "s1",
+        "Oranjehof is een nieuwbouwplan in Mook met vijf woningen: twee hoekwoningen en drie tussenwoningen."
+      ],
+      [
+        "s2",
+        "De woningen zijn gebouwd met dezelfde materialen en kleuren en vormen daardoor samen een rustig en herkenbaar geheel."
+      ],
+      [
+        "s3",
+        "Door de grote raampartijen komt er veel natuurlijk licht in huis."
+      ],
+      [
+        "s4",
+        "Je blijft wonen in een dorp met horeca, een actief verenigingsleven en de dagelijkse voorzieningen binnen handbereik."
+      ],
+      [
+        "s5",
+        "De Maas en de Mookerheide liggen op loopafstand."
+      ],
+      [
+        "s6",
+        "Gennep ligt op vijf autominuten, en Cuijk en Boxmeer op tien."
+      ],
+      [
+        "s7",
+        "Iedere woning heeft een eigen voor- en achtertuin met een privéberging, en je keuken kies je bij een leverancier naar keuze."
+      ],
+      [
+        "s8",
+        "De oplevering staat gepland voor februari 2028."
+      ],
+      [
+        "cta",
+        "Wil je in Mook blijven wonen? Klik op de knop hieronder voor alle informatie en plan een afspraak met de makelaar."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,643 @@
+{
+ "vo-b1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940879.766277,
+  "request_id": "DXmdahxypBcR5aJAIj9W",
+  "character_cost": "449",
+  "song_id": null
+ },
+ "vo-b1h2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940896.5929446,
+  "request_id": "vDjDZyrs252hyoN7X0WE",
+  "character_cost": "31",
+  "song_id": null
+ },
+ "vo-b1h1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940896.59349,
+  "request_id": "iCQWPTlozV4JnfbyXX5F",
+  "character_cost": "36",
+  "song_id": null
+ },
+ "vo-b1h3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940896.5942612,
+  "request_id": "gNq3cEwA6QthMcrmDx5L",
+  "character_cost": "49",
+  "song_id": null
+ },
+ "vo-b1h4": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940898.9691737,
+  "request_id": "vpsFBZetMPVk7imd76lW",
+  "character_cost": "34",
+  "song_id": null
+ },
+ "vo-b1h5": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940899.6786318,
+  "request_id": "nNrTwEWBcfP4eN2B3B6p",
+  "character_cost": "50",
+  "song_id": null
+ },
+ "vo-b2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940900.3905408,
+  "request_id": "j3NALLtBRmzKbgXZ2h6P",
+  "character_cost": "399",
+  "song_id": null
+ },
+ "vo-b2h1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940901.072986,
+  "request_id": "3dJB4bGMxXNTpywy60Uf",
+  "character_cost": "25",
+  "song_id": null
+ },
+ "vo-b2h2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940902.890908,
+  "request_id": "p5rnRHiCXozfEqPW1WVl",
+  "character_cost": "40",
+  "song_id": null
+ },
+ "vo-b2h3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940903.3043633,
+  "request_id": "EEwmqccyd5EzQqTTECHU",
+  "character_cost": "39",
+  "song_id": null
+ },
+ "vo-b2h4": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940905.9209826,
+  "request_id": "v1xaHnM0RyYKwucpxExv",
+  "character_cost": "47",
+  "song_id": null
+ },
+ "vo-b2h5": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940906.2941182,
+  "request_id": "MvyeDZCJUYfMpMDeTWtQ",
+  "character_cost": "43",
+  "song_id": null
+ },
+ "vo-b3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940909.0487492,
+  "request_id": "qVePhAt8cR1l9o0qStwU",
+  "character_cost": "388",
+  "song_id": null
+ },
+ "vo-b3h1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940909.5343566,
+  "request_id": "P8E6fMk8iHS7kmGBEH1F",
+  "character_cost": "45",
+  "song_id": null
+ },
+ "vo-b3h2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940912.6510005,
+  "request_id": "FoudrYRJHjUnt5bjoJCI",
+  "character_cost": "36",
+  "song_id": null
+ },
+ "vo-b3h3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940915.3809927,
+  "request_id": "PXyLPtFWLXA9U1jtuQpQ",
+  "character_cost": "43",
+  "song_id": null
+ },
+ "vo-b3h4": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940918.8421738,
+  "request_id": "3jBUMX2EPQpcvv5VqoTy",
+  "character_cost": "40",
+  "song_id": null
+ },
+ "vo-b3h5": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940921.048308,
+  "request_id": "FzLsWllPRxvQAMHHaMOZ",
+  "character_cost": "43",
+  "song_id": null
+ },
+ "muziek-oranjehof": {
+  "status": "ontvangen",
+  "category": "music",
+  "model": "music_v1",
+  "tijd": 1797940943.3471649,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": "90uk0U4mnZwp1QpjqEb6",
+  "instellingen": {
+   "model_id": "music_v1",
+   "force_instrumental": true,
+   "music_length_ms": 68000,
+   "prompt": "Uplifting, warm and positive instrumental background music for a Dutch new-build family homes advertisement. Light acoustic guitar, soft piano, gentle claps and airy pads, hopeful and homely, steady mid-tempo around 104 BPM, starts immediately without a long intro, consistent energy suited to sit under a voice-over, gentle resolved ending. No vocals, no lyrics."
+  }
+ },
+ "beeld-voorzijde-overzicht": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797940986.9019215,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "MroIhgibC3B9v4eHOAxl",
+  "prompt": "Extend this picture into a vertical 9:16 composition: the complete row of houses stays fully visible from the left gable to the far right end, filling the width; extend only the blue sky with light clouds above and the paved street in the foreground below. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "voorzijde-overzicht.png"
+  ],
+  "resultaat": {
+   "id": "MroIhgibC3B9v4eHOAxl",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zijde-hoekwoning-xl": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941023.4349353,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "ZxPXSfQfLdlrqRG61V5q",
+  "prompt": "Extend the first picture into a vertical 9:16 composition: keep the row of houses and trees from the first image, extend only the blue sky above and hedge and street in the foreground below. The second image shows the same building for context. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "rechterzijde.png",
+   "hoekwoning-xl.png"
+  ],
+  "resultaat": {
+   "id": "ZxPXSfQfLdlrqRG61V5q",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-voordeuren-hoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941024.4317625,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "dVmD1KuHxucNtmxphJKG",
+  "prompt": "Vertical 9:16 closer view of the corner and the first two front doors of the row of houses of the first reference image, same camera angle as the first image. Extend only sky above and pavement below. The second image shows the same building for context. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "gevel-hoek.jpg",
+   "voorzijde-overzicht.png"
+  ],
+  "resultaat": {
+   "id": "dVmD1KuHxucNtmxphJKG",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-tuinen-vogelvlucht": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941022.4419248,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "w7taFhzKvuKx0cQmAQ4v",
+  "prompt": "Extend this aerial picture into a vertical 9:16 composition: the complete row of five houses with front gardens, hedges and the wooden garden sheds behind stays fully visible; extend only streets, greenery and neutral surroundings above and below. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "vogelvlucht-dichtbij.png"
+  ],
+  "resultaat": {
+   "id": "w7taFhzKvuKx0cQmAQ4v",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zonnepanelen-dak": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941024.8689034,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "kQWKzASzHGmHmurRiQMf",
+  "prompt": "Vertical 9:16 closer view on the dark tiled roof with the solar panels and the upper floor windows with French balconies, exactly as in the first reference image, same camera angle, blue sky above. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "gevel-hoek.jpg",
+   "voorzijde-overzicht.png"
+  ],
+  "resultaat": {
+   "id": "kQWKzASzHGmHmurRiQMf",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-mookerheide": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941058.1462772,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "ug5VAxMh5sGsMoUGO6Kw",
+  "prompt": "Extend this real photo of the Mookerheide heathland into a vertical 9:16 photo: keep the purple heather, trees, bare tree and skyline on the horizon exactly as they are; extend only the sky above and the blooming heather in the foreground below. Natural realistic colours, photorealistic, no people, no text, no borders.",
+  "bronnen": [
+   "mookerheide.png"
+  ],
+  "resultaat": {
+   "id": "ug5VAxMh5sGsMoUGO6Kw",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-dorpsgezicht-mook": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941058.8253188,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "J1wWKI49KAJaNf6FyAFm",
+  "prompt": "Restore this small real photo in high quality and extend it into a vertical 9:16 photo: keep the church with its brick tower and spire, the houses, trees, hills and water exactly as in the photo, same position and proportions; extend only the sky above and the calm water with grassy bank in the foreground below. Natural late-afternoon light, photorealistic, no people, no text, no borders.",
+  "bronnen": [
+   "dorpsgezicht-mook.png"
+  ],
+  "resultaat": {
+   "id": "J1wWKI49KAJaNf6FyAFm",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-maas-uiterwaarden": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941060.1236322,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "sZTAxvzCZHW9M1lkj9z4",
+  "prompt": "Restore this small real photo in high quality and extend it into a vertical 9:16 photo: keep the large tree, the grazing cows, the green floodplain meadow and the river in the background exactly as in the photo; extend only sky above and grass below. Photorealistic, natural light, no people, no text, no borders.",
+  "bronnen": [
+   "maas-koeien.png"
+  ],
+  "resultaat": {
+   "id": "sZTAxvzCZHW9M1lkj9z4",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zolder-werkplek": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941063.36935,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "u9KFXMRe5kxyjMADR63j",
+  "prompt": "Photorealistic interior of the open attic of this house, vertical 9:16. The first image is the floor plan of the attic: gabled sloping white ceilings with low knee walls, one single roof window in the sloping ceiling on the left, light oak wooden floor. Furnish it as a cosy home workspace: a simple wooden desk with chair under the roof window, a laptop, a round pouf, a plant and a low storage cabinet. Match the warm natural Japandi interior style, materials and light of the second image. Soft daylight through the roof window. Ordinary modest-size attic, realistic proportions. No people, no text, no borders.",
+  "bronnen": [
+   "plattegrond-zolder-3.png",
+   "woonkamer-zithoek.png"
+  ],
+  "resultaat": {
+   "id": "u9KFXMRe5kxyjMADR63j",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-slaapkamer-frans-balkon": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941096.8498034,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "Q2rCBa8gNZ9xXQYGgs1s",
+  "prompt": "Photorealistic interior of the front bedroom of this house (the lower bedroom on the first image, a floor plan), vertical 9:16, looking towards the front window: double inward opening tall glazed French doors with dark frames and a dark metal French balcony railing outside, double bed with sage green blanket on the left, small round rug, light oak floor, a plant and small desk on the right. Match the warm natural interior style and light of the second image. Modest realistic room size, 3.9 by 3.1 metres. Outside only green trees and sky. No people, no text, no borders.",
+  "bronnen": [
+   "plattegrond-verdieping-2.png",
+   "keuken-eethoek.png"
+  ],
+  "resultaat": {
+   "id": "Q2rCBa8gNZ9xXQYGgs1s",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-badkamer": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941095.8797948,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "POhUwVISroinzmaWoOFR",
+  "prompt": "Extend this photo into a vertical 9:16 photo: keep the washbasin, tap, mirror, towels, plant and wooden cabinet exactly as they are; extend only the white tiled wall up to the ceiling above and the wooden cabinet and floor below. Photorealistic, bright daylight, no people, no text, no borders.",
+  "bronnen": [
+   "badkamer.png"
+  ],
+  "resultaat": {
+   "id": "POhUwVISroinzmaWoOFR",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-achtertuin-berging": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941116.2148674,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "FzBX1zH3QwSNm8qZB5pQ",
+  "prompt": "Photorealistic eye-level photo in the small back garden of a new-build terraced house, vertical 9:16, looking towards the back of the garden, no house visible. At the end stands a simple flat-roofed garden shed with horizontal light wooden cladding and a single door as in the second image (drawing), green hedges and wooden fencing along the sides as in the first image. A lawn with a few paving tiles, a child's ball and small wooden play kitchen on the grass, a bicycle leaning against the shed, some plants. Sunny friendly daylight. No people, no text, no borders.",
+  "bronnen": [
+   "vogelvlucht-dichtbij.png",
+   "berging-tekening-1.png"
+  ],
+  "resultaat": {
+   "id": "FzBX1zH3QwSNm8qZB5pQ",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-maas-uiterwaarden-2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941165.9705105,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "3PUK43SsNYna6ItSjKev",
+  "prompt": "Restore this small real photo in high quality and extend it into a vertical 9:16 photo: keep the large tree, the grazing cows, the green floodplain meadow and the river in the background exactly as in the photo; extend only sky above and grass below. Photorealistic, natural light, no people, no text, no borders.",
+  "bronnen": [
+   "maas-koeien.png"
+  ],
+  "resultaat": {
+   "id": "3PUK43SsNYna6ItSjKev",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zolder-werkplek-2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941170.6704526,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "2GgmbNJ4n7Wj3gfZBSf5",
+  "prompt": "Photorealistic interior of the open attic of this house, vertical 9:16. The first image is the cross-section of the house: a gabled roof with a moderate pitch of about 42 degrees and low knee walls, the attic is about 8 metres deep under the roof and clearly wider than high. The second image is the attic floor plan. View along the attic floor: smooth plain white sloping ceilings of moderate pitch without beams or trims, ONE roof window in the slope on the left, plain white straight end wall on the party wall side, light oak wooden floor. Furnish it as a cosy home workspace: a simple wooden desk with chair and laptop near the roof window, a round pouf, a plant and a low wooden storage cabinet. Match the warm natural interior style, materials and light of the third image. Soft daylight, realistic modest proportions. No people, no text, no borders.",
+  "bronnen": [
+   "doorsnede.png",
+   "plattegrond-zolder-3.png",
+   "woonkamer-zithoek.png"
+  ],
+  "resultaat": {
+   "id": "2GgmbNJ4n7Wj3gfZBSf5",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zolder-werkplek-3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941225.838729,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "mBa7u4tBwI8JNIWXt3qe",
+  "prompt": "Edit this image: remove the smaller second roof window at the back so that the left sloping ceiling has only ONE roof window (the large front one); fill with the same plain smooth ceiling. Keep everything else exactly identical. Vertical 9:16, photorealistic, no text, no people.",
+  "bronnen": [
+   "../start/zolder-werkplek-2.jpg"
+  ],
+  "resultaat": {
+   "id": "mBa7u4tBwI8JNIWXt3qe",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-achtertuin-berging-2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941225.511704,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "YR0h9KOPRGhpvXo6Ks6M",
+  "prompt": "Edit this image: remove the brick house and the white gabled house visible behind the garden shed at the top right and replace them with sky and green tree tops. Keep the shed, hedges, fence, garden, toys, bicycle and light exactly identical. Vertical 9:16, photorealistic, no text, no people.",
+  "bronnen": [
+   "../start/achtertuin-berging.jpg"
+  ],
+  "resultaat": {
+   "id": "YR0h9KOPRGhpvXo6Ks6M",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "clip-voorzijde-overzicht": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941302.0701308,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "bRf13Aefrytl8kjm4UCu",
+  "prompt": "Slow smooth cinematic push-in towards the row of brick houses. Leaves of the hedge and trees move gently in a light breeze, thin clouds drift slowly. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-voordeuren-hoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941456.1306646,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "HSGK6uR7uermkWVt9Enk",
+  "prompt": "Slow gentle camera glide to the right along the brick facade with front doors. Climbing plants and hedge leaves move softly in the breeze. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-zijde-hoekwoning-xl": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.4026046,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "o7EPK8Cn9HOl0OSn3RnU",
+  "prompt": "Very slow lateral camera glide to the left along the row of houses. Tree leaves move gently in the breeze, soft clouds drift. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-vogelvlucht-woningen": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.5504127,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "hiQWF1Zjfo1CWdEdwTG1",
+  "prompt": "Slow aerial drone push-in towards the row of five houses with solar panels, cars stay parked and still, tree leaves move slightly. The white abstract buildings around stay plain white. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-woonkamer-zithoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.3760672,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "LgFwRNENlrX5Z4d5XwqC",
+  "prompt": "Slow gentle push-in towards the sofa and the coffee table. Leaves of the branches in the vase move very slightly, warm light. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-zonnepanelen-dak": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.4499085,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "bJmMoYnKXxAXHEyw3J8S",
+  "prompt": "Slow gentle upward camera tilt from the facade towards the dark tiled roof with solar panels. Soft clouds drift slowly in the blue sky. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-woonkamer-eethoek-trap": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941582.7020555,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "ty7LU5jXL6RBIN0R4dFH",
+  "prompt": "Slow gentle forward glide towards the dining table and kitchen window. Hanging lamps stay still, soft warm sunlight. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-keuken-eethoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941583.6329195,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "n1Z3zAofLzx89qEpVEHO",
+  "prompt": "Slow gentle forward glide past the kitchen towards the round dining table. Soft daylight. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-leefruimte-tuindeuren": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941591.2362635,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "OgZXsLbaIIHBWvvPkv76",
+  "prompt": "Slow gentle push-in towards the garden doors with green garden outside. Plants outside move softly in the breeze, sunlight on the floor. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-slaapkamer-frans-balkon": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941598.3040967,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "UcDEuCcaPaw8DbVETHw4",
+  "prompt": "Slow gentle push-in towards the open French balcony doors. The trees outside move softly in the breeze; the doors stay still. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-badkamer": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941599.8604352,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"467f18377b7af61e54df73eb8c9f733d\"}}"
+ },
+ "clip-zolder-werkplek": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941601.334763,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6929b1d686b1685c54df73eb8c9f70c8\"}}"
+ },
+ "clip-achtertuin-berging": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941603.5288346,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e38479d69b149b2454df73eb8c9f7255\"}}"
+ },
+ "clip-mookerheide": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941605.6584623,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5e8d44e7fa76da9854df73eb8c9f7b14\"}}"
+ },
+ "clip-dorpsgezicht-mook": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941607.582006,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5406496e2ae236ce54df73eb8c9f70a3\"}}"
+ },
+ "clip-maas-uiterwaarden": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941609.8484383,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"df7c41138ceeaa7e54df73eb8c9f7228\"}}"
+ }
+}
