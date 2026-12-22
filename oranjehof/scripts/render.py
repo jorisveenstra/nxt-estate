@@ -1,6 +1,6 @@
-"""Rendert elke body één keer en elke hook apart (zonder geluid), het geluid per video uit de volledige compositie,
+"""Rendert elke body één keer en elke hook apart (zonder geluid), mixt het geluid per video met ffmpeg (zelfde posities en volumes als <Volledig>),
 en zet dat met stream-copy aan elkaar. Gebruik: python3 scripts/render.py [hooks|bodies|audio|join]"""
-import os, subprocess, sys
+import json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
@@ -23,6 +23,24 @@ def rem(comp, uit, *extra):
 V = ["--codec=h264", "--crf=22", "--muted", "--concurrency=2", "--pixel-format=yuv420p", "--color-space=bt709", "--offthreadvideo-cache-size-in-bytes=1200000000"]
 
 
+FPS, PAUZE, TAIL = 24, 0.22, 1.3  # gelijk aan src/config.ts
+T = json.loads((R / "src/timing.json").read_text())
+
+
+def audio(bh):
+    """Stem hook + stem body op hun frame-exacte plek, muziek 0.13 onder de stem, daarna 0.26 en uitfaden."""
+    b, h = bh
+    hf = round((T[f"b{b}h{h}"]["duur"] + PAUZE) * FPS)
+    s = (hf + round(T[f"b{b}"]["duur"] * FPS)) / FPS
+    e = (hf + round((T[f"b{b}"]["duur"] + TAIL) * FPS)) / FPS
+    vol = f"0.13*min(1,t*3)+0.13*clip((t-{s})*3,0,1)"
+    f = (f"[0]aresample=48000,aformat=channel_layouts=stereo,pan=stereo|c0=c0|c1=c1[a];[1]aresample=48000,aformat=channel_layouts=stereo,adelay={round(hf / FPS * 48000)}S:all=1[b];"
+         f"[2]aresample=48000,atrim=0:{e},volume='{vol}':eval=frame,afade=t=out:st={e - 0.5}:d=0.5[m];"
+         f"[a][b][m]amix=inputs=3:duration=longest:normalize=0,alimiter=limit=0.84:level=0,apad,atrim=0:{e}[o]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(R / f"public/vo/b{b}h{h}.wav"), "-i", str(R / f"public/vo/b{b}.wav"), "-i", str(R / "public/muziek/achtergrond.mp3"),
+                    "-filter_complex", f, "-map", "[o]", "-ar", "48000", str(D / f"audio{b}{h}.wav")], check=True)
+
+
 def join(bh):
     b, h = bh
     l = D / f"l{b}{h}.txt"
@@ -41,6 +59,6 @@ if __name__ == "__main__":
         if "hooks" in stap:
             list(ex.map(lambda x: rem(f"Deel-Body{x[0]}-Hook{x[1]}", D / f"hook{x[0]}{x[1]}.mp4", *V), KEUS))
         if "audio" in stap:
-            list(ex.map(lambda x: rem(f"Body{x[0]}-Hook{x[1]}", D / f"audio{x[0]}{x[1]}.wav", "--codec=wav"), KEUS))
+            list(ex.map(audio, KEUS))
         if "join" in stap:
             list(ex.map(join, KEUS))
