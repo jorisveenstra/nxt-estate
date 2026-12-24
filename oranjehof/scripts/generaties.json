@@ -1,0 +1,948 @@
+{
+ "vo-b1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940879.766277,
+  "request_id": "DXmdahxypBcR5aJAIj9W",
+  "character_cost": "449",
+  "song_id": null
+ },
+ "vo-b1h2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940896.5929446,
+  "request_id": "vDjDZyrs252hyoN7X0WE",
+  "character_cost": "31",
+  "song_id": null
+ },
+ "vo-b1h1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940896.59349,
+  "request_id": "iCQWPTlozV4JnfbyXX5F",
+  "character_cost": "36",
+  "song_id": null
+ },
+ "vo-b1h3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940896.5942612,
+  "request_id": "gNq3cEwA6QthMcrmDx5L",
+  "character_cost": "49",
+  "song_id": null
+ },
+ "vo-b1h4": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940898.9691737,
+  "request_id": "vpsFBZetMPVk7imd76lW",
+  "character_cost": "34",
+  "song_id": null
+ },
+ "vo-b1h5": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940899.6786318,
+  "request_id": "nNrTwEWBcfP4eN2B3B6p",
+  "character_cost": "50",
+  "song_id": null
+ },
+ "vo-b2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940900.3905408,
+  "request_id": "j3NALLtBRmzKbgXZ2h6P",
+  "character_cost": "399",
+  "song_id": null
+ },
+ "vo-b2h1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940901.072986,
+  "request_id": "3dJB4bGMxXNTpywy60Uf",
+  "character_cost": "25",
+  "song_id": null
+ },
+ "vo-b2h2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940902.890908,
+  "request_id": "p5rnRHiCXozfEqPW1WVl",
+  "character_cost": "40",
+  "song_id": null
+ },
+ "vo-b2h3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940903.3043633,
+  "request_id": "EEwmqccyd5EzQqTTECHU",
+  "character_cost": "39",
+  "song_id": null
+ },
+ "vo-b2h4": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940905.9209826,
+  "request_id": "v1xaHnM0RyYKwucpxExv",
+  "character_cost": "47",
+  "song_id": null
+ },
+ "vo-b2h5": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940906.2941182,
+  "request_id": "MvyeDZCJUYfMpMDeTWtQ",
+  "character_cost": "43",
+  "song_id": null
+ },
+ "vo-b3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940909.0487492,
+  "request_id": "qVePhAt8cR1l9o0qStwU",
+  "character_cost": "388",
+  "song_id": null
+ },
+ "vo-b3h1": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940909.5343566,
+  "request_id": "P8E6fMk8iHS7kmGBEH1F",
+  "character_cost": "45",
+  "song_id": null
+ },
+ "vo-b3h2": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940912.6510005,
+  "request_id": "FoudrYRJHjUnt5bjoJCI",
+  "character_cost": "36",
+  "song_id": null
+ },
+ "vo-b3h3": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940915.3809927,
+  "request_id": "PXyLPtFWLXA9U1jtuQpQ",
+  "character_cost": "43",
+  "song_id": null
+ },
+ "vo-b3h4": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940918.8421738,
+  "request_id": "3jBUMX2EPQpcvv5VqoTy",
+  "character_cost": "40",
+  "song_id": null
+ },
+ "vo-b3h5": {
+  "status": "ontvangen",
+  "category": "voiceover",
+  "model": "eleven_v4",
+  "tijd": 1797940921.048308,
+  "request_id": "FzLsWllPRxvQAMHHaMOZ",
+  "character_cost": "43",
+  "song_id": null
+ },
+ "muziek-oranjehof": {
+  "status": "ontvangen",
+  "category": "music",
+  "model": "music_v1",
+  "tijd": 1797940943.3471649,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": "90uk0U4mnZwp1QpjqEb6",
+  "instellingen": {
+   "model_id": "music_v1",
+   "force_instrumental": true,
+   "music_length_ms": 68000,
+   "prompt": "Uplifting, warm and positive instrumental background music for a Dutch new-build family homes advertisement. Light acoustic guitar, soft piano, gentle claps and airy pads, hopeful and homely, steady mid-tempo around 104 BPM, starts immediately without a long intro, consistent energy suited to sit under a voice-over, gentle resolved ending. No vocals, no lyrics."
+  }
+ },
+ "beeld-voorzijde-overzicht": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797940986.9019215,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "MroIhgibC3B9v4eHOAxl",
+  "prompt": "Extend this picture into a vertical 9:16 composition: the complete row of houses stays fully visible from the left gable to the far right end, filling the width; extend only the blue sky with light clouds above and the paved street in the foreground below. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "voorzijde-overzicht.png"
+  ],
+  "resultaat": {
+   "id": "MroIhgibC3B9v4eHOAxl",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zijde-hoekwoning-xl": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941023.4349353,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "ZxPXSfQfLdlrqRG61V5q",
+  "prompt": "Extend the first picture into a vertical 9:16 composition: keep the row of houses and trees from the first image, extend only the blue sky above and hedge and street in the foreground below. The second image shows the same building for context. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "rechterzijde.png",
+   "hoekwoning-xl.png"
+  ],
+  "resultaat": {
+   "id": "ZxPXSfQfLdlrqRG61V5q",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-voordeuren-hoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941024.4317625,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "dVmD1KuHxucNtmxphJKG",
+  "prompt": "Vertical 9:16 closer view of the corner and the first two front doors of the row of houses of the first reference image, same camera angle as the first image. Extend only sky above and pavement below. The second image shows the same building for context. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "gevel-hoek.jpg",
+   "voorzijde-overzicht.png"
+  ],
+  "resultaat": {
+   "id": "dVmD1KuHxucNtmxphJKG",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-tuinen-vogelvlucht": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941022.4419248,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "w7taFhzKvuKx0cQmAQ4v",
+  "prompt": "Extend this aerial picture into a vertical 9:16 composition: the complete row of five houses with front gardens, hedges and the wooden garden sheds behind stays fully visible; extend only streets, greenery and neutral surroundings above and below. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "vogelvlucht-dichtbij.png"
+  ],
+  "resultaat": {
+   "id": "w7taFhzKvuKx0cQmAQ4v",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zonnepanelen-dak": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941024.8689034,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "kQWKzASzHGmHmurRiQMf",
+  "prompt": "Vertical 9:16 closer view on the dark tiled roof with the solar panels and the upper floor windows with French balconies, exactly as in the first reference image, same camera angle, blue sky above. Keep the building from the reference image EXACTLY as it is: same light beige brick, same dark roof tiles and solar panels, same number, position and shape of windows, French balconies, front doors, chimney, plants and hedges. Do not add, remove or redesign any architecture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "gevel-hoek.jpg",
+   "voorzijde-overzicht.png"
+  ],
+  "resultaat": {
+   "id": "kQWKzASzHGmHmurRiQMf",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-mookerheide": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941058.1462772,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "ug5VAxMh5sGsMoUGO6Kw",
+  "prompt": "Extend this real photo of the Mookerheide heathland into a vertical 9:16 photo: keep the purple heather, trees, bare tree and skyline on the horizon exactly as they are; extend only the sky above and the blooming heather in the foreground below. Natural realistic colours, photorealistic, no people, no text, no borders.",
+  "bronnen": [
+   "mookerheide.png"
+  ],
+  "resultaat": {
+   "id": "ug5VAxMh5sGsMoUGO6Kw",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-dorpsgezicht-mook": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941058.8253188,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "J1wWKI49KAJaNf6FyAFm",
+  "prompt": "Restore this small real photo in high quality and extend it into a vertical 9:16 photo: keep the church with its brick tower and spire, the houses, trees, hills and water exactly as in the photo, same position and proportions; extend only the sky above and the calm water with grassy bank in the foreground below. Natural late-afternoon light, photorealistic, no people, no text, no borders.",
+  "bronnen": [
+   "dorpsgezicht-mook.png"
+  ],
+  "resultaat": {
+   "id": "J1wWKI49KAJaNf6FyAFm",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-maas-uiterwaarden": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941060.1236322,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "sZTAxvzCZHW9M1lkj9z4",
+  "prompt": "Restore this small real photo in high quality and extend it into a vertical 9:16 photo: keep the large tree, the grazing cows, the green floodplain meadow and the river in the background exactly as in the photo; extend only sky above and grass below. Photorealistic, natural light, no people, no text, no borders.",
+  "bronnen": [
+   "maas-koeien.png"
+  ],
+  "resultaat": {
+   "id": "sZTAxvzCZHW9M1lkj9z4",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zolder-werkplek": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941063.36935,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "u9KFXMRe5kxyjMADR63j",
+  "prompt": "Photorealistic interior of the open attic of this house, vertical 9:16. The first image is the floor plan of the attic: gabled sloping white ceilings with low knee walls, one single roof window in the sloping ceiling on the left, light oak wooden floor. Furnish it as a cosy home workspace: a simple wooden desk with chair under the roof window, a laptop, a round pouf, a plant and a low storage cabinet. Match the warm natural Japandi interior style, materials and light of the second image. Soft daylight through the roof window. Ordinary modest-size attic, realistic proportions. No people, no text, no borders.",
+  "bronnen": [
+   "plattegrond-zolder-3.png",
+   "woonkamer-zithoek.png"
+  ],
+  "resultaat": {
+   "id": "u9KFXMRe5kxyjMADR63j",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-slaapkamer-frans-balkon": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941096.8498034,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "Q2rCBa8gNZ9xXQYGgs1s",
+  "prompt": "Photorealistic interior of the front bedroom of this house (the lower bedroom on the first image, a floor plan), vertical 9:16, looking towards the front window: double inward opening tall glazed French doors with dark frames and a dark metal French balcony railing outside, double bed with sage green blanket on the left, small round rug, light oak floor, a plant and small desk on the right. Match the warm natural interior style and light of the second image. Modest realistic room size, 3.9 by 3.1 metres. Outside only green trees and sky. No people, no text, no borders.",
+  "bronnen": [
+   "plattegrond-verdieping-2.png",
+   "keuken-eethoek.png"
+  ],
+  "resultaat": {
+   "id": "Q2rCBa8gNZ9xXQYGgs1s",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-badkamer": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941095.8797948,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "POhUwVISroinzmaWoOFR",
+  "prompt": "Extend this photo into a vertical 9:16 photo: keep the washbasin, tap, mirror, towels, plant and wooden cabinet exactly as they are; extend only the white tiled wall up to the ceiling above and the wooden cabinet and floor below. Photorealistic, bright daylight, no people, no text, no borders.",
+  "bronnen": [
+   "badkamer.png"
+  ],
+  "resultaat": {
+   "id": "POhUwVISroinzmaWoOFR",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-achtertuin-berging": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941116.2148674,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "FzBX1zH3QwSNm8qZB5pQ",
+  "prompt": "Photorealistic eye-level photo in the small back garden of a new-build terraced house, vertical 9:16, looking towards the back of the garden, no house visible. At the end stands a simple flat-roofed garden shed with horizontal light wooden cladding and a single door as in the second image (drawing), green hedges and wooden fencing along the sides as in the first image. A lawn with a few paving tiles, a child's ball and small wooden play kitchen on the grass, a bicycle leaning against the shed, some plants. Sunny friendly daylight. No people, no text, no borders.",
+  "bronnen": [
+   "vogelvlucht-dichtbij.png",
+   "berging-tekening-1.png"
+  ],
+  "resultaat": {
+   "id": "FzBX1zH3QwSNm8qZB5pQ",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-maas-uiterwaarden-2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941165.9705105,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "3PUK43SsNYna6ItSjKev",
+  "prompt": "Restore this small real photo in high quality and extend it into a vertical 9:16 photo: keep the large tree, the grazing cows, the green floodplain meadow and the river in the background exactly as in the photo; extend only sky above and grass below. Photorealistic, natural light, no people, no text, no borders.",
+  "bronnen": [
+   "maas-koeien.png"
+  ],
+  "resultaat": {
+   "id": "3PUK43SsNYna6ItSjKev",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zolder-werkplek-2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941170.6704526,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "2GgmbNJ4n7Wj3gfZBSf5",
+  "prompt": "Photorealistic interior of the open attic of this house, vertical 9:16. The first image is the cross-section of the house: a gabled roof with a moderate pitch of about 42 degrees and low knee walls, the attic is about 8 metres deep under the roof and clearly wider than high. The second image is the attic floor plan. View along the attic floor: smooth plain white sloping ceilings of moderate pitch without beams or trims, ONE roof window in the slope on the left, plain white straight end wall on the party wall side, light oak wooden floor. Furnish it as a cosy home workspace: a simple wooden desk with chair and laptop near the roof window, a round pouf, a plant and a low wooden storage cabinet. Match the warm natural interior style, materials and light of the third image. Soft daylight, realistic modest proportions. No people, no text, no borders.",
+  "bronnen": [
+   "doorsnede.png",
+   "plattegrond-zolder-3.png",
+   "woonkamer-zithoek.png"
+  ],
+  "resultaat": {
+   "id": "2GgmbNJ4n7Wj3gfZBSf5",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zolder-werkplek-3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941225.838729,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "mBa7u4tBwI8JNIWXt3qe",
+  "prompt": "Edit this image: remove the smaller second roof window at the back so that the left sloping ceiling has only ONE roof window (the large front one); fill with the same plain smooth ceiling. Keep everything else exactly identical. Vertical 9:16, photorealistic, no text, no people.",
+  "bronnen": [
+   "../start/zolder-werkplek-2.jpg"
+  ],
+  "resultaat": {
+   "id": "mBa7u4tBwI8JNIWXt3qe",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-achtertuin-berging-2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1797941225.511704,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "YR0h9KOPRGhpvXo6Ks6M",
+  "prompt": "Edit this image: remove the brick house and the white gabled house visible behind the garden shed at the top right and replace them with sky and green tree tops. Keep the shed, hedges, fence, garden, toys, bicycle and light exactly identical. Vertical 9:16, photorealistic, no text, no people.",
+  "bronnen": [
+   "../start/achtertuin-berging.jpg"
+  ],
+  "resultaat": {
+   "id": "YR0h9KOPRGhpvXo6Ks6M",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "clip-voorzijde-overzicht": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941302.0701308,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "bRf13Aefrytl8kjm4UCu",
+  "prompt": "Slow smooth cinematic push-in towards the row of brick houses. Leaves of the hedge and trees move gently in a light breeze, thin clouds drift slowly. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-voordeuren-hoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941456.1306646,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "HSGK6uR7uermkWVt9Enk",
+  "prompt": "Slow gentle camera glide to the right along the brick facade with front doors. Climbing plants and hedge leaves move softly in the breeze. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-zijde-hoekwoning-xl": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.4026046,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "o7EPK8Cn9HOl0OSn3RnU",
+  "prompt": "Very slow lateral camera glide to the left along the row of houses. Tree leaves move gently in the breeze, soft clouds drift. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-vogelvlucht-woningen": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.5504127,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "hiQWF1Zjfo1CWdEdwTG1",
+  "prompt": "Slow aerial drone push-in towards the row of five houses with solar panels, cars stay parked and still, tree leaves move slightly. The white abstract buildings around stay plain white. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-woonkamer-zithoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.3760672,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "LgFwRNENlrX5Z4d5XwqC",
+  "prompt": "Slow gentle push-in towards the sofa and the coffee table. Leaves of the branches in the vase move very slightly, warm light. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-zonnepanelen-dak": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941455.4499085,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "bJmMoYnKXxAXHEyw3J8S",
+  "prompt": "Slow gentle upward camera tilt from the facade towards the dark tiled roof with solar panels. Soft clouds drift slowly in the blue sky. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-woonkamer-eethoek-trap": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941582.7020555,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "ty7LU5jXL6RBIN0R4dFH",
+  "prompt": "Slow gentle forward glide towards the dining table and kitchen window. Hanging lamps stay still, soft warm sunlight. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-keuken-eethoek": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941583.6329195,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "n1Z3zAofLzx89qEpVEHO",
+  "prompt": "Slow gentle forward glide past the kitchen towards the round dining table. Soft daylight. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-leefruimte-tuindeuren": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941591.2362635,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "OgZXsLbaIIHBWvvPkv76",
+  "prompt": "Slow gentle push-in towards the garden doors with green garden outside. Plants outside move softly in the breeze, sunlight on the floor. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-slaapkamer-frans-balkon": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941598.3040967,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "UcDEuCcaPaw8DbVETHw4",
+  "prompt": "Slow gentle push-in towards the open French balcony doors. The trees outside move softly in the breeze; the doors stay still. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-badkamer": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941599.8604352,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"467f18377b7af61e54df73eb8c9f733d\"}}"
+ },
+ "clip-zolder-werkplek": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941601.334763,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6929b1d686b1685c54df73eb8c9f70c8\"}}"
+ },
+ "clip-achtertuin-berging": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941603.5288346,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e38479d69b149b2454df73eb8c9f7255\"}}"
+ },
+ "clip-mookerheide": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941605.6584623,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5e8d44e7fa76da9854df73eb8c9f7b14\"}}"
+ },
+ "clip-dorpsgezicht-mook": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941607.582006,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5406496e2ae236ce54df73eb8c9f70a3\"}}"
+ },
+ "clip-maas-uiterwaarden": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1797941609.8484383,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1473335. You have 2795 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"df7c41138ceeaa7e54df73eb8c9f7228\"}}"
+ },
+ "beeld-voorzijde-overzicht-v2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116646.722745,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "N7uTKWCbH7R0P6ee64JO",
+  "prompt": "Correct the first image, a render of a row of houses whose facade is WRONG. Keep its camera position, composition, roof shape, hedge, street, trees and sky, but rebuild the facade according to the second image (front elevation drawing) and third image (side elevation of the gable). The fourth image is the architect's render of the right end house and shows the true materials and front door; the fifth image shows the same row from above with correct doors and canopies. FACADE LAYOUT, follow the elevation drawing exactly. Five terraced houses separated by thin zinc downpipes. GROUND FLOOR of houses 1, 2, 3 and 4 counted from the left: on the LEFT a wide low-silled window with olive-grey frame, consisting of two glass panes and a thin sill; on the RIGHT a solid olive-grey front door with one narrow vertical glass strip and a letterbox, and directly above that door a thin flat olive-grey metal canopy projecting forward. HOUSE 5 at the far right end is mirrored: front door with canopy on the LEFT, window on the RIGHT. So every house has exactly ONE front door with ONE canopy and ONE ground floor window; there is no canopy above a window. FIRST FLOOR: one tall two-leaf French window with a dark bar railing per house; house 5 also has one extra small narrow window to the left of it. BRICK: warm light yellow-beige brick, dark brown brick plinth at the bottom. The horizontal brick bands lie completely FLUSH in the same flat plane as the wall: only a thin horizontal line in the brickwork, no protruding ledge, no relief, no shadow line, no cornice. Dark flat roof tiles with one black solar panel field per house, light grey verge trim on the gable, brick chimney on the ridge at each gable end. The front hedge is low so doors and windows are visible. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/voorzijde-overzicht.jpg",
+   "tekening-voorgevel.png",
+   "tekening-linker-zijgevel.png",
+   "render-hoekwoning-xl-architect.png",
+   "vogelvlucht-uitsnede-gevel.png"
+  ],
+  "resultaat": {
+   "id": "N7uTKWCbH7R0P6ee64JO",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-slaapkamer-frans-balkon-v2": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116642.0847442,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "iRurebmK0ixIIbhJ6VKM",
+  "prompt": "Photorealistic interior of the front bedroom of this house, vertical 9:16, eye level, camera standing with its back to the room door, looking straight at the exterior wall with the French window. The first image is the furnished floor plan: this room is the plan, the exterior wall is at the BOTTOM of the plan, so when looking at that wall left and right are mirrored compared to the plan. The room is 3.90 metres wide and 3.10 metres deep. The exterior wall is seen in full width from corner to corner: from left to right 0.85 metre plain wall, then the 1.48 metre wide two-leaf French window, then 1.55 metre plain wall. The French window is to the left of the middle. Two tall glazed olive-grey framed doors that open inward, dark metal railing outside. The double bed stands on the RIGHT with its headboard against the RIGHT side wall, foot end pointing to the left, sage green blanket and pillows. The bed ends before the French window: the French window and the floor in front of it are completely free, nothing stands in front of it. Round rug at the foot of the bed. In the left corner a small white desk with a chair and a plant. Light oak floor, warm beige walls, plain white flat ceiling. Match the interior style and light of the second image. Modest realistic room. Outside only green trees and sky. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "plattegrond-slaapkamer-voor.png",
+   "keuken-eethoek.png"
+  ],
+  "resultaat": {
+   "id": "iRurebmK0ixIIbhJ6VKM",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-voorzijde-overzicht-v3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116721.4301963,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "GruWiTcPVSVswLJrblRI",
+  "prompt": "Edit the first image. Keep composition, camera, roof, doors, canopies, windows, hedges, street, trees and sky exactly identical. Change only this: (1) BRICKWORK BANDS: in the gable and in the front facade the horizontal bands now look like protruding ledges with a dark shadow line under them. That is wrong. Remove every shadow line, ledge, offset and row of upright bricks. The whole wall is ONE perfectly flat plane of the same regular brickwork; at the band positions only a hair-thin, slightly darker mortar line remains, without any depth, as in the second image (architect's render). The outline of the building corner is one perfectly straight vertical edge. (2) The tall first floor window in the gable has NO railing: it is a plain olive-grey window with a horizontal bar and a fixed glass pane below, as in the third image (drawing). (3) Give the brick the slightly warmer yellow-beige tone of the second image. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/voorzijde-overzicht-v2.jpg",
+   "render-hoekwoning-xl-architect.png",
+   "tekening-linker-zijgevel.png"
+  ],
+  "resultaat": {
+   "id": "GruWiTcPVSVswLJrblRI",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-slaapkamer-frans-balkon-v3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116722.9648836,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "uXG6EB9JrceodljdHnly",
+  "prompt": "Turn the first image, a true-to-scale perspective sketch of a small bedroom, into a photorealistic interior photo. Follow the geometry of the sketch EXACTLY: same camera, same position and width of the French window, the same wide wall to the RIGHT of the window, same room corner on the right, same bed position. The single bed-block is a 1.40 metre wide double bed with its wooden headboard against the window wall, standing completely to the RIGHT of the window frame, foot end towards the camera. The window and the floor in front of it are entirely free. Use the materials of the second image: two glazed olive-grey framed French doors that open inward (closed now) with a dark metal railing outside and green trees, light oak floor, warm beige walls, plain white flat ceiling, sage green bedding and pillows, small round light rug in front of the window side of the bed, at most a slim plant in the far left corner. Warm natural light like the third image. No other furniture, no lamp in front of the window. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "maatschets-slaapkamer.png",
+   "../start/slaapkamer-frans-balkon-v2.jpg",
+   "keuken-eethoek.png"
+  ],
+  "resultaat": {
+   "id": "uXG6EB9JrceodljdHnly",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-slaapkamer-frans-balkon-v4": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116776.2984254,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "O70GUDUp2FOUEte4PHoO",
+  "prompt": "Turn the first image, a true-to-scale perspective sketch of a small bedroom, into a photorealistic interior photo. Follow the geometry of the sketch EXACTLY, as if tracing it: same frontal camera, window wall parallel to the picture, same position, width and height of the window, the same wide wall to the RIGHT of the window (as wide as the window itself), same room corner on the far right, same bed position. The green block is a double bed with its low wooden headboard against the window wall, standing completely to the RIGHT of the window frame, foot end towards the camera. The window and the floor in front of it are entirely free. Materials: two glazed olive-grey framed French doors (closed) with a dark metal railing OUTSIDE behind the glass and green trees, light oak floor, warm beige walls, plain white flat ceiling, sage green bedding and pillows, a small framed line drawing above the headboard, a small round light rug left of the bed. Only the interior style and warm natural light come from the second image, not its furniture. No other furniture. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "maatschets-slaapkamer.png",
+   "keuken-eethoek.png"
+  ],
+  "resultaat": {
+   "id": "O70GUDUp2FOUEte4PHoO",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-voordeuren-hoek-v3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116776.9945643,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "GRCdY2xBF3BpaacuEY18",
+  "prompt": "Move the camera closer to the building of the first image: vertical 9:16 eye-level view of the left building corner with part of the gable on the left and the first two houses of the front facade on the right, same angle and light as the first image. Extend only blue sky above and pavement below. The building is EXACTLY the one in the first image, the second image is its front elevation drawing, the third shows the architect's render. In both visible houses the ground floor is, from left to right: a two-pane window, a strip of brick, then the olive-grey front door with narrow vertical glass strip and a flat metal canopy above that door. Walls are one flat plane, bands only a hair-thin line without relief or shadow. The tall window in the gable has no railing. Low green hedge in front. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/voorzijde-overzicht-v3.jpg",
+   "tekening-voorgevel.png",
+   "render-hoekwoning-xl-architect.png"
+  ],
+  "resultaat": {
+   "id": "GRCdY2xBF3BpaacuEY18",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zonnepanelen-dak-v3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116776.7383318,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "vybgdVNicLGNgwnocnep",
+  "prompt": "Correct the first image, a render whose facade is WRONG. Keep its camera position, composition, roof tiles, solar panels, hedge and sky, but replace the facade by the correct one of the second image (same building, correct doors, windows, canopies, brick colour, flat walls), according to the third image (front elevation drawing). FACADE LAYOUT, follow the elevation drawing exactly. Five terraced houses separated by thin zinc downpipes. GROUND FLOOR of houses 1, 2, 3 and 4 counted from the left: on the LEFT a wide low-silled window with olive-grey frame, consisting of two glass panes and a thin sill; on the RIGHT a solid olive-grey front door with one narrow vertical glass strip and a letterbox, and directly above that door a thin flat olive-grey metal canopy projecting forward. HOUSE 5 at the far right end is mirrored: front door with canopy on the LEFT, window on the RIGHT. So every house has exactly ONE front door with ONE canopy and ONE ground floor window; there is no canopy above a window. FIRST FLOOR: one tall two-leaf French window with a dark bar railing per house; house 5 also has one extra small narrow window to the left of it. BRICK: warm light yellow-beige brick, dark brown brick plinth at the bottom. The horizontal brick bands lie completely FLUSH in the same flat plane as the wall: only a thin horizontal line in the brickwork, no protruding ledge, no relief, no shadow line, no cornice. Dark flat roof tiles with one black solar panel field per house, light grey verge trim on the gable, brick chimney on the ridge at each gable end. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/zonnepanelen-dak.jpg",
+   "../start/voorzijde-overzicht-v3.jpg",
+   "tekening-voorgevel.png"
+  ],
+  "resultaat": {
+   "id": "vybgdVNicLGNgwnocnep",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zijde-hoekwoning-xl-v3": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116777.7881038,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "UXunAo64GZp9Pmy5iOP4",
+  "prompt": "Correct the first image, a render whose facade is WRONG. Keep its camera position, composition, roof, trees, hedge, street and sky, but replace the facade by the correct one of the second image (same building, correct doors, windows, canopies, brick colour, flat walls), according to the third image (front elevation drawing) and fourth image (architect's render of the right end house). FACADE LAYOUT, follow the elevation drawing exactly. Five terraced houses separated by thin zinc downpipes. GROUND FLOOR of houses 1, 2, 3 and 4 counted from the left: on the LEFT a wide low-silled window with olive-grey frame, consisting of two glass panes and a thin sill; on the RIGHT a solid olive-grey front door with one narrow vertical glass strip and a letterbox, and directly above that door a thin flat olive-grey metal canopy projecting forward. HOUSE 5 at the far right end is mirrored: front door with canopy on the LEFT, window on the RIGHT. So every house has exactly ONE front door with ONE canopy and ONE ground floor window; there is no canopy above a window. FIRST FLOOR: one tall two-leaf French window with a dark bar railing per house; house 5 also has one extra small narrow window to the left of it. BRICK: warm light yellow-beige brick, dark brown brick plinth at the bottom. The horizontal brick bands lie completely FLUSH in the same flat plane as the wall: only a thin horizontal line in the brickwork, no protruding ledge, no relief, no shadow line, no cornice. Dark flat roof tiles with one black solar panel field per house, light grey verge trim on the gable, brick chimney on the ridge at each gable end. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/zijde-hoekwoning-xl.jpg",
+   "../start/voorzijde-overzicht-v3.jpg",
+   "tekening-voorgevel.png",
+   "render-hoekwoning-xl-architect.png"
+  ],
+  "resultaat": {
+   "id": "UXunAo64GZp9Pmy5iOP4",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zijde-hoekwoning-xl-v4": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116838.496577,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "EQT5gip9DDK0L4sQJ6Md",
+  "prompt": "The first image is the architect's render of a row of five houses, seen from the right end house; the parts left and right of the end house are covered by a white haze. Recreate this same view as a vertical 9:16 picture without the haze: same camera angle, the full row of FIVE houses with exactly four downpipes, end house 5 with its right gable closest to the camera, tree on the left and tree on the right pushed aside so that the end house, its front door with canopy and its window are clearly visible. Extend blue sky above and paved street and low hedge below. Materials, light, colours, doors and canopies identical to the second image, which shows the same row from the other end. Third image: front elevation drawing. Fourth image: gable drawing (the right gable is similar, brick wall with chimney on top). FACADE LAYOUT, follow the elevation drawing exactly. Five terraced houses separated by thin zinc downpipes. GROUND FLOOR of houses 1, 2, 3 and 4 counted from the left: on the LEFT a wide low-silled window with olive-grey frame, consisting of two glass panes and a thin sill; on the RIGHT a solid olive-grey front door with one narrow vertical glass strip and a letterbox, and directly above that door a thin flat olive-grey metal canopy projecting forward. HOUSE 5 at the far right end is mirrored: front door with canopy on the LEFT, window on the RIGHT. So every house has exactly ONE front door with ONE canopy and ONE ground floor window; there is no canopy above a window. FIRST FLOOR: one tall two-leaf French window with a dark bar railing per house; house 5 also has one extra small narrow window to the left of it. BRICK: warm light yellow-beige brick, dark brown brick plinth at the bottom. The horizontal brick bands lie completely FLUSH in the same flat plane as the wall: only a thin horizontal line in the brickwork, no protruding ledge, no relief, no shadow line, no cornice. Dark flat roof tiles with one black solar panel field per house, light grey verge trim on the gable, brick chimney on the ridge at each gable end. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "render-hoekwoning-xl-architect.png",
+   "../start/voorzijde-overzicht-v3.jpg",
+   "tekening-voorgevel.png",
+   "tekening-linker-zijgevel.png"
+  ],
+  "resultaat": {
+   "id": "EQT5gip9DDK0L4sQJ6Md",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zonnepanelen-dak-v4": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116836.0702014,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "yYYfSFR13h2d4IRBXsCy",
+  "prompt": "Move the camera closer to the ROOF of the building in the first image: vertical 9:16 view, same camera direction and light, showing the dark tiled roof with the black solar panels of the first houses large in the middle of the picture, the left gable edge with its brick chimney on the left, blue sky above, and only the top part of the front facade below: the gutter, the first floor French windows with dark railings and downpipes. The ground floor is outside the picture. The building is EXACTLY the same as in both images: same smooth flat yellow-beige brick wall without relief or upright bricks, only one hair-thin line above the windows. One solar panel field per house, one French window per house. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/voorzijde-overzicht-v3.jpg",
+   "../start/voordeuren-hoek-v3.jpg"
+  ],
+  "resultaat": {
+   "id": "yYYfSFR13h2d4IRBXsCy",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zijde-hoekwoning-xl-v5": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116916.063336,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "LqYASgiP1vk31GWiEppv",
+  "prompt": "Extend and sharpen the first image, the architect's real render, into a vertical 9:16 picture: the visible houses, the end house with its front door, canopy, windows, chimney and gable, and the tree on the right keep exactly the same position, proportions and layout; extend only the blue sky with light clouds above and the paved street with the low green hedge below. Render the same scene in crisp high detail with real brick texture, roof tiles and foliage and a normal, not overexposed, paved street and pavement. The second image shows the same building from the other end: match its brick colour, olive-grey doors, canopies and window frames, flat wall and daylight. Do not add, remove or move any window, door, canopy or downpipe. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "render-architect-rechterdeel.png",
+   "../start/voorzijde-overzicht-v3.jpg"
+  ],
+  "resultaat": {
+   "id": "LqYASgiP1vk31GWiEppv",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "clip-voorzijde-overzicht-v3": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1798116914.00217,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "yyCIbTe1ugd9gOofAcCH",
+  "prompt": "Very slow smooth cinematic push-in towards the row of brick houses. Leaves of the hedge and trees move gently in a light breeze, thin clouds drift slowly. The front doors, canopies and windows stay exactly where they are; the brick walls stay perfectly flat. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-voordeuren-hoek-v3": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1798116914.3096235,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1776365. You have 7886 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b383b584572b577ad736b74c5a09c2df\"}}"
+ },
+ "clip-zonnepanelen-dak-v4": {
+  "status": "completed",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1798116914.1089442,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "yCIjcT6z9lOQKMXDcfJ5",
+  "prompt": "Very slow smooth cinematic push-in towards the dark tiled roof with the solar panels. Soft clouds drift slowly in the blue sky, climbing plant leaves move slightly. Roof, panels, chimney and windows stay rigid. One continuous shot, no cuts, no transitions, no morphing. The architecture, windows, doors, materials, furniture and layout stay exactly as in the start frame, rigid and undistorted. Photorealistic, steady gimbal movement, natural light. No people appear, no text."
+ },
+ "clip-slaapkamer-frans-balkon-v4": {
+  "status": "geweigerd",
+  "category": "video",
+  "model": "veo-3.1-generate-001",
+  "tijd": 1798116914.289752,
+  "fout": "HTTP 401 /v1/flows/video: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 1776365. You have 7886 credits remaining, while 9696 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"56b7cd2c724a72043278ba3403471b3d\"}}"
+ },
+ "beeld-zijde-hoekwoning-xl-v6": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798116958.4129908,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "VrNH9E44eQ11azG0J3YT",
+  "prompt": "Restore this soft, low resolution architect's render in crisp high detail and extend it into a vertical 9:16 picture. The row of houses, the end house on the right with its olive-grey front door with narrow glass strip, flat metal canopy above that door, windows, French balcony railing, chimney and gable, and the tree on the right keep exactly the same position, proportions and layout. Extend only the blue sky with light clouds above and the paved street below. Real warm yellow-beige brick with a perfectly flat wall and hair-thin horizontal lines, dark roof tiles, black solar panels, green foliage, light grey paved street that is not overexposed, natural sunny daylight. Do not add, remove or move any window, door, canopy, downpipe or hedge. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "render-architect-rechterdeel.png"
+  ],
+  "resultaat": {
+   "id": "VrNH9E44eQ11azG0J3YT",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ },
+ "beeld-zijde-hoekwoning-xl-v7": {
+  "status": "completed",
+  "category": "video",
+  "model": "gemini-3-pro-image",
+  "tijd": 1798117000.9397614,
+  "request_id": null,
+  "character_cost": null,
+  "song_id": null,
+  "generation_id": "mdMUKM93Vt8FUP9gWnF7",
+  "prompt": "Edit this image. Keep composition, camera, roof, doors, canopies, windows, tree, plants, hedges and sky exactly identical. Change only this: (1) remove the horizontal rows of upright bricks and the shadow lines at the brick bands in the front facade and in the gable: the whole wall is ONE perfectly flat plane of the same regular horizontal brickwork; at those positions only a hair-thin, slightly darker mortar line remains, without depth, ledge or relief; the corner of the building is one perfectly straight vertical edge. (2) Make the overexposed white street a normal mid-grey paved street in sunlight. Photorealistic high-end architectural visualisation, natural daylight, sharp. No text, no logos, no people, no borders; full-bleed vertical 9:16 image.",
+  "bronnen": [
+   "../start/zijde-hoekwoning-xl-v6.jpg"
+  ],
+  "resultaat": {
+   "id": "mdMUKM93Vt8FUP9gWnF7",
+   "status": "completed",
+   "content_mime_type": "image/png"
+  }
+ }
+}
