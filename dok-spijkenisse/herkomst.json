@@ -1,0 +1,213 @@
+{
+ "clips": {
+  "ext-hof-a.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "DOWN.mp4",
+   "asset_id": "frame:3c56d4d7-edc5-431c-936d-ee036e57cf35",
+   "sha256": "88cd332c090dcf6bf30870ac0bcc7b832bd0fc66fe8154e95079487e53444e45"
+  },
+  "ext-hoek-laag.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_The camera slow_2026-07-21T08_04_48.mp4",
+   "asset_id": "frame:2f2deebc-47c0-4ee8-b814-54fc8178cb17",
+   "sha256": "aa72dfc626f9438edb77c8eca0c4ab103e856d1e7b0d57b83a8a2ab424aee5c0"
+  },
+  "ext-hoek-fiets.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_The camera slow_2026-07-21T08_16_29.mp4",
+   "asset_id": "frame:9c8925e6-d4c1-4cbc-8e07-58ecdf00f4f2",
+   "sha256": "d62509ab7b1e746e2d2366e9c0e0f419fb21faf036f353e365d88b849fc7d5f6"
+  },
+  "int-showroom-push.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_A smooth drone _2026-07-30T13_23_16.mp4",
+   "asset_id": "frame:96d9be41-872f-4521-8399-5298f030cc7d",
+   "sha256": "e7190d5de84ff10fd2dc7e5cdff7108fcf820c83910b47ab384935be6ad08d0a"
+  },
+  "omgeving-rotterdam.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Omgeving | Forward.mp4",
+   "asset_id": "frame:5833fd36-42d6-4253-84f3-f0032ad2f78d",
+   "sha256": "f577756e8b15bf425b6e980cf6aba5c8afd2553fb933b7b115a39571ba9344d2"
+  },
+  "int-bus-overheaddeur.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Inside building | PAN.mp4",
+   "asset_id": "frame:922ae9d6-e0f6-4cbf-9424-1c2cbadc4832",
+   "sha256": "66cf79fe38870c13c229a0243910e4862d652501818b0cc7a1809962b0bcb737"
+  },
+  "ext-hoek-hoog.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_A smooth drone _2026-07-20T13_59_40.mp4",
+   "asset_id": "frame:c00fe2e6-2ce1-446c-91c6-cfb661850440",
+   "sha256": "e205fa37e2fb7199428035ddb603a7f5e406dad494cd97d0264e44bcec0ad439"
+  },
+  "ext-hof-b.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_The camera star_2026-07-21T08_26_33.mp4",
+   "asset_id": "frame:888144b0-caef-43b2-ae8c-341069e87f31",
+   "sha256": "d96008b7bdc4c0aceb57060b7eb121b36f70f83ddb8721e69afbe2f9c2835a87"
+  },
+  "ext-front-breed.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Video.mp4",
+   "asset_id": "frame:07ed778b-2cf7-4166-9e8f-b98c9fa48ae0",
+   "sha256": "43423ebe8f259279bea5ea640718fe6e65138abbc29848be307e604c775c3707"
+  },
+  "ext-front-push.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Push in.mp4",
+   "asset_id": "frame:4ef0ae3d-f02e-40fd-aff9-8746da2b457c",
+   "sha256": "95bdb482200b549b69b6295003c0a0eab4cb07c891d1616e0202e36f042593bf"
+  },
+  "int-showroom-pan.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Inside building | PAN.mp4",
+   "asset_id": "frame:ee5ab0ec-6b4d-4b5a-ab9e-a84c08f0dafe",
+   "sha256": "68bba5a375024e0b049494473ed2d3ae64e06d9db05a5b61d0d1c7f162135cbc"
+  },
+  "drone-stad.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Pullback.mp4",
+   "asset_id": "frame:3df54772-831d-42c5-9d38-ab649cdc5348",
+   "sha256": "e2d82684a244a74a9021b47a5feace489d3d91715a8fc65cd0502b6d82e244ac"
+  },
+  "ext-front.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_The camera slow_2026-07-20T13_54_08.mp4",
+   "asset_id": "frame:4bfeac35-c616-4fe7-8892-fc56069301f1",
+   "sha256": "778c05d0cf5b91a0f31dace96b225959352ab95bc3f72b70486f5068aea07b1e"
+  },
+  "drone-mallebos.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "PAN right.mp4",
+   "asset_id": "frame:2b5977cc-adc9-46e5-acaf-fc9eec5ac17c",
+   "sha256": "64405acd9f8841585760d28b5720cc1a49843bc1c10a99c84840800901c10085"
+  },
+  "int-bus-ramen.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "ElevenLabs_video_google-veo-3-1-lite_A smooth drone _2026-07-30T12_50_21.mp4",
+   "asset_id": "frame:e66abbad-a38c-4706-9c77-4c8835fd5b99",
+   "sha256": "6b26d2e72ed9fb1bb9b6179eb2012faf9bc6345821293bfbe8ed4c89484af833"
+  },
+  "ext-hoek-rechts.mp4": {
+   "bron": "Frame.io Bronnenbibliotheek",
+   "titel": "Building | Right.mp4",
+   "asset_id": "frame:5db6b621-262e-4cab-acde-9273618398e8",
+   "sha256": "a9bcd6c699cf87a7bc8dac81fd24b4cf4b47ee7babe9c76a972e890e72b4327c"
+  },
+  "drone-groen.mp4": {
+   "bron": "nieuw gegenereerd (veo-3.1-generate-001), ook in Bronnenbibliotheek",
+   "generation_id": "08KCoq8HAmK3Szq9ZDVy",
+   "sha256": "da920bd0e43d707e9e9f0d97ecb3dd8839b7375435aa7b00a0c1930195cb2d6a",
+   "startbeeld_sha256": "dd7d09b56d3132cafe10b2dc11a75e16de35d3b930da3ccde095bfaac410a5b0",
+   "bronfoto_sha256": "c1e35fa822e632ba2c72b5b8b38b2a1198ac4f8263171fbe32af5119d21b677d",
+   "instellingen": {
+    "model_id": "veo-3.1-generate-001",
+    "prompt": "Realistic aerial drone footage: the camera glides very slowly and smoothly forward and slightly to the right over the dark modern business units and the autumn trees and water beside them. All buildings, roofs, roads and proportions stay exactly as in the start frame. Subtle breeze in the trees, calm soft daylight. One continuous shot, no cuts, no transitions, no morphing. No text, no new buildings.",
+    "resolution": "1080p",
+    "duration_secs": 8,
+    "generate_audio": false,
+    "aspect_ratio": "9:16"
+   }
+  }
+ },
+ "audio": {
+  "muziek-body2.mp3": {
+   "sha256": "55d68a00e67f02ad83ad3669a87f0d409f3482b8d167ddad3f3916408101361d",
+   "song_id": "IKS1b860tZHI2N6FagzC",
+   "instellingen": {
+    "model_id": "music_v1",
+    "prompt": "Uplifting, confident corporate-pop instrumental: driving piano chords, muted electric guitar, light synth pulse, building momentum. 120 BPM, steady four-on-the-floor friendly pulse starting right at the first beat, no long intro, warm and professional, for a modern Dutch business property ad. Clear resolved ending in the last two seconds. Instrumental only, no vocals.",
+    "force_instrumental": true,
+    "music_length_ms": 39500
+   }
+  },
+  "muziek-body3.mp3": {
+   "sha256": "c1531debe825e74f65787aa3a2891b046d3efb653ddc6199bd51f177e3393590",
+   "song_id": "nwxpx1sigu4EkojXpznB",
+   "instellingen": {
+    "model_id": "music_v1",
+    "prompt": "Uplifting, stylish modern instrumental: airy electronic house, warm plucks, soft pads, elegant piano accents, fresh and spacious. 120 BPM, steady four-on-the-floor friendly pulse starting right at the first beat, no long intro, warm and professional, for a modern Dutch business property ad. Clear resolved ending in the last two seconds. Instrumental only, no vocals.",
+    "force_instrumental": true,
+    "music_length_ms": 39500
+   }
+  },
+  "whoosh-zacht.mp3": {
+   "sha256": "c7682bb222b04b089785ac5df1d99b71a6409091e7a1feef7314d3533539faab",
+   "song_id": null,
+   "instellingen": {
+    "text": "Very soft, short airy whoosh for a text title appearing, clean, subtle, no music",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5,
+    "model_id": "eleven_text_to_sound_v2"
+   }
+  },
+  "pop.mp3": {
+   "sha256": "8f67a2e34ec5d8a890e346196ec5866ba4fc138eb96f46a692cc960e3866b599",
+   "song_id": null,
+   "instellingen": {
+    "text": "Single soft rounded UI pop, short, clean, subtle, dry",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5,
+    "model_id": "eleven_text_to_sound_v2"
+   }
+  },
+  "roldeur.mp3": {
+   "sha256": "15f913834dd08ee851a9493e352e424a3a61755f9ab434899366c90f2be5a83e",
+   "song_id": null,
+   "instellingen": {
+    "text": "Modern electric industrial overhead garage door smoothly rolling open, inside a concrete workshop, realistic",
+    "duration_seconds": 3.0,
+    "prompt_influence": 0.5,
+    "model_id": "eleven_text_to_sound_v2"
+   }
+  },
+  "vogels.mp3": {
+   "sha256": "9959831189ef286f65a95ed74b901f07ae481f571c140aa5026c5f828bbabe89",
+   "song_id": null,
+   "instellingen": {
+    "text": "Calm outdoor ambience at the edge of a Dutch forest, light birdsong, soft breeze, no traffic, no voices",
+    "duration_seconds": 4.0,
+    "prompt_influence": 0.5,
+    "model_id": "eleven_text_to_sound_v2"
+   }
+  },
+  "klik.mp3": {
+   "sha256": "665c5411d66da97bf737b3585fdf6a10a47660cd22d44a19af3f2ef5fc219373",
+   "song_id": null,
+   "instellingen": {
+    "text": "One crisp soft button click, user interface, dry",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5,
+    "model_id": "eleven_text_to_sound_v2"
+   }
+  },
+  "stroom.mp3": {
+   "sha256": "fdff4235b9258d4f7724785ab227e4fb345194a5849f251a7f81599cb12456cc",
+   "song_id": null,
+   "instellingen": {
+    "text": "Gentle short power-up hum with a soft switch click, clean modern electricity turning on",
+    "duration_seconds": 1.2,
+    "prompt_influence": 0.5,
+    "model_id": "eleven_text_to_sound_v2"
+   }
+  },
+  "muziek-body1.mp3": {
+   "sha256": "afa1a8882334abd85e95ba7459b97b50047f391263b9b744ef92d24be0ae3188",
+   "song_id": "eVcTgxQjU86j6cNdfXdP",
+   "instellingen": {
+    "model_id": "music_v1",
+    "prompt": "Uplifting, energetic instrumental: bright acoustic guitar strums, handclaps, punchy drums, optimistic bass, hands-on can-do feeling. 120 BPM, steady four-on-the-floor friendly pulse starting right at the first beat, no long intro, warm and professional, for a modern Dutch business property ad. Clear resolved ending in the last two seconds. Instrumental only, no vocals.",
+    "force_instrumental": true,
+    "music_length_ms": 39500
+   }
+  }
+ },
+ "afgekeurd": {
+  "Built up.mp4": "toont een ander gebouw",
+  "Interior | Built up.mp4": "morphing en verminkte tekst",
+  "PAN.mp4": "verzonnen extra gebouwdeel",
+  "terrasclips (Exterieur_interieur)": "derde laag hoort bij uitverkocht Type A"
+ }
+}

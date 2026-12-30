@@ -9,6 +9,7 @@ per woord en renderbeelden/AI-renders als achtergrond.
 | `pepperminds/` | Pepperminds | intro/outro om medewerkersvideo's |
 | `groote-visscherij/` | De Groote Visscherij (IJmuiden) | 4 bodies × 3–5 hooks |
 | `dok-zoetermeer-3/` | DOK Zoetermeer 3 | 3 doelgroepen × 5 hooks |
+| `dok-spijkenisse/` | DOK Spijkenisse | 3 doelgroepen × 5 hooks, zonder spraak (tekst, muziek, effecten) |
 | `maartens-business/` | Maartens Business (Maartensdijk) | 3 doelgroepen × 5 hooks |
 | `tampah-beach-villas/` | Tampah Beach Villas (Lombok) | 2 bodies × 5 hooks |
 | `huisunie/` | Huisunie | 3 bodies, 12 video's |
