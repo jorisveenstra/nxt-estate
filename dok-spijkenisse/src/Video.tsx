@@ -46,6 +46,6 @@ export const Video: React.FC<{ body: number; hook: number }> = ({ body, hook }) 
 };
 
 const Muziek: React.FC<{ body: number }> = ({ body }) => {
-  const v = body === 2 ? 0.8 : 1;
+  const v = { 1: 0.82, 2: 0.8, 3: 1 }[body] ?? 0.8;
   return <Audio src={staticFile(`audio/muziek-body${body}.mp3`)} volume={(f) => interpolate(f, [0, 4, TOTAAL - 24, TOTAAL - 1], [0, v, v, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />;
 };
